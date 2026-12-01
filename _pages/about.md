@@ -6,7 +6,7 @@ comments: false
 imageshadow: true
 ---
 
-Ein Hobbyprojekt um besser Touren für die Harzerwandernadel zu planen :) 
+Der Harzer Wander Buddy ist ein Hobbyprojekt. Mit der App kannst du deine Touren zu den Stempelstellen der Harzer Wandernadel planen.
 
-<a href="/authors" class="btn btn-dark"> Meet the Team &rarr;</a>
+<a href="/authors" class="btn btn-dark"> Unser Team &rarr;</a>
 
