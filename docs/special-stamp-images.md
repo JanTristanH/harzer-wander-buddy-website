@@ -10,11 +10,11 @@ Die Fotos zeigen den zugehörigen Ort oder die Einrichtung, nicht zwingend den h
 - Zuordnung und Nachweise: `https://www.harzer-wander-buddy.de/data/special-stamp-images.json`
 - Lesbare Nachweise: `https://www.harzer-wander-buddy.de/sonderstempel-bildnachweise/`
 
-`heroImageUrl` und `imageCaption` werden identisch im App-Katalog und dessen Entwicklungs-CSV geführt. Die regulären 222 Einträge im Gastkatalog bleiben unverändert. Die Website muss veröffentlicht sein, bevor neue Bildlinks in der App verwendet werden. Ein PR veröffentlicht noch keine Dateien.
+Die Website stellt `heroImageUrl` und `imageCaption` für den App-Katalog und dessen Entwicklungs-CSV bereit. Bei der Abnahme von Website-PR #11 wurden acht Bildnachweise um die in den Commons-Quellen angegebenen Verlinkungen ergänzt. Für die Übernahme in die App ist das veröffentlichte Manifest maßgeblich. Die regulären 222 Einträge im Gastkatalog bleiben unverändert. Die Website muss veröffentlicht sein, bevor neue Bildlinks in der App verwendet werden. Ein PR veröffentlicht noch keine Dateien.
 
 ## Lizenz und Pflege
 
-Jedes Foto hat einen Commons-Dateilink, Urheber, genaue Creative-Commons-Lizenz samt Link, Quellversion (Zeitstempel/SHA1), Motivbeleg, Ausgabegröße und SHA256. Die Dateien wurden ohne Beschnitt auf maximal 1280 Pixel verkleinert und als WebP gespeichert. Die jeweilige Bildlizenz gilt weiter; die Repository-Lizenz ersetzt sie nicht. Die App muss den `imageCaption` anzeigen.
+Jedes Foto hat einen Commons-Dateilink, Urheber, genaue Creative-Commons-Lizenz samt Link, Quellversion (Zeitstempel/SHA1), Motivbeleg, Ausgabegröße und SHA256. Die Dateien wurden ohne Beschnitt auf maximal 1280 Pixel verkleinert und als WebP gespeichert. Die verlinkten Lizenzen gelten jeweils für diese Fassungen. Die Entscheidung zur Veröffentlichung ist in [Entscheidungen zu Website-PR #11](entscheidungen-pr11.md) dokumentiert. Die jeweilige Bildlizenz gilt weiter; die Repository-Lizenz ersetzt sie nicht. Die App muss den `imageCaption` anzeigen.
 
 Keine Bilder der offiziellen HWN-Website wurden ohne Nutzungsnachweis übernommen. Neue Fotos erst nach Motiv- und Lizenzprüfung ergänzen. Änderungen an Bildern müssen gleichzeitig Manifest und App-Katalog/CSV aktualisieren. Vorhandene produktive Datensätze werden durch diese PRs nicht verändert; der Initialisierungsbutton überspringt bereits angelegte Identitäten einschließlich individueller Bilder.
 

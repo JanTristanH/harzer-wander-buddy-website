@@ -35,10 +35,16 @@ async def check(site, screenshots):
                 response = await page.goto(origin + '/sonderstempel-bildnachweise/', wait_until='networkidle')
                 assert response.status == 200
                 await page.evaluate('document.fonts.ready')
-                await page.locator('#special-jungborn img').scroll_into_view_if_needed()
-                await page.locator('#special-jungborn img').evaluate('(img) => img.decode()')
-                assert await page.locator('#special-jungborn a[href*="commons.wikimedia.org"]').count() == 1
-                assert await page.locator('#special-jungborn a[href*="creativecommons.org"]').count() == 1
+                credit = page.locator('#special-9935')
+                await credit.locator('img').scroll_into_view_if_needed()
+                await credit.locator('img').evaluate('(img) => img.decode()')
+                for href in (
+                    'https://commons.wikimedia.org/wiki/File:Park_Hohenrode_4.jpg',
+                    'https://commons.wikimedia.org/wiki/User:Vincent_Eisfeld',
+                    'https://nordhausen-wiki.de',
+                    'https://creativecommons.org/licenses/by-sa/4.0',
+                ):
+                    assert await credit.locator(f'a[href="{href}"]').is_visible(), href
                 assert await page.evaluate('document.documentElement.scrollWidth <= window.innerWidth'), label
                 assert not errors, errors
                 screenshots.mkdir(parents=True, exist_ok=True)
