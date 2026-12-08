@@ -1,11 +1,10 @@
 ---
 layout: page
-title: ''
+title: Impressum
+description: Anbieter und Kontakt des Harzer Wanderbuddys.
 permalink: /impressum
 comments: false
 ---
-### Impressum
-
 Tristn Heisecke  
 Rotdornweg 12  
 23683 Scharbeutz  

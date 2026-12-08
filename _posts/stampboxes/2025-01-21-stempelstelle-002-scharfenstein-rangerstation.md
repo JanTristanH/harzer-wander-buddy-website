@@ -13,19 +13,19 @@ imageSource: '📷 [Rangerstation Scharfenstein](https://commons.wikimedia.org/w
 
 Die **HWN 2** ist mehr als ein Stopp auf dem Weg zur nächsten Nummer: Der Stempelkasten steht an der Rangerstation unmittelbar unterhalb der **698 Meter hohen Scharfensteinklippe**. Damit verbindest du an einem Ort Nationalpark-Information, Rast und einen kurzen, aber aussichtsreichen Abstecher auf die Klippe. Die Station liegt im Dreieck zwischen Ilsenburg, Eckertalsperre und Brocken – mitten im Nationalpark und nicht an einer öffentlichen Straße.
 
-#### Was dich am Scharfenstein erwartet
+## Was dich am Scharfenstein erwartet
 
 Die beiden heutigen Blockhäuser wurden 2002 eröffnet. Am Selbstbedienungsimbiss kannst du dich stärken; Ranger geben Auskunft zu Wegen, Wetter und Natur. Der Nationalpark nennt derzeit **täglich 10 bis 16 Uhr** als Öffnungszeit. Da sich Zeiten kurzfristig ändern können, solltest du sie vor einer Tour noch einmal auf der unten verlinkten Betreiberseite prüfen. Der Stempelbesuch sollte außerdem nicht davon abhängen, ob du dort einkehren kannst: Wasser und eine kleine Reserve gehören trotzdem in den Rucksack.
 
 Der Ort hat eine ungewöhnliche Geschichte. Um 1875 ließ Graf Otto zu Stolberg-Wernigerode ein Forsthaus errichten; später wurde daraus eine beliebte Raststätte für Brockenwanderer. Wegen der innerdeutschen Grenze standen hier ab den 1950er-Jahren Grenztruppen-Unterkünfte. Die letzte Kaserne wurde 2000 im Zuge der Renaturierung abgetragen.
 
-#### Sinnvolle Touren und Startpunkte
+## Sinnvolle Touren und Startpunkte
 
 - **Große Runde ab Ilsetal:** Die offizielle Scharfenstein-Tour der Tourist-Information Ilsenburg startet im Ilsetal. Sie führt zunächst auf dem Heinrich-Heine-Weg, dann über [**Am Kruzifix (HWN 3)**](/stempelstelle-003-am-kruzifix/), den Dielenweg und die [**Eckertalsperre (HWN 1)**](/stempelstelle-001-eckertalsperre-staumauer/) zur Rangerstation. Zurück geht es über die Kegelbahn ins Ilsetal. Der aktuelle Ilsenburger Wanderflyer nennt etwa **19 Kilometer, 4 bis 5 Stunden und den Schwierigkeitsgrad schwer**.
 - **Von der Eckertalsperre:** Wenn du bereits an der Talsperre bist, folgst du der ausgeschilderten Verbindung zum Scharfenstein. Diese Variante lässt sich gut mit HWN 1 kombinieren, bleibt aber eine Bergwanderung auf Naturwegen. Plane den Hin- und Rückweg vorab auf einer aktuellen Wanderkarte.
 - **Stempelreiche Tagestour:** Sehr ausdauernde Sammler können Scharfenstein, Kruzifix, Eckerstausee, Stempelsbuche und Bremer Hütte in eine große Ilsenburger Runde einbauen. Der offizielle Flyer weist für die vollständige HWN-Runde rund **31 Kilometer** aus – das ist eine lange Tagestour und keine spontane Verlängerung.
 
-#### Parken, ÖPNV und Eignung
+## Parken, ÖPNV und Eignung
 
 Die Rangerstation ist **nicht mit dem Auto anfahrbar**. Für die große Runde eignet sich der Wanderparkplatz am Nationalparkhaus im Ilsetal. Ilsenburg ist auch per Bahn erreichbar; für den Weg zum Tourstart solltest du die aktuelle Verbindung vorab prüfen.
 
@@ -33,25 +33,20 @@ Die Forst- und Wanderwege verlangen Kondition, der zusätzliche Aufstieg auf die
 
 Im Nationalpark gilt ganzjährig: nur ausgeschilderte Wege benutzen und Hunde anleinen. Prüfe vor dem Start die aktuellen Wegesperrungen; nach Sturm können Totholz und umgestürzte Bäume auch Tage später gefährlich sein.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.83017%2C%2010.60277) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.83017%2C%2010.60277).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.83017,10.60277">🗺️ Link</a> 
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.83017,10.60277">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Eckertalsperre“ (HWN 1)**](/stempelstelle-001-eckertalsperre-staumauer/)
 - [**„Am Kruzifix“ (HWN 3)**](/stempelstelle-003-am-kruzifix/)
 - [**„Taubenklippe“ (HWN 4)**](/stempelstelle-004-taubenklippe/)
 - [**„Froschfelsen“ (HWN 5)**](/stempelstelle-005-froschfelsen/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 2 / Scharfenstein](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-2-scharfenstein-rangerstation/)
 - [Nationalpark Harz: Rangerstation Scharfenstein mit Öffnungszeiten](https://www.nationalpark-harz.de/de/besucherzentren/scharfenstein)

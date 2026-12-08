@@ -15,7 +15,7 @@ Die **Sudmerberger Warte** steht auf dem 354 Meter hohen Sudmerberg östlich von
 
 Turm und Stempel müssen getrennt betrachtet werden. Der Aussichtsturm kann aus Sicherheitsgründen geschlossen sein, während die Wanderung zum Stempelkasten grundsätzlich möglich bleibt. Eine Absperrung wird nicht umgangen.
 
-#### Äußerer Schutzring der Reichsstadt
+## Äußerer Schutzring der Reichsstadt
 
 Goslars Befestigungen wurden seit dem 11. Jahrhundert erweitert. Im 15. Jahrhundert kam ein äußerer Sicherungsring hinzu, zu dem auch die Warte auf dem Sudmerberg gehörte. Zunächst stand hier wahrscheinlich ein Holzturm, später ersetzte ihn die steinerne Warte. Licht- und Flaggensignale konnten die Stadtwachen früh vor Gefahren warnen.
 
@@ -23,13 +23,13 @@ Der Turm wurde bis zum Ende des Zweiten Weltkriegs militärisch genutzt. Danach 
 
 Vom Turm aus ließen sich früher Signale über große Distanz weitergeben. Heute helfen Karten und Panoramaangaben, Brocken, Goslar und Harzvorland zuzuordnen. Ein Fernglas erweitert den Blick, darf auf der engen Plattform aber keine anderen Besucher behindern.
 
-#### Saisonale Turmöffnung
+## Saisonale Turmöffnung
 
 Die Harzer Wandernadel weist darauf hin, dass sich die Stadt Goslar eine Schließung des Turms **vom 1. November bis 31. März** wegen Schnee- und Eisgefahr vorbehält. Das ist keine automatische Zusage für jeden übrigen Tag: Auch Sturm, Schäden oder Arbeiten können den Aufstieg verhindern. Vor einer Wintertour wird der aktuelle Status geprüft.
 
 Bei Gewitter, Eis und starkem Wind bleibt man grundsätzlich unten. Die Turmtreppe kann eng sein; Gegenverkehr wird abgewartet und Kinder werden begleitet. Aussicht ist nie wichtiger als eine Absperrung.
 
-#### Zugang vom Stadtteil Sudmerberg
+## Zugang vom Stadtteil Sudmerberg
 
 Der praktische Start liegt im gleichnamigen Goslarer Stadtteil. Von regulären Straßen und Stellflächen führen markierte Wege bergauf in das Wald- und Offenland am Turm. Wohnstraßen, Einfahrten und Rettungswege bleiben frei. Wer aus der Goslarer Innenstadt startet, erhält eine längere Stadt- und Landschaftswanderung.
 
@@ -39,23 +39,18 @@ Als längere Stempeltour lässt sich HWN 108 Richtung Steinberg und Goslarer Wal
 
 Auch Radfahrende schieben auf schmalen oder stark frequentierten Zugängen und stellen Räder so ab, dass Treppe und Rettungsweg frei bleiben. Der Turm selbst wird ausschließlich zu Fuß bestiegen.
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Steinbergturm/Steinbergalm“ (HWN 111)**](/stempelstelle-111-steinbergturm-steinbergalm/)
 - [**„Liebesbank“ (HWN 112)**](/stempelstelle-112-liebesbank/)
 
-#### Anfahrt zur Stempelstelle
+## Anfahrt zur Stempelstelle
 
-Die Zielkoordinaten führen zum Stempelkasten, nicht automatisch zu einem legalen Parkplatz. Über diesen [📍 Google-Maps-Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.91484%2C%2010.46775) lässt sich HWN 108 öffnen.
+[HWN 108 in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.91484%2C%2010.46775). Wähle für die Anfahrt einen ausgewiesenen Parkplatz.
 
-<div class="android-only">
-  Auf einem Smartphone kann auch der
-  <a href="geo:51.91484,10.46775">🗺️ Geo-Link</a>
-  in einer Karten-App geöffnet werden.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.91484,10.46775">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Quellen und weiterführende Informationen
+## Quellen und weiterführende Informationen
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 108](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-108-sudmerberger-warte/)
 - [Stadt Goslar: Stadtteil Sudmerberg und Warte](https://www.goslar.de/stadt-und-verwaltung/goslars-stadt-und-ortsteile)

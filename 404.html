@@ -1,6 +1,8 @@
 ---
 layout: default
-title: 404
+title: Seite nicht gefunden
+robots: noindex,follow
+sitemap: false
 permalink: /404.html
 ---
 <style>
@@ -9,9 +11,8 @@ permalink: /404.html
     }
 </style>
 <div class="text-center">
-<h1 class="mt-5"><span class="badge badge-dark font-weight-normal">404</span></h1>
-<h1 class="display-1 mt-4 mb-4"> Seite nicht gefunden!</h1>
-<p>Bitte verwende die Suchleiste unten links oder besuche unsere Startseite!</p>
+<h1 class="mt-5 mb-4">Seite nicht gefunden</h1>
+<p>Eine Stempelstelle findest du über die Suche auf der Startseite oder in der <a href="{{ '/overview' | relative_url }}">Liste aller Stempelstellen</a>.</p>
 
 <a href="{{site.baseurl}}/" class="btn btn-primary"> Zurück zur Startseite &rarr;</a>
 </div>

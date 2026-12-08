@@ -17,7 +17,7 @@ Die Granetalsperre ist laut Harzer Wandernadel die jüngste Talsperre im Harz: S
 
 _Zuletzt geprüft: 30. Juli 2026. Wegen geotechnischer Untersuchungen ist der zentrale Parkplatz an der Granetalsperre vom 6. Juli bis voraussichtlich 30. November 2026 teilweise gesperrt. Auch die Dammkrone kann zeitweise geschlossen sein; die Harzwasserwerke nennen eine Umleitung unterhalb des Damms._
 
-#### HWN 110 kurz und knapp
+## HWN 110 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,40 +28,35 @@ _Zuletzt geprüft: 30. Juli 2026. Wegen geotechnischer Untersuchungen ist der ze
 | Einkehr | Steinbergalm oder später in Goslar; nichts am Kasten |
 | Koordinaten | 51.900581, 10.382222 |
 
-#### Kürzester Zustieg vom Steinberg
+## Kürzester Zustieg vom Steinberg
 
 Die offizielle HWN-Beschreibung empfiehlt den Parkplatz **„Unter den Eichen“** oberhalb des Goslarer Stadtteils Steinberg. Von dort führen ausgeschilderte Waldwege hinunter beziehungsweise südwestlich zum Ostufer. Plane nicht nur nach Luftlinie: Zwischen Parkplatz, Stempel und See liegen Abzweige, und nach Forstarbeiten kann ein vertrauter Weg anders aussehen. Eine aktuelle Wanderkarte oder ein offline gespeicherter Track ist sinnvoll.
 
 Der Zustieg ist technisch meist unkompliziert, umfasst aber Gefälle und Naturweg. Nach Regen können Schotter, Laub und aufgeweichte Stellen rutschig sein. Eine verlässliche Barrierefreiheit ist nicht ausgewiesen. Wer mit Kinderwagen unterwegs ist, sollte den aktuellen Zustand der Forstwege vor Ort beurteilen und eine Umkehrmöglichkeit einplanen.
 
-#### Runde mit Steinbergturm und Steinbergalm
+## Runde mit Steinbergturm und Steinbergalm
 
 Besonders stimmig ist die Verbindung mit [**Steinbergturm und Steinbergalm (HWN 111)**](/stempelstelle-111-steinbergturm-steinbergalm/). Du kannst zunächst zum Turm aufsteigen, die Aussicht nutzen und anschließend zum See absteigen. Die Steinbergalm ist eine mögliche Einkehr, ihre Öffnung kann jedoch wetter- oder veranstaltungsbedingt abweichen. Prüfe sie am Tourtag direkt beim Betrieb.
 
 Eine vollständige Seeumrundung ist deutlich länger als der direkte Stempelzustieg. Plane dafür ausreichend Zeit, Wasser und einen Rückweg zum gewählten Parkplatz. An der Dammkrone können die Bauarbeiten 2026 deine Runde verändern; folge der ausgeschilderten Umleitung und betrete keine abgesperrten Betriebsflächen.
 
-#### Jahreszeit und Sicherheit
+## Jahreszeit und Sicherheit
 
 Am offenen Ufer können Sonne und Wind stärker wirken als im Wald. Im Winter sind vereiste Wege und nicht geräumte Abschnitte möglich. Bei Sturm solltest du die Waldtour verschieben. Die aktuellen Hinweise der Harzwasserwerke und örtliche Sperrschilder haben Vorrang vor älteren Tourenbeschreibungen.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.900581%2C%2010.382222) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.900581%2C%2010.382222).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.900581,10.382222">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.900581,10.382222">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Steinbergturm“ (HWN 111)**](/stempelstelle-111-steinbergturm-steinbergalm/)
 - [**„Altarklippen“ (HWN 171)**](/stempelstelle-171-altarklippen-oberhalb-d-granestausees/)
 - [**„Heimberg“ (HWN 109)**](/stempelstelle-109-heimberg/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 110 / Granestausee](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-110-granestausee/)
 - [Harzwasserwerke: Granetalsperre und Verbundsystem](https://www.harzwasserwerke.de/wp-content/uploads/2023/11/Flyer_Granetalsperre.pdf)

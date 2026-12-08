@@ -15,7 +15,7 @@ Der **Wurmberg (971 m)** ist der höchste Berg Niedersachsens und nach dem Brock
 
 _Zuletzt geprüft: 30. Juli 2026. HWN 156 wird auf der aktuell geöffneten Defektseite der Harzer Wandernadel nicht als defekt geführt._
 
-#### HWN 156 kurz und knapp
+## HWN 156 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -26,13 +26,13 @@ _Zuletzt geprüft: 30. Juli 2026. HWN 156 wird auf der aktuell geöffneten Defek
 | Einkehr | Wurmberg-Alm, saisonale Änderungen möglich |
 | Koordinaten | 51.756443, 10.618694 |
 
-#### Gipfel zwischen Brocken und Braunlage
+## Gipfel zwischen Brocken und Braunlage
 
 Der Wurmberg liegt etwa drei Kilometer nördlich von Braunlage und knapp fünf Kilometer Luftlinie vom Brocken entfernt. Dazwischen verlaufen das Tal der Kalten Bode und die Landesgrenze zu Sachsen-Anhalt, die bis 1990 Teil der innerdeutschen Grenze war.
 
 1922 entstand auf dem Gipfel eine Skisprungschanze. Ihr 30 Meter hoher Anlaufturm diente zugleich als Aussichtspunkt. 1950 wurde daneben eine Baude errichtet, die heutige Wurmberg-Alm. Die baufällige Schanze wurde 2014 abgerissen. Heute steht auf dem Gipfel ein neuer, 32 Meter hoher Aussichtsturm mit eigenem Eintritt und wetterabhängigen Zeiten.
 
-#### Zu Fuß oder mit der Seilbahn
+## Zu Fuß oder mit der Seilbahn
 
 Aus Braunlage führen markierte Wege auf den Berg. Ein asphaltierter Weg ist etwa 4,5 Kilometer lang und kann laut Tourismusinformation auch mit Kinderwagen genutzt werden; er überwindet trotzdem rund 400 Höhenmeter. Andere Pfade sind kürzer, aber steiler und bei Nässe oder Eis anspruchsvoll.
 
@@ -40,34 +40,29 @@ Auch von Kaffeehorst, Königskrug oder Oderbrück lässt sich der Gipfel erwande
 
 Plane die Talfahrt nicht auf die letzte Minute. Eine verpasste letzte Gondel bedeutet einen längeren Abstieg.
 
-#### Einkehr, Turm und Familienangebote
+## Einkehr, Turm und Familienangebote
 
 Die Wurmberg-Alm nennt regulär täglich 9 bis 17 Uhr; in der Nebensaison können Zeiten abweichen. Stempelkasten, Restaurant, Seilbahn und Aussichtsturm sind getrennte Angebote mit eigenen Betriebszeiten. Kontrolliere alle benötigten Leistungen am Wandertag.
 
 Auf dem Gipfel gibt es außerdem Spiel- und Erlebnisangebote. Dadurch kann es an Wochenenden voll werden. Abseits der Anlagen gelten Wegegebot, Rücksicht und Leinenpflicht in angrenzenden Schutzbereichen. Wetterfeste Kleidung gehört selbst bei Talwärme in den Rucksack, denn am Gipfel sind Wind und Temperatur deutlich rauer.
 
-#### Stempel kombinieren
+## Stempel kombinieren
 
 Der **Grenzweg am Kaffeehorst (HWN 18)** liegt ungefähr zwei Kilometer entfernt und ist eine sinnvolle Ergänzung. **Naturmythenpfad (HWN 148)** eignet sich eher als separate Familienrunde. **Kapellenfleck (HWN 157)** liegt weiter südlich am Kaiserweg und gehört in eine eigene längere Tour.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.756443%2C%2010.618694) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.756443%2C%2010.618694).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.756443,10.618694">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.756443,10.618694">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Grenzweg am Kaffeehorst“ (HWN 18)**](/stempelstelle-018-grenzweg-am-kaffeehorst/)
 - [**„Naturmythenpfad“ (HWN 148)**](/stempelstelle-148-naturmythenpfad-nph/)
 - [**„Kapellenfleck“ (HWN 157)**](/stempelstelle-157-kappellenfleck/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 156 / Wurmberg-Baude](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-156-wurmberg-baude/)
 - [Braunlage Tourismus: Wurmberg und Gipfelangebote](https://www.braunlage.de/unsere-region/braunlage/wurmberg)

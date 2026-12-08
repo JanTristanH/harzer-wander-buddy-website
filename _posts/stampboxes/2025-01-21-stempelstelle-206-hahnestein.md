@@ -13,13 +13,13 @@ imageSource: '📷 [Hahnestein](https://commons.wikimedia.org/wiki/File:Hahneste
 
 Der Hahnestein liegt im Bergwald bei Hohegeiß zwischen dem Wanderparkplatz Bechlerstein und dem Hinteren Ebersberg. Der Stempelpunkt ist ein stilles Erinnerungsziel auf etwa 642 Metern Höhe, kein Aussichtsturm. Die Tour gewinnt ihren Charakter aus Wolfsbachtal, Bergwiesen und langen Waldwegen.
 
-#### Gedenkstein für Wilhelm Hahne
+## Gedenkstein für Wilhelm Hahne
 
 Der Stein erinnert an Wilhelm Hahne (1865–1952). Nach Darstellung der Harzer Wandernadel arbeitete er von seinem 15. bis zu seinem 85. Lebensjahr, insgesamt rund 70 Jahre, im Wald. Der Gedenkstein wurde noch zu seinen Lebzeiten 1951 gesetzt. Die Station erzählt damit von der körperlich schweren Forstarbeit, die Hohegeiß und viele Harzorte über Generationen prägte.
 
 Auch der Ausgangspunkt trägt Erinnerungskultur: Der Bechlerstein erinnert an Hermann Bechler, der 1886 in einem Schneesturm ums Leben kam. Beide Steine machen deutlich, wie ernst Wetter und Orientierung im Hochharz zu nehmen sind – selbst auf heute markierten Wegen.
 
-#### Wanderwege zum Hahnestein
+## Wanderwege zum Hahnestein
 
 - **Startpunkt:** Waldparkplatz „Bechlerstein“
   - **Route:** Über die Wolfsbachstraße, die Willibald-Ihmann-Köte und den Horizontalweg zum Hahnestein.
@@ -28,7 +28,7 @@ Auch der Ausgangspunkt trägt Erinnerungskultur: Der Bechlerstein erinnert an He
 
 Die Willibald-Ihmann-Köte ist ein Rastpunkt, aber keine verlässlich bewirtschaftete Hütte. Der Horizontalweg verteilt die Höhenmeter vergleichsweise gleichmäßig. Für eine längere Runde lässt sich [**Dicke Tannen (HWN 45)**](/stempelstelle-045-dicke-tannen/) einbauen; Rückweg und Gesamtanstieg werden vorab auf einer aktuellen Karte geprüft.
 
-#### Natur und Wegverhältnisse
+## Natur und Wegverhältnisse
 
 Das Wolfsbachtal ist Teil einer vielfältigen Landschaft aus Bergwiesen, Bachläufen und Wald. Ein Natura-2000-Tipp des Regionalverbands Harz erläutert die Schutzwerte des Gebiets. Blumenwiesen werden nicht betreten, Pflanzen nicht gepflückt und Hunde besonders während Brut- und Setzzeit eng geführt.
 
@@ -42,22 +42,17 @@ Der Hintere Ebersberg erreicht etwa 686 Meter und prägt das Höhenprofil, auch 
 
 Hohegeiß besitzt artenreiche Bergwiesen, die vor allem im Frühsommer auffallen. Sie werden ausschließlich vom Weg aus betrachtet. Wer von Bechlerstein aus startet, kann am Gedenkort kurz die Wetterentwicklung prüfen: Ziehen Wolken über die Höhen, ist eine verkürzte Runde vernünftiger als der zusätzliche Abstecher zu den Dicken Tannen.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.675388%2C10.641583) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.675388%2C10.641583).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.675388,10.641583">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.675388,10.641583">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Dicke Tannen“ (HWN 45)**](/stempelstelle-045-dicke-tannen/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 206](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-206-hahnestein/)
 - [Regionalverband Harz: Natura-2000-Tipp Bergwiesen und Wolfsbachtal bei Hohegeiß](https://harzregion.de/downloads.html?file=files%2Frvh%2Fcontent%2Fdownload%2Fnatur_erleben%2Fnatura-tipp%2FNATURA_Tipp_16_Bergwiesen_und_Wolfsbachtal_bei_Hohegeiss.pdf)

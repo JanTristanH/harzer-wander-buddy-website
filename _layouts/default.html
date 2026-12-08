@@ -89,24 +89,16 @@
     <a class="navbar-brand-noMarginTop" href="{{ site.baseurl }}/">
         <div style="white-space: nowrap;">
             <img src="{{ site.baseurl }}/{{ site.logo }}" alt="Logo - {{ site.name }}">
-            <h4 style="display: inline-block; vertical-align: middle; color: #189726;">{{ site.title }}</h4>
+            <span class="h4" style="display: inline-block; vertical-align: middle; color: #189726;">{{ site.title }}</span>
         </div>
     </a>  
    
 
-    <!-- Site Tag
-    ================================================== -->
-    {% if page.url == '/' %}
-        <p class="sitetag">
-            {{ site.description }}
-        </p>
-    {% endif %}
-
     <!-- Content
     ================================================== -->
-    <div class="main-content">
+    <main class="main-content">
         {{ content }}
-    </div>
+    </main>
 
     {% if site.mailchimp-list %}
     <!-- Newsletter
@@ -138,7 +130,7 @@
                 <a href="/privacy-policy">Datenschutzerklärung</a>
             </div>
             <div class="col-md-3 col-sm-12 text-center text-lg-left">
-                <a href="{{ site.baseurl }}/app-waitlist">Warteliste zur App <span class="badge badge-primary">NEU</span></a>
+                <a href="{{ site.baseurl }}/app-waitlist">Warteliste zur App</a>
             </div>
             <div class="col-md-3 col-sm-12 text-center text-lg-right">    
                 <a target="_blank" href="https://www.wowthemes.net/memoirs-free-jekyll-theme/">Memoirs Jekyll Theme</a> by WowThemes.net

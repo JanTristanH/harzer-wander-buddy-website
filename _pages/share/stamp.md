@@ -1,6 +1,6 @@
 ---
 layout: share
-title: Stempelstelle teilen
+title: Geteilte Stempelstelle
 permalink: /share/stamp/
 comments: false
 share_kind: stamp
