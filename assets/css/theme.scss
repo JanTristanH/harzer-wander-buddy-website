@@ -193,10 +193,13 @@ img, img:hover {
     left: 0;
     height: 100%;
     width: 420px;
+    max-width: 100%;
+    transform-origin: 40px 40px;
+    transition: transform 180ms ease-out;
     background: #fff;
     padding: 0;
     margin: 0;
-    transform: translate(-100%, 0);
+    transform: translateX(-105%) scale(.96);
     z-index: 1022;
     &.active {
         transform: translate(0%, 0);
@@ -247,14 +250,22 @@ img, img:hover {
         margin-right: 7px;
     }
     .card {
-        border:0;
+        width: 100%;
+        padding: 5px;
+        border: 1px solid rgba(14, 57, 34, .15);
+        border-radius: 16px;
+        box-shadow: 0 1px 2px rgba(14, 57, 34, .06), 0 4px 12px rgba(14, 57, 34, .05), 0 12px 24px rgba(14, 57, 34, .03);
         &:hover {           
            .card-title a { 
                 background-size: 100% 100%;
             }
         }
     }
+    .maxthumb img {
+        border-radius: 10px;
+    }
     .card-title {
+        text-wrap: balance;
         font-weight:700;
         font-size:22px;
         line-height:1.4;
@@ -335,6 +346,7 @@ img, img:hover {
 
 //pagination
 .pagination {
+    font-variant-numeric: tabular-nums;
     justify-content:center;
     a {
         background: rgba(0,0,0,0.05);
@@ -594,8 +606,8 @@ img, img:hover {
     margin: 0 0 2.5rem;
     padding: 1.5rem;
     background: $gray-100;
-    border: 1px solid $gray-200;
-    border-radius: 0.5rem;
+    border: 1px solid rgba(14, 57, 34, .18);
+    border-radius: 0.75rem;
 
     h1 {
         margin-bottom: 0.35rem;
@@ -617,6 +629,24 @@ img, img:hover {
 
     .btn {
         flex: 0 0 auto;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25);
+        transition: transform 140ms ease-out;
+
+        &:active {
+            transform: scale(.98);
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #menu, .home-search-form .btn, .blog-grid-item .card-title a {
+        transition: none;
+    }
+    .home-search-form .btn:active {
+        transform: none;
+    }
+    .firstpage .blog-grid-item:nth-child(-n+3) {
+        animation: none;
     }
 }
 
