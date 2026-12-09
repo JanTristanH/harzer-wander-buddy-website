@@ -17,7 +17,7 @@ Der Landschaftskünstler **Hermann Prigann** schuf den Ring aus Totholz. Das Wer
 
 _Zuletzt geprüft: 30. Juli 2026. Die Grenzlandschaft ist frei zugänglich; saisonale Öffnungszeiten des kleinen Museums und aktuelle Wegzustände bitte vor der Anreise prüfen._
 
-#### HWN 46 kurz und knapp
+## HWN 46 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,7 +28,7 @@ _Zuletzt geprüft: 30. Juli 2026. Die Grenzlandschaft ist frei zugänglich; sais
 | Zugang | Freilandmuseum ganzjährig frei; im Winter wetterabhängige Einschränkungen möglich |
 | Koordinaten | 51.69360, 10.66670 |
 
-#### Drei offizielle Rundwege
+## Drei offizielle Rundwege
 
 Der Tourismusbetrieb Oberharz am Brocken stellt drei passende Routen bereit:
 
@@ -38,13 +38,13 @@ Der Tourismusbetrieb Oberharz am Brocken stellt drei passende Routen bereit:
 
 Auf den längeren Varianten wechseln Waldwege und historische Grenzwege. Alte Betonplatten können uneben, nach Regen glatt und im Winter verschneit sein. Die Zeitangaben sind reine Planungswerte; für Tafeln und Museumsbesuch solltest du zusätzliche Zeit einrechnen.
 
-#### Freilandmuseum oder kleines Grenzmuseum?
+## Freilandmuseum oder kleines Grenzmuseum?
 
 Der Stempelkasten befindet sich im **frei zugänglichen Außengelände** am Ring der Erinnerung. Das kleine Grenzmuseum liegt dagegen im früheren Bahnhofsgebäude von Sorge und zeigt unter anderem ein Modell der Grenzanlagen sowie Gegenstände aus dem Alltag von Grenztruppen und Bewohnern des Sperrgebiets.
 
 Die Öffnung des kleinen Museums ist saisonal und kann sich ändern. Informiere dich daher direkt beim Grenzmuseum. Für die Wanderung und HWN 46 bist du nicht auf die Gebäudeöffnung angewiesen. Das Freilandmuseum ist grundsätzlich ganzjährig zugänglich; von November bis März können Schnee und Glätte den Besuch einschränken.
 
-#### Anreise, Familien und ÖPNV
+## Anreise, Familien und ÖPNV
 
 Für die kurze und mittlere Runde parkst du an den jeweils genannten offiziellen Startpunkten. Sorge besitzt außerdem einen Bahnhof der Harzer Schmalspurbahnen. Damit lässt sich die Anreise ohne Auto planen; Fahrplan und mögliche Saisonverbindungen solltest du vorab prüfen.
 
@@ -52,18 +52,13 @@ Die kurze Runde ist auch für geschichtsinteressierte Familien sinnvoll. Kinder 
 
 Wer einen zweiten landschaftlichen Schwerpunkt setzen möchte, kann anschließend [**Dicke Tannen (HWN 45)**](/stempelstelle-045-dicke-tannen/) besuchen. Eine direkte Kombination zu Fuß sollte anhand einer aktuellen Wanderkarte geplant werden.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.69360%2C%2010.66670) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.69360%2C%2010.66670).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.69360,10.66670">🗺️ Link</a> 
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.69360,10.66670">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Kapitelsberg“ (HWN 44)**](/stempelstelle-044-kapitelsberg/)
 - [**„Dicke Tannen“ (HWN 45)**](/stempelstelle-045-dicke-tannen/)
@@ -71,7 +66,7 @@ Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destinat
 
 Mehr HWN-Stempelstellen findest du in der [**HWN-Stempelstellen-Übersicht**](/overview).
 
-#### Quellen und weiterführende Informationen
+## Quellen und weiterführende Informationen
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 46](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-46-grenzmuseum-am-ring-der-erinnerung/)
 - [Oberharz am Brocken: offizielle Tourentipps Sorge mit Strecken, Zeiten und Startpunkten](https://www.oberharzinfo.de/touren-sorge)

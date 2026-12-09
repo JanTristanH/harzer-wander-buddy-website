@@ -17,7 +17,7 @@ Wer von Mägdesprung her wandert, erlebt diese Geschichte nicht nur am Ziel. Das
 
 _Zuletzt geprüft: 30. Juli 2026. Verlasse dich bei Einkehr und Rückfahrt nicht auf ältere Tourenberichte; prüfe Öffnungszeiten und Fahrpläne aktuell._
 
-#### HWN 179 kurz und knapp
+## HWN 179 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,19 +28,19 @@ _Zuletzt geprüft: 30. Juli 2026. Verlasse dich bei Einkehr und Rückfahrt nicht
 | ÖPNV | Selketalbahn oder Bus 242 bis Mägdesprung |
 | Koordinaten | 51.668556, 11.165806 |
 
-#### Ab Mägdesprung und Carlswerk
+## Ab Mägdesprung und Carlswerk
 
 Der nachvollziehbarste Zugang beginnt in **Mägdesprung**. Vom Carlswerk folgst du dem gut ausgeschilderten Selketalstieg durch das Tal, am Herzog-Alexis-Erbstollen vorbei, bis zum IV. Hammer. Der Weg verläuft überwiegend talnah, kann nach Regen aber schlammig und auf kurzen Abschnitten wurzelig oder steinig sein.
 
 Am Carlswerk gibt es einen kleinen Parkplatz; weitere Stellflächen liegen nach Angaben der Tourist-Information in den angrenzenden Straßen. Parke so, dass Anwohner, Bus und Rettungswege nicht behindert werden. Das Carlswerk selbst ist ein sehenswertes technisches Denkmal mit historischen Maschinen, seine Öffnungszeiten sind jedoch unabhängig von der Wanderroute.
 
-#### Anreise mit Selketalbahn oder Bus
+## Anreise mit Selketalbahn oder Bus
 
 Der **Bahnhof Mägdesprung** liegt laut Harzgerode Tourismus etwa fünf Gehminuten vom Carlswerk entfernt. Er wird von der Selketalbahn bedient. Alternativ fährt die Buslinie 242 nach Mägdesprung. Prüfe die Tagesverbindungen vorab: Auf Nebenstrecken können Takt, Saisonverkehr und letzte Rückfahrt den Tourenrahmen bestimmen.
 
 Diese Anreise ist auch für eine Streckenwanderung praktisch, weil du nicht zwingend zum Auto zurückmusst. Beachte jedoch, dass **Selkemühle keinen ÖPNV-Anschluss** hat. Wer bis dorthin weiterwandert, benötigt einen geplanten Rückweg oder eine Abholung.
 
-#### Selketalstieg-Etappe ab Alexisbad
+## Selketalstieg-Etappe ab Alexisbad
 
 Die veröffentlichte dritte Etappe des Selketalstiegs führt vom **Bahnhof Alexisbad bis Selkemühle** und passiert HWN 179. Für die gesamte Streckentour werden **11,8 km**, etwa **3:25 Stunden**, **143 Höhenmeter Aufstieg** und **214 Höhenmeter Abstieg** angegeben. Plane zusätzliche Zeit für Stempel, Denkmale und Pausen ein.
 
@@ -53,7 +53,7 @@ Auf dieser Etappe lassen sich mehrere Ziele verbinden:
 
 Die vollständige Kombination verlangt Kondition und saubere Logistik. Für Familien ist der kürzere Hin- und Rückweg ab Mägdesprung meist übersichtlicher. Ein Kinderwagen ist auf dem gesamten Selketalstieg nicht verlässlich einsetzbar, weil Wegoberfläche und Zustand wechseln.
 
-#### Praktische Hinweise
+## Praktische Hinweise
 
 Die Harzer Wandernadel beschreibt am IV. Hammer einen Waldgasthof in einer 1857 erbauten Schieferscheune. Aktuelle, belastbare Öffnungszeiten ließen sich bei der Prüfung nicht bestätigen. Nimm deshalb ausreichend Wasser und Proviant mit und betrachte jede Einkehr als Bonus, nicht als Voraussetzung.
 
@@ -61,18 +61,13 @@ Bleibe im kleinen Ort auf dem öffentlichen Weg und respektiere Privatgrundstüc
 
 
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.668556%2C%2011.165806) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.668556%2C%2011.165806).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.668556,11.165806">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.668556,11.165806">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Verlobungsurne“ (HWN 177)**](/stempelstelle-177-verlobungsurne-alexisbad/)
 - [**„Schirm“ (HWN 182)**](/stempelstelle-182-schirm/)
@@ -81,7 +76,7 @@ Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destinat
 - [**„Bremer Teich“ (HWN 196)**](/stempelstelle-196-bremer-teich/)
 - [**„Burgruine Anhalt“ (HWN 197)**](/stempelstelle-197-burgruine-anhalt/)
 
-#### Quellen und weiterführende Informationen
+## Quellen und weiterführende Informationen
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 179](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-179-iv-friedrichshammer/)
 - [Harzgerode Tourismus: Mägdesprung, Industriegeschichte und Anreise](https://www.harzgerode-tourismus.de/unsere-orte/maegdesprung/)

@@ -15,19 +15,19 @@ Die **Wasserkunst im Thumkuhlental** macht historische Bergbautechnik im Geländ
 
 Der Platz ist frei zugänglich, aber kein Spielgerät. Bewegliche beziehungsweise hölzerne Bauteile, Gräben und feuchte Bachränder verlangen Abstand. Die historischen Stollen dürfen nicht betreten werden. Nach Starkregen kann das schmale Tal matschig sein; bei Sturm sollte wegen der bewaldeten Hänge auf einen Besuch verzichtet werden.
 
-#### Bergbau und Wasserhebung
+## Bergbau und Wasserhebung
 
 Im Hasseröder Revier wurden über Jahrhunderte unter anderem Kobalt-, Kupfer-, Blei- und Silbererze gesucht. Der UNESCO-Geopark beschreibt den Abbau von Kobalterz in der ersten Hälfte des 17. Jahrhunderts und die Zerstörung früherer Anlagen durch ein Hochwasser Ende des 18. Jahrhunderts. Eine Wasserkunst übertrug die Kraft eines Wasserrades über Gestänge zu Pumpen, die Grubenwasser hoben. Die heutige Demonstrationsanlage zeigt dieses Prinzip anschaulich.
 
 Im 20. Jahrhundert suchte die Wismut im Revier nach Uran. Eine wirtschaftliche Uranvererzung wurde in der Grube „Aufgeklärtes Glück“ nicht nachgewiesen. Der Lehrpfad verbindet damit frühneuzeitlichen Erzbergbau, moderne Prospektion und die Geologie des Harznordrandes.
 
-#### Start am Lossen-Denkmal
+## Start am Lossen-Denkmal
 
 Ein geeigneter Ausgangspunkt ist der Waldparkplatz oberhalb des **Lossen-Denkmals** an der Straße von Hasserode nach Drei Annen Hohne. Das 1896 errichtete Denkmal erinnert an den Geologen Karl August Lossen. Sein Obelisk besteht aus Granit der Leistenklippen; am Sockel sind weitere Harzgesteine versammelt. Vom Parkplatz folgt man dem Bach „Braunes Wasser“ und den Lehrpfadmarkierungen talaufwärts zur Wasserkunst.
 
 Eine offizielle geführte Geotopwanderung der Stadt Wernigerode beschrieb für den erweiterten Weg etwa fünf Kilometer und rund 250 Höhenmeter. Für den direkten Stempelzustieg fällt die Strecke kürzer aus; wer den Lehrpfad vollständig erleben möchte, plant die längere Runde. Befestigte Forstwege wechseln mit feuchten, wurzeligen Passagen. Die korrigierten Zielkoordinaten lauten **51.808239, 10.726790**.
 
-#### Ausrüstung und Kombinationen
+## Ausrüstung und Kombinationen
 
 Im schattigen Tal bleibt es länger kühl und feucht. Griffige Schuhe sind ganzjährig sinnvoll, im Winter können Bachnähe und Holzbauteile vereisen. Mobilfunkempfang ist nicht überall sicher; Karte oder Offline-Navigation helfen an Abzweigen. Eine bewirtschaftete Einkehr direkt an HWN 85 gibt es nicht.
 
@@ -35,24 +35,19 @@ Ohne Auto lässt sich die Tour schon in Hasserode beginnen. Der Geopark nennt de
 
 Für eine größere Wanderung lässt sich das Tal in Richtung Ottofelsen, Steinerne Renne oder Mönchsbuche erweitern. Diese Ziele liegen deutlich höher und machen aus dem kurzen Lehrpfadbesuch eine Bergtour. Vorher sollten aktuelle Forsthinweise und die Defektmeldungen der Harzer Wandernadel geprüft werden.
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Ottofelsen“ (HWN 27)**](/stempelstelle-027-ottofelsen/)
 - [**„Steinerne Renne“ (HWN 28)**](/stempelstelle-028-gasthaus-steinerne-renne/)
 - [**„Mönchsbuche“ (HWN 26)**](/stempelstelle-026-moenchsbuche/)
 
-#### Anfahrt zur Stempelstelle
+## Anfahrt zur Stempelstelle
 
-Die Zielkoordinaten führen zum Stempelkasten, nicht automatisch zu einem legalen Parkplatz. Über diesen [📍 Google-Maps-Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.808239%2C%2010.726790) lässt sich HWN 85 öffnen.
+[HWN 85 in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.808239%2C%2010.726790). Wähle für die Anfahrt einen ausgewiesenen Parkplatz.
 
-<div class="android-only">
-  Auf einem Smartphone kann auch der
-  <a href="geo:51.808239,10.726790">🗺️ Geo-Link</a>
-  in einer Karten-App geöffnet werden.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.808239,10.726790">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Quellen und weiterführende Informationen
+## Quellen und weiterführende Informationen
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 85](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-85-wasserkunst-thumkuhlental/)
 - [UNESCO-Geopark Harz: Lossen-Denkmal und Thumkuhlental](https://www.harzregion.de/files/rvh/content/download/geopark/landmarken_flyer/Landmarke04/Landmarke04-Brocken_2024_de.pdf)

@@ -15,7 +15,7 @@ Der **Maaßener Gaipel** liegt oberhalb von Lautenthal am Kranichberg. HWN 107 v
 
 Der Harzklub-Zweigverein Lautenthal errichtete das Ausflugshaus 1924; 1978 wurde es modernisiert und erweitert. Gastronomie ist ein Zusatzangebot, keine Voraussetzung für den Stempel. Öffnungszeiten können sich ändern und werden direkt beim Betrieb geprüft, bevor eine Tour auf eine Einkehr ausgerichtet wird.
 
-#### Bergbauerlebnispfad am Kranichberg
+## Bergbauerlebnispfad am Kranichberg
 
 Rund um den Gaipel sind Spuren von Schächten, Fördertechnik, Wasserführung und Halden erhalten. Der Bergbauerlebnispfad ordnet diese Zeugnisse ein. Man bleibt auf markierten Wegen und betritt keine Mundlöcher oder abgesperrten Betriebsreste. Der Standort zeigt besonders gut, wie dicht technische Anlagen und Waldwege in Lautenthals Bergbaulandschaft beieinanderliegen.
 
@@ -23,13 +23,13 @@ Schon vor dem Bau der Gaststätte war das frühere Gaipelhaus neben Schacht und 
 
 Ein Pferdegöpel arbeitete langsam, aber mit großer Kraft. Die kreisförmige Bewegung der Tiere wurde auf die Förderanlage übertragen. Wer die sichtbaren Relikte mit diesem Prinzip betrachtet, versteht besser, warum Gebäude, Schacht und Wege an genau dieser Stelle zusammenliegen.
 
-#### Zustiege aus Lautenthal, Wildemann und Hahnenklee
+## Zustiege aus Lautenthal, Wildemann und Hahnenklee
 
 Die offizielle Stempelseite nennt eine Zufahrt an der Straße von Lautenthal nach Bockswiese. Für eine echte Wanderung bietet sich Lautenthal an. Von Wildemann führt eine leichte Route entlang des Lautenthaler Grabens zum Gaipel. Der historische Graben verläuft vergleichsweise gleichmäßig, dennoch kommen An- und Abstiege hinzu.
 
 Eine deutlich längere offizielle Runde startet am Kurhaus Hahnenklee. Harzinfo nennt **11,14 Kilometer**, etwa 215 Höhenmeter und eine anspruchsvolle Bewertung. Sie quert die L516 und verlangt dort besondere Vorsicht. Diese Variante ist keine kurze Alternative zum direkten Aufstieg.
 
-#### Praktische Planung
+## Praktische Planung
 
 Forstwege können nach Regen schlammig sein; auf Grabenwegen sind feuchte Kanten möglich. Im Winter hält sich Eis an schattigen Hängen. Für den Abstieg nach Lautenthal gehören Lampe und Karte in der dunklen Jahreszeit mit. Buslinien verbinden Orte im Oberharz, ihre Takte werden aber aktuell geprüft.
 
@@ -39,23 +39,18 @@ Bei einer geplanten Einkehr werden Ruhetage und Küchenschluss direkt kontrollie
 
 Auf dem Rückweg nach Lautenthal lohnt ein ruhiges Tempo: Die Aussicht über die Bergstadt wechselt an mehreren Stellen und erklärt die Lage der früheren Gruben am Hang.
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Schöne Aussicht Bielstein“ (HWN 106)**](/stempelstelle-106-schoene-aussicht-bielstein/)
 - [**„Unterer Grumbacher Teich“ (HWN 113)**](/stempelstelle-113-grumbacher-teich/)
 
-#### Anfahrt zur Stempelstelle
+## Anfahrt zur Stempelstelle
 
-Die Zielkoordinaten führen zum Stempelkasten, nicht automatisch zu einem legalen Parkplatz. Über diesen [📍 Google-Maps-Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.86360%2C%2010.29024) lässt sich HWN 107 öffnen.
+[HWN 107 in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.86360%2C%2010.29024). Wähle für die Anfahrt einen ausgewiesenen Parkplatz.
 
-<div class="android-only">
-  Auf einem Smartphone kann auch der
-  <a href="geo:51.86360,10.29024">🗺️ Geo-Link</a>
-  in einer Karten-App geöffnet werden.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.86360,10.29024">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Quellen und weiterführende Informationen
+## Quellen und weiterführende Informationen
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 107](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-107-maassener-gaipel/)
 - [Harzer Tourismusverband: Rundweg Hahnenklee–Maaßener Gaipel](https://www.harzinfo.de/erlebnisse/tour/maassener-gaipel-rundwanderweg-hahnenklee-maassner-gaipel-lautenthal)

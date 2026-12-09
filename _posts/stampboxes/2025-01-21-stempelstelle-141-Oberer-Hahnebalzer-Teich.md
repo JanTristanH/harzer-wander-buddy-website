@@ -16,7 +16,7 @@ Der **Obere Hahnebalzer Teich** ist der dauerhafte Standort der Harzer-Wandernad
 
 _Zuletzt geprüft: 30. Juli 2026. Die dauerhafte Verlegung ist auf der offiziellen HWN-Defekt- und Hinweisseite dokumentiert; HWN 141 wird dort nicht als aktuell defekter Stempel geführt._
 
-#### HWN 141 kurz und knapp
+## HWN 141 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -27,41 +27,36 @@ _Zuletzt geprüft: 30. Juli 2026. Die dauerhafte Verlegung ist auf der offiziell
 | Besonderheit | UNESCO-Welterbe Oberharzer Wasserwirtschaft |
 | Koordinaten | 51.784752, 10.286183 |
 
-#### Bergbauteich mit heutiger Nutzung
+## Bergbauteich mit heutiger Nutzung
 
 Der Teich entstand im 17. Jahrhundert als Teil der Oberharzer Wasserwirtschaft. Sein etwa acht Meter hoher Damm staut das Wasser auf ungefähr 130 Meter Länge. Wie die anderen Bergbauteiche war er kein Landschaftsschmuck, sondern Energiespeicher: Über Gräben und Gefälle gelangte Wasser dorthin, wo es Räder, Pumpen und Förderanlagen der Erzgruben antrieb.
 
 Das gesamte System aus Teichen, Gräben und Wasserläufen gehört heute zum UNESCO-Welterbe. Nach Angaben der Welterbe-Stiftung sind 107 Teiche erhalten, von denen zahlreiche weiterhin genutzt werden. Am Oberen Hahnebalzer Teich trifft diese Technikgeschichte auf einen beliebten, sauberen Bergteich. Baden ist nur auf eigene Verantwortung und dort sinnvoll, wo Zugang und örtliche Regeln es zulassen; offizielle Hinweise am Ufer haben Vorrang.
 
-#### Zustieg ab Prinzenteich
+## Zustieg ab Prinzenteich
 
 Als Ausgangspunkt nennt die Harzer Wandernadel zwei ausgewiesene Wanderparkplätze im Bereich **Prinzenteich**. Von dort folgst du dem Harzer Försterstieg beziehungsweise der lokalen Beschilderung zum Oberen Hahnebalzer Teich. Der Försterstieg verbindet auf rund 60 Kilometern Goslar und Riefensbeek-Kamschlacken und führt durch die Talsperren- und Teichlandschaft des Westharzes.
 
 Die Wege sind überwiegend gut wanderbar, aber nicht durchgehend barrierefrei. Nasse Wurzeln, weicher Boden und Schnee können den Zustieg erschweren. Rund um die Teiche gibt es sensible Ufer, Dämme und wasserwirtschaftliche Anlagen; bleibe auf freigegebenen Wegen und halte Hunde nahe bei dir.
 
-#### Runde mit Kayser-Eiche
+## Runde mit Kayser-Eiche
 
 Eine passende Verlängerung führt zur **Kayser-Eiche (HWN 131)**. So kombinierst du Wasserbau, Försterstieg und eine geschützte Rastmöglichkeit. Auch der **Bärenbrucher Teich (HWN 137)** passt thematisch, liegt aber weiter nordöstlich und wird derzeit offiziell als defekt geführt. Für die kurze HWN-141-Tour nimmst du Proviant selbst mit, denn am Teich gibt es keine verlässliche Einkehr.
 
-Prüfe vor dem Start nicht nur den Stempelstatus, sondern auch deine gespeicherte Route. Wer noch „Lasfelder Tränke“ als Ziel sieht, verwendet sehr wahrscheinlich veraltete Daten.
+Prüfe vor dem Start den Stempelstatus und deine gespeicherte Route. Wer noch „Lasfelder Tränke“ als Ziel sieht, verwendet sehr wahrscheinlich veraltete Daten.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.784752%2C%2010.286183) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.784752%2C%2010.286183).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.784752,10.286183">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.784752,10.286183">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Kayser-Eiche“ (HWN 131)**](/stempelstelle-131-kaysereiche-schutzhuette/)
 - [**„Bärenbrucher Teich“ (HWN 137)**](/stempelstelle-137-baerenbrucher-teich/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 141 / Oberer Hahnebalzer Teich](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-141-oberer-hahnebalzer-teich/)
 - [Harzer Wandernadel: aktuelle Defekte, Verlegungen und Wegesperrungen](https://www.harzer-wandernadel.de/defektmeldungen/)

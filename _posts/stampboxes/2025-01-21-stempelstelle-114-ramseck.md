@@ -17,7 +17,7 @@ Der Ort verbindet Waldwanderung und Bergbaugeschichte besonders anschaulich. Am 
 
 _Zuletzt geprüft: 30. Juli 2026. Die Wege liegen im Wirtschaftswald. Nach Sturm oder wegen Waldarbeiten sind kurzfristige Sperrungen möglich; örtliche Hinweise haben Vorrang._
 
-#### HWN 114 kurz und knapp
+## HWN 114 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,7 +28,7 @@ _Zuletzt geprüft: 30. Juli 2026. Die Wege liegen im Wirtschaftswald. Nach Sturm
 | Einkehr | Rammelsberg, Maltermeisterturm oder Goslar |
 | Koordinaten | 51.888481, 10.426678 |
 
-#### Aufstieg vom Besucherbergwerk
+## Aufstieg vom Besucherbergwerk
 
 Der Bereich am **Weltkulturerbe Rammelsberg (HWN 91)** ist der naheliegende Start. Von dort führt die Wanderung auf markierten Waldwegen bergauf zum Ramseck. Die Strecke ist nicht sehr lang, sammelt aber Höhenmeter. Plane für den Abstieg ausreichend Zeit ein und wähle bei Nässe eine Route ohne unnötig steile Abkürzungen.
 
@@ -36,34 +36,29 @@ Die Sparkassenhütte ist dabei zugleich Standortmarke und Wetterschutz. Der eige
 
 Parkplätze am Museum sind in erster Linie für dessen Gäste bestimmt; beachte die aktuelle Beschilderung und weiche bei Bedarf auf öffentliche Parkmöglichkeiten aus. Das Museum liegt außerdem im Goslarer Busnetz. Wer Führung und Wanderung kombiniert, sollte wegen begrenzter Führungskapazitäten vorab reservieren.
 
-#### Große Goslarer Runde
+## Große Goslarer Runde
 
 Die von Goslar Marketing veröffentlichte Runde **„Kaiserpfalz und Maltermeister Turm“** führt über das Ramseck. Sie ist 10,43 Kilometer lang, umfasst rund 330 Höhenmeter und wird mit etwa 3:30 Stunden angegeben. Start ist im südlichen Goslar an der Kreuzung Nonnenweg/Am Beek. Für Aussicht, Einkehr und Besichtigungen solltest du mehr Zeit einrechnen.
 
 Diese Variante verbindet Stadt, Bergbau und Wald, verlangt aber Kondition. Straßenquerungen, steinige Waldwege und Gefällestrecken machen sie für einen normalen Kinderwagen ungeeignet. Wandergewohnte Familien können Abschnitte verkürzen oder am Rammelsberg starten.
 
-#### Versorgung und Nachbarziele
+## Versorgung und Nachbarziele
 
 An der Sparkassenhütte gibt es keine bewirtschaftete Versorgung. Nimm Wasser mit. Einkehrmöglichkeiten befinden sich am Besucherbergwerk, am Maltermeisterturm oder nach der Rückkehr in Goslar; Öffnungszeiten immer aktuell prüfen. [**Steinbergturm (HWN 111)**](/stempelstelle-111-steinbergturm-steinbergalm/) und [**Sudmerberger Warte (HWN 108)**](/stempelstelle-108-sudmerberger-warte/) sind weitere Goslarer Ziele, liegen aber nicht auf der kurzen Ramseck-Tour.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.888481%2C%2010.426678) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.888481%2C%2010.426678).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.888481,10.426678">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.888481,10.426678">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Weltkulturerbe Rammelsberg“ (HWN 91)**](/stempelstelle-091-weltkulturerbe-rammelsberg/)
 - **Maltermeisterturm** (ohne reguläre HWN-Nummer)
 - [**„Sudmerberger Warte“ (HWN 108)**](/stempelstelle-108-sudmerberger-warte/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 114 / Ramseck](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-114-ramseck/)
 - [Harzer Tourismusverband und Goslar Marketing: Rundtour über das Ramseck](https://www.harzinfo.de/erlebnisse/tour/kaiserpfalz-und-maltermeister-turm)

@@ -15,7 +15,7 @@ Die **Köte Schindelkopf (HWN 143)** steht auf rund 550 Metern Höhe südwestlic
 
 _Zuletzt geprüft: 30. Juli 2026. HWN 143 wird auf der aktuell geöffneten Defektseite der Harzer Wandernadel nicht als defekt geführt._
 
-#### HWN 143 kurz und knapp
+## HWN 143 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -26,7 +26,7 @@ _Zuletzt geprüft: 30. Juli 2026. HWN 143 wird auf der aktuell geöffneten Defek
 | Versorgung | Schutzhütte, keine bewirtschaftete Baude |
 | Koordinaten | 51.723221, 10.336278 |
 
-#### Warum steht hier eine Köte?
+## Warum steht hier eine Köte?
 
 Köhler mussten ihre Meiler über viele Tage und Nächte überwachen. Temperatur und Luftzufuhr entschieden darüber, ob aus geschichtetem Holz brauchbare Holzkohle wurde oder der Meiler verbrannte. Die einfachen Hütten boten während dieser Arbeit einen Schlaf- und Schutzplatz. Holzkohle war für Hüttenwerke und Erzverhüttung im Harz ein unverzichtbarer Brennstoff.
 
@@ -34,37 +34,32 @@ Die heutige Köte am Schindelkopf ist keine historische Originalhütte und kein 
 
 Die Lage am südwestlichen Rand des Acker-Höhenzugs erklärt den Blick: Unterhalb liegt die Sösetalsperre, dahinter öffnet sich das Harzvorland bei Osterode. Junge Bäume oder dichter Sommerbewuchs können einzelne Sichtachsen einschränken. Die Köte bleibt trotzdem ein sinnvoller Pausenpunkt zwischen dem langen Talaufstieg und dem Weiterweg zur Hanskühnenburg.
 
-#### Zustieg von der Sösetalsperre
+## Zustieg von der Sösetalsperre
 
 Den kürzesten offiziellen Ausgangspunkt nennt die Harzer Wandernadel an der **Waldvogelstation** oberhalb eines Wanderparkplatzes an der Sösetalsperre. Folge der Beschilderung zum Schindelkopf. Die genaue Weglänge hängt von der gewählten Parkfläche und möglichen Umleitungen ab; plane nicht allein nach einem Karten-Pin.
 
 Die Sösetalsperre wurde zwischen 1928 und 1931 gebaut und war die erste Talsperre der Harzwasserwerke. Sie erfüllt Aufgaben für Trinkwasser, Hochwasserschutz, Niedrigwasser und Energie. Rund um die Vorsperre und die B 498 kann es wegen Bauarbeiten oder Verkehrssperren zu Änderungen kommen. Prüfe die aktuelle Meldung der Stadt Osterode, bevor du diese Anfahrt wählst.
 
-#### Alternative aus Osterode
+## Alternative aus Osterode
 
 Vom **Fuchshaller Weg** in Osterode führt eine längere Waldroute über den Nassen Weg zur Köte. Diese Variante eignet sich, wenn der Wandertag nicht an der Talsperre beginnen soll. Sie verlangt mehr Zeit, Höhenmeter und sichere Orientierung. Nach Regen können ausgefahrene Forstwege und Laub rutschig werden; im Winter sind die Wege nicht zuverlässig geräumt.
 
-#### Weiter zur Hanskühnenburg
+## Weiter zur Hanskühnenburg
 
 Wer ausdauernd ist, kann HWN 143 mit der **Hanskühnenburg (HWN 144)** verbinden. Dabei wird aus der kleinen Kötenrunde eine anspruchsvolle Tour auf den Acker. Prüfe Öffnungszeiten der Baude, Nationalpark-Wegsperren und die Rückwegdistanz. Für eine entspannte Familienwanderung bleibt man besser bei Hin- und Rückweg zur Köte.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.723221%2C%2010.336278) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.723221%2C%2010.336278).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.723221,10.336278">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.723221,10.336278">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Hanskühnenburg“ (HWN 144)**](/stempelstelle-144-hanskuehnenburg/)
 - [**„Eselsplatz“ (HWN 140)**](/stempelstelle-140-eselsplatz/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 143 / Köte Schindelkopf](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-143-koete-schindelkopf/)
 - [Harzwasserwerke: Sösetalsperre](https://www.harzwasserwerke.de/ueber-uns/anlagen/talsperren/soesetalsperre/)

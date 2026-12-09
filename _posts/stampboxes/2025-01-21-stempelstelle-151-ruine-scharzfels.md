@@ -15,7 +15,7 @@ Die **Ruine Scharzfels (HWN 151)** liegt auf einem mächtigen Dolomitfelsen etwa
 
 _Zuletzt geprüft: 30. Juli 2026. HWN 151 wird auf der aktuell geöffneten Defektseite der Harzer Wandernadel nicht als defekt geführt._
 
-#### HWN 151 kurz und knapp
+## HWN 151 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -26,47 +26,42 @@ _Zuletzt geprüft: 30. Juli 2026. HWN 151 wird auf der aktuell geöffneten Defek
 | Einkehr | saisonale Gaststätte, Zeiten prüfen |
 | Koordinaten | 51.628860, 10.408944 |
 
-#### Von der Harzburg zur Festungsruine
+## Von der Harzburg zur Festungsruine
 
 Die Burg „Scartvelt“ wird 1131 erstmals urkundlich erwähnt. Zunächst gehörte sie den Grafen von Scharzfeld, später den Grafen von Hohnstein und schließlich den Welfen. Nach dem Ausbau zum Staatsgefängnis im 17. Jahrhundert war sie eine schwer zugängliche Festung.
 
 Im Siebenjährigen Krieg belagerten französische Truppen die Anlage. Nach etwa zehn Tagen wurde sie im September 1761 übergeben, in Brand gesetzt und gesprengt. Von der einst mächtigen Burg blieben Mauern, Felsräume, Gräben und der 32 Meter tiefe Brunnen. Die erhaltenen Reste sind ein Bodendenkmal; Steine bleiben liegen und gesperrte Bereiche werden nicht betreten.
 
-#### Zustieg von der Einhornhöhle
+## Zustieg von der Einhornhöhle
 
 Die offizielle HWN-Seite empfiehlt, den Besuch mit **Einhornhöhle (HWN 101)** zu verbinden. Vom Haus Einhorn führen markierte „Natur live“-Wege durch die Scharzfelder Dolomiten. Der längste Rundweg bindet Burgruine und Steinkirche ein. Einhorn-Symbole und Harzklubschilder helfen bei der Orientierung.
 
 Vom Hauptweg zweigt ein ungefähr ein Kilometer langer, steiler Abstecher zur Ruine ab. Die Strecke ist bei nassem Laub, Schnee oder Eis anspruchsvoll. Wer Höhlenführung und Burg am selben Tag plant, stimmt Startzeit und Öffnungszeiten aufeinander ab.
 
-#### Runde ab Scharzfeld
+## Runde ab Scharzfeld
 
 Auch aus dem Ort Scharzfeld führen bequeme Waldwege in das Gebiet. Die Stadt Herzberg nennt Burgruine, Einhornhöhle und Steinkirche als zentrale Ziele des Ortsteils. Der Bahnhof beziehungsweise die örtlichen Haltestellen ermöglichen eine Anreise ohne Auto; die genaue Verbindung prüfst du am Reisetag.
 
 Die Oberburg wird über Treppen erreicht. Sie ist nicht barrierefrei, und Hunde können auf Metall- oder Steinstufen Probleme haben. Bei Gewitter, Sturm oder einer örtlichen Sperre bleibt man im sicheren Bereich.
 
-#### Einkehr und Zeitplanung
+## Einkehr und Zeitplanung
 
 An der Unterburg gibt es eine saisonale Gaststätte. Veröffentlichte Zeiten unterscheiden zwischen Sommer- und Winterhalbjahr und können sich ändern. Prüfe sie auf der Betreiberseite und verlasse dich nicht auf einen alten Verzeichniseintrag. Wasser gehört trotzdem in den Rucksack.
 
 Für eine gute Halbtagestour kombinierst du HWN 151 mit HWN 101 und den Natur-live-Pfaden. **Knollenkreuz (HWN 152)** und **Großer Knollen (HWN 150)** gehören in eine separate, konditionell deutlich anspruchsvollere Bergwaldtour.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.628860%2C%2010.408944) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.628860%2C%2010.408944).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.628860,10.408944">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.628860,10.408944">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Einhornhöhle“ (HWN 101)**](/stempelstelle-101-einhornhoehle/)
 - [**„Knollenkreuz“ (HWN 152)**](/stempelstelle-152-knollenkreuz/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 151 / Ruine Scharzfels](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-151-ruine-scharzfels/)
 - [Stadt Herzberg: Ortsteil Scharzfeld und Burggeschichte](https://www.herzberg.de/umfeld/region/ortsteile/scharzfeld/scharzfeld/)

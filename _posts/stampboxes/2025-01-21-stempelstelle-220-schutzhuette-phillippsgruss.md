@@ -13,19 +13,19 @@ imageSource: '📷 [Philippsgruß](https://commons.wikimedia.org/wiki/File:Phili
 
 Die Schutzhütte **„Phillippsgruß“** liegt nordwestlich von Bad Sachsa am Katzenstein, unterhalb des Ravensbergs. So schreibt die Harzer Wandernadel den Namen; in regionalen Broschüren und beim Commons-Foto erscheint auch die Variante „Philippsgruß“. Der offene Pavillon wurde nach örtlicher Überlieferung von einem treuen Kurgast gestiftet, der den Blick über den Südharz bis zum Kyffhäuser schätzte. HWN 220 ist eine ruhige Waldstation mit Aussicht, keine bewirtschaftete Hütte.
 
-#### Märchengrund und Harzfalkenhof
+## Märchengrund und Harzfalkenhof
 
 Unterhalb des Phillippsgruß liegt der 1910 gegründete Märchengrund, der als ältester Märchenpark Deutschlands beworben wird. In der Nähe befindet sich außerdem der Harzfalkenhof, dessen Geschichte 1964 begann. Beide sind eigenständige, saisonal geöffnete Attraktionen mit Eintritt und festen Regeln.
 
 Der Tierbestand und das Vorführungsprogramm können sich ändern. Wer Park oder Flugvorführung einplanen möchte, prüft aktuelle Öffnungs- und Vorführzeiten direkt beim Betreiber. Tiere werden nicht durch Zurufe, Blitz oder mitgebrachtes Futter gestört.
 
-#### Wanderwege zur Schutzhütte Phillippsgruß
+## Wanderwege zur Schutzhütte Phillippsgruß
 
 - **Bad Sachsa:** Vom Vitalpark führen markierte Wege über Ede-Baller-Weg und Katzenstein zur Hütte. Die offizielle Heilklima-Broschüre beschreibt eine größere Runde, die über den Philippsweg zurück ins Tal führt.
 - **Ravensberg:** Vom Gipfel wird HWN 220 über Käthe-Schulken-Hütte und Waldwege erreicht. Diese Variante enthält einen längeren Abstieg und entsprechend Rückanstieg oder eine Streckenplanung.
 - **Familienrunde:** Märchengrund und Harzfalkenhof lassen sich nur innerhalb ihrer aktuellen Öffnungszeiten ergänzen; der Stempelweg selbst bleibt frei zugänglich.
 
-#### Anspruch, Aussicht und Jahreszeit
+## Anspruch, Aussicht und Jahreszeit
 
 Der Weg ab Bad Sachsa steigt stetig an. Wurzeln, Laub und feuchte Stellen verlangen feste Schuhe. Auf dem Katzenstein gibt es natürliche Hangkanten; Kinder und Hunde bleiben am Aussichtspunkt eng begleitet. Bei Sturm, Gewitter oder Vereisung wird der Waldweg gemieden.
 
@@ -39,18 +39,13 @@ Die Heilklima-Routen rund um Bad Sachsa nutzen unterschiedliche Steigungen und B
 
 Vom Pavillon reicht die Fernsicht nur bei passendem Wetter bis zum Kyffhäuser. Bei Dunst bleiben Katzenstein, Waldstruktur und die Geschichte des Kurbetriebs als Themen. Früh am Tag ist der Rastplatz oft ruhiger; in der Dämmerung wird der Rückweg wegen Wildtieren und schlechterer Sicht nicht unnötig hinausgezögert.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.609722%2C10.531194) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.609722%2C10.531194).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.609722,10.531194">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.609722,10.531194">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 220](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-220-schutzhuette-phillippsgruss/)
 - [Bad Sachsa: Heilklima-Wandern und Terrainkurwege](https://www.bad-sachsa.de/heilklimatischer-kurort/)

@@ -13,11 +13,11 @@ imageSource: '📷 [Stempelstelle 180 HWN](https://commons.wikimedia.org/wiki/Fi
 
 Der **Alte Kohlenschacht** liegt etwa 1 km südlich von Opperode, einem Ortsteil von Ballenstedt in Sachsen-Anhalt. Heute befindet sich hier die Stempelstelle 180 der Harzer Wandernadel. 
 
-#### Historischer Hintergrund
+## Historischer Hintergrund
 
 Bereits 1557 wurde im Amt Ballenstedt ein Steinkohlebergwerk betrieben. 1584 erhielt der Münzmeister Daniel Stumpfeld ein Privileg zur Veredelung von Steinkohle – eines der ersten Patente dieser Art. 
 
-#### Wanderwege zum Alten Kohlenschacht
+## Wanderwege zum Alten Kohlenschacht
 
 - **Wanderparkplatz "Am Kohlenschacht"**: Nur 800 m Fußweg zur Stempelstelle.
 - **Parkplatz Schloss Ballenstedt**: Etwa 3,4 km entfernt.
@@ -25,19 +25,19 @@ Bereits 1557 wurde im Amt Ballenstedt ein Steinkohlebergwerk betrieben. 1584 erh
 - **Meisdorf, Parkplatz an der Allee**: Ungefähr 3,1 km entfernt.
 - **Selkemühle**: Ca. 7,3 km Entfernung. 
 
-#### Kurzer Zugang und längere Runde
+## Kurzer Zugang und längere Runde
 
 Der offizielle HWN-Zugang beginnt am Wanderparkplatz an der Straße **Am Kohlenschacht**. Von dort folgt man der Beschilderung durch den Wald zum Rastplatz und Stempelkasten auf etwa 263 Metern Höhe. Für einen kurzen Besuch ist diese Variante deutlich übersichtlicher als ein Start am Schloss oder im Selketal. Die genannten Entfernungen anderer Ausgangspunkte hängen von der konkreten Wegwahl ab und sollten nicht als garantierte Routenkilometer verstanden werden.
 
 Die Stadt Ballenstedt führt den Kohlenschacht als Geopunkt und bindet ihn in das örtliche Rundwanderwegenetz ein. Wer weiterwandern möchte, folgt dem Falkenweg zur [Selkesicht an der Ackeburg HWN 204](/stempelstelle-204-selkesicht-an-der-ackeburg/) oder verbindet Opperode mit dem [Bismarckturm HWN 199](/stempelstelle-199-bismarckturm/). Diese Erweiterungen enthalten zusätzliche Steigungen und benötigen eine aktuelle Karte.
 
-#### Was vor Ort zu sehen ist
+## Was vor Ort zu sehen ist
 
 Der Name erinnert an den seit 1557 belegten Steinkohlenbergbau bei Opperode. Das Privileg von 1584 für ein Verfahren zur Kohleveredelung zählt die offizielle Darstellung zu den frühen Patenten dieser Art. Der heutige Platz ist jedoch kein begehbares Bergwerk. Schächte, Geländekanten und technische Relikte werden nicht betreten.
 
 Die Waldwege sind grundsätzlich moderat, können nach Regen aber weich und im Herbst durch Laub rutschig sein. Am Rastplatz gibt es keine verlässliche Bewirtschaftung. Wasser und Proviant gehören deshalb in den Rucksack. Bei Forstarbeiten oder Waldbrandgefahr können Wege kurzfristig gesperrt werden; Hinweise vor Ort haben Vorrang.
 
-#### Parken und Rückweg
+## Parken und Rückweg
 
 Der Navigationslink endet am Stempelkasten im Wald. Für die Autoanfahrt wird deshalb ausdrücklich der Wanderparkplatz „Am Kohlenschacht“ gewählt. Forsthaus, Waldwege und private Grundstückszufahrten sind keine alternativen Parkflächen. Nach dem Stempeln führt der kürzeste Rückweg auf derselben markierten Strecke zurück.
 
@@ -45,24 +45,19 @@ Wer bis zur Selkesicht weitergeht, speichert die Abzweigung des Falkenwegs und l
 
 Für eine kulturgeschichtliche Tour lohnt es sich, die Informationstafel am Rastplatz in Ruhe zu lesen. Der Stempel allein erklärt den frühen Kohlebergbau nicht; die Geländeformen dürfen zugleich nicht ohne Beleg als konkrete Schachtreste interpretiert werden.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.707382%2C%2011.255463) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.707382%2C%2011.255463).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.707382,11.255463">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.707382,11.255463">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Bismarckturm Ballenstedt“ (HWN 199)**](/stempelstelle-199-bismarckturm/)
 - [**„Selkesicht an der Ackeburg“ (HWN 204)**](/stempelstelle-204-selkesicht-an-der-ackeburg/)
 - [**„Mausoleum“ (HWN 207)**](/stempelstelle-207-mausoleum/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 180](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-180-alter-kohlenschacht/)
 - [Stadt Ballenstedt: Rundwanderweg und Abschnitt Kohlenschacht](https://www.ballenstedt.de/kultur-und-tourismus/radeln-und-wandern/wandern-und-radeln/der-rundwanderweg-rw1-um-ballenstedt)

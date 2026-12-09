@@ -15,7 +15,7 @@ imageSource: '📷 [Gipfelblick am Kaiserweg](https://commons.wikimedia.org/wiki
 
 _Zuletzt geprüft: 30. Juli 2026. HWN 163 wird auf der aktuell geöffneten Defektseite der Harzer Wandernadel nicht als defekt geführt._
 
-#### HWN 163 kurz und knapp
+## HWN 163 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -26,46 +26,41 @@ _Zuletzt geprüft: 30. Juli 2026. HWN 163 wird auf der aktuell geöffneten Defek
 | Gute Kombination | HWN 160 oder HWN 157 |
 | Koordinaten | 51.653370, 10.600740 |
 
-#### Direkt vom Parkplatz Kaiserweg
+## Direkt vom Parkplatz Kaiserweg
 
 Der einfachste Start ist der Wanderparkplatz **„Kaiserweg“** an der L 601 zwischen Wieda und Braunlage. Von dort folgst du dem historischen Weg Richtung Wieda und gelangst über den Bereich Steigerkopf zum Aussichtspunkt. Der Weg steigt stetig, ist aber die direkteste Variante.
 
 Eine digitale Karte muss den neuen Standort bereits enthalten. Zeigt sie HWN 163 noch an der Bremer Klippe oder bei abweichenden Koordinaten, aktualisiere den Track. An der Landstraße parkst du nur auf der ausgewiesenen Fläche und achtest beim Ein- und Ausfahren auf schnellen Verkehr.
 
-#### Alternativen aus Zorge und Braunlage
+## Alternativen aus Zorge und Braunlage
 
 Von **Zorge** startest du an der Tourist-Information beziehungsweise im Ortsbereich und folgst dem Hüttenweg zur **Helenenruh (HWN 160)**. Von dort geht es auf dem Kaiserweg weiter zum Gipfelblick. Diese Variante verbindet Bergbaugeschichte und Aussicht, verlangt aber mehr Höhenmeter.
 
 Vom Parkplatz **Lausebuche** zwischen Braunlage und Oderhaus führt der Kaiserweg zunächst zum **Kapellenfleck (HWN 157)**. Nach der Querung der L 601 geht es weiter zu HWN 163. Die Strecke wird damit deutlich länger und benötigt eine aktuelle Wanderkarte.
 
-#### Der Kaiserweg
+## Der Kaiserweg
 
 Der historische Kaiserweg zieht vom Burgberg bei Bad Harzburg über Oderbrück und Königskrug in den Südharz, weiter zum Kloster Walkenried und schließlich Richtung Nordhausen und Kyffhäuser. Die heutige Fernroute greift alte Verbindungen von Herrschern, Handel und Reisenden auf. Am Gipfelblick ist diese Geschichte weniger sichtbar als das Panorama, gibt dem Waldweg aber seinen Zusammenhang.
 
-#### Aussicht und Stempeltour
+## Aussicht und Stempeltour
 
 Bei klarer Sicht erkennst du Wurmberg und Brocken. Nebel oder tiefe Wolken können den Blick vollständig nehmen. Eine veröffentlichte Harzklub-Tour verbindet HWN 163, HWN 160 und **Kreuztalsklippe (HWN 162)** auf etwa 9,44 Kilometern und nennt ungefähr 3,5 Stunden, Grundkondition und Trittsicherheit.
 
 Am Aussichtspunkt gibt es keine Gastronomie. Nimm Wasser, Snack und wetterfeste Kleidung mit. Nach Regen werden Waldwege rutschig; im Winter können Schnee und Loipen die Route verändern. Sperren und Forstarbeiten haben Vorrang vor dem gespeicherten Track.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.653370%2C%2010.600740) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.653370%2C%2010.600740).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.653370,10.600740">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.653370,10.600740">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Kapellenfleck“ (HWN 157)**](/stempelstelle-157-kappellenfleck/)
 - [**„Helenenruh“ (HWN 160)**](/stempelstelle-160-helenenruh-zorge/)
 - [**„Kreuztalsklippe“ (HWN 162)**](/stempelstelle-162-kreuztalsklippe/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 163 / Gipfelblick am Kaiserweg](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-163-gipfelblick-am-kaiserweg/)
 - [Harzer Wandernadel: aktuelle Defekte, Verlegungen und Wegesperrungen](https://www.harzer-wandernadel.de/defektmeldungen/)

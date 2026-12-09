@@ -1,7 +1,7 @@
 # Site
 name: "Harzer Wanderbuddy"
 title: "Harzer Wanderbuddy"
-description: "Dein Buddy zum Planen von Touren rund um die Harzer Wandernadel!"
+description: "Finde alle 222 Stempelstellen der Harzer Wandernadel mit Wegbeschreibungen, Hinweisen zur Anfahrt und weiteren Stempeln in der Nähe."
 url: "https://www.harzer-wander-buddy.de"
 lang: de-DE
 locale: de_DE
@@ -34,12 +34,12 @@ authors:
     display_name: Buddy
     avatar: 'assets/images/avatar-Buddy.webp'
     instagram: https://www.instagram.com/harzer_wanderbuddy
-    description: 'Dein Harzer Wanderbuddy hilft dir beim Planen von Touren rund um die Harzer Wandernadel. Entdecke außerdem unsere <strong><a href="/app-waitlist">App <span class="badge badge-primary">NEU</span></a></strong> für eine einfachere Tourenplanung.'
+    description: 'Buddy schreibt über die Stempelstellen der Harzer Wandernadel und zeigt dir, welche Ziele du auf einer Tour verbinden kannst.'
   jace:
     name: Jace
     display_name: Jace
     avatar: 'assets/images/avatar-Jace.webp'
-    description: "Jace prüft Touren aus Hundeperspektive und berichtet von persönlichen Erfahrungen auf gemeinsamen Wanderungen."
+    description: "Jace ist bei Wanderungen dabei. Seine Tourenberichte zeigen, wie sich die Wege mit Hund wandern lassen."
 
 # Plugins
 plugins:

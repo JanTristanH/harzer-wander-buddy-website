@@ -14,11 +14,11 @@ imageSource: '📷 [Schirm im Selketal](https://commons.wikimedia.org/wiki/File:
 
 Der "Schirm" ist ein Rastplatz im Naturschutzgebiet Burgesroth-Bruchholz, zwischen Ballenstedt und dem Selketal bei Mägdesprung. 
 
-#### Historische Bedeutung
+## Historische Bedeutung
 
 1728 ließ Fürst Victor Friedrich von Anhalt-Bernburg eine Jagdbahn für die Parforcejagd anlegen. An bestimmten Punkten entstanden "Schirme" – überdachte Jagdansitze. 
 
-#### Wanderwege zum Schirm
+## Wanderwege zum Schirm
 
 - **Ballenstedt, Parkplatz am Schloss**: 4,4 km
 - **Selkemühle**: 2,4 km
@@ -26,19 +26,19 @@ Der "Schirm" ist ein Rastplatz im Naturschutzgebiet Burgesroth-Bruchholz, zwisch
 
 Die Entfernungen sind Orientierung für mögliche Routen, keine garantierten Werte: Umleitungen, gewählte Parkfläche und aktueller Wegeverlauf können sie verändern.
 
-#### Durch das Amtmanntal
+## Durch das Amtmanntal
 
 Die historische HWN-Empfehlung beginnt in Ballenstedt und führt durch das Amtmanntal, an Röhrteich und Feuchtwiesen vorbei zum Sühnekreuz „Armer Heinrich“. Hinter dem Kreuz zweigt der markierte Weg zum Schirm ab. Wegen der derzeitigen Sanierung und Sperrung des Schlossparks muss der zulässige Einstieg aktuell geprüft werden; gesperrte Parkwege dürfen nicht als Abkürzung genutzt werden.
 
 Der Rastplatz liegt auf rund **370 Metern Höhe** im Naturschutzgebiet Burgesroth-Bruchholz. Wald- und Forstwege wechseln sich ab. Nach Regen sind feuchte Talabschnitte weich, im Herbst verdeckt Laub Wurzeln. Eine Schutzhütte oder ein Rastplatz ist keine bewirtschaftete Einkehr; Wasser und Proviant werden mitgenommen.
 
-#### Natur- und Jagdgeschichte
+## Natur- und Jagdgeschichte
 
 Der sternförmige Wegepunkt entstand im Zusammenhang mit der 1728 angelegten Jagdbahn für die Parforcejagd. Überdachte Jagdstände wurden „Schirme“ genannt. Heute steht der Naturschutz im Vordergrund: Alte Laubwälder, Quellbereiche, Bachauen sowie Alt- und Totholz bieten wertvolle Lebensräume. Bleibe auf den Wegen, führe Hunde unter Kontrolle und störe keine Feuchtflächen.
 
 Eine längere Waldtour kann zum [Bremer Teich HWN 196](/stempelstelle-196-bremer-teich/) oder zur [Burgruine Anhalt HWN 197](/stempelstelle-197-burgruine-anhalt/) weiterführen. Dafür sind zusätzliche Kilometer, Höhenmeter und ein geplanter Rückweg zu berücksichtigen. Forstarbeiten und Naturschutzmaßnahmen können die Wegwahl kurzfristig verändern.
 
-#### Startpunkte sinnvoll auswählen
+## Startpunkte sinnvoll auswählen
 
 Der Start in Ballenstedt verbindet Amtmanntal und Sühnekreuz mit der Geschichte des Schirms, wird aber durch die aktuelle Schlossparksperrung beeinflusst. Vor Ort ist ein zulässiger Einstieg außerhalb des Parks zu wählen. Ab Selketal ist die Strecke kürzer, enthält jedoch Steigung aus dem Tal und benötigt eine sichere Rückwegplanung. Sternhaus ist nur dann ein sinnvoller Start, wenn Parkplatz und Weg am Tourtag tatsächlich zugänglich sind.
 
@@ -50,24 +50,19 @@ Die Sage vom Armen Heinrich ist regionale Überlieferung, kein gesicherter krimi
 
 
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.691418%2C%2011.182528) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.691418%2C%2011.182528).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.691418,11.182528">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.691418,11.182528">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Burgruine Anhalt“ (HWN 197)**](/stempelstelle-197-burgruine-anhalt/)
 - [**„Bremer Teich“ (HWN 196)**](/stempelstelle-196-bremer-teich/)
 - [**„Försterblick Gernrode“ (HWN 183)**](/stempelstelle-183-foersterblick-gernrode/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 182](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-182-schirm/)
 - [Stadt Ballenstedt: aktuelle Schlossparksperrung](https://www.ballenstedt.de/kultur-und-tourismus/sehenswuerdigkeiten-in-ballenstedt/schlosspark-im-wandel)

@@ -1,10 +1,9 @@
 - label: Start
   url: /
-- label: HWN Stempelstellen Übersicht
+- label: Alle 222 Stempelstellen
   url: /overview
 - label: Harzer Wandernadel App
   url: /app-waitlist
-  badge: NEU
 - label: Leistungsabzeichen
   url: /badges
 - label: Über uns

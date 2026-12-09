@@ -15,19 +15,19 @@ Der **Volkmarskeller** ist eine kleine Karsthöhle oberhalb des Klostergrundes w
 
 Die Höhle ist frei zugänglich, aber weder beleuchtet noch als Schauhöhle ausgebaut. Eine Taschenlampe hilft, ersetzt jedoch keine sichere Ausrüstung. Nach Regen sind Fels und Laub glatt. Fledermäuse und andere Tiere dürfen nicht gestört werden; Feuer, Kerzen und das Beklettern der Wände passen nicht zu einem geschützten Natur- und Kulturdenkmal.
 
-#### Einsiedler, Kloster und Ausgrabung
+## Einsiedler, Kloster und Ausgrabung
 
 Eine Überlieferung verbindet den Ort mit einem Einsiedler namens Volkmar um das Jahr 950. Im 12. Jahrhundert errichteten Zisterzienser oberhalb der Höhle einen frühen Klosterstandort und gestalteten den Hohlraum zur Kirche um. Das Kloster wurde später an seinen heutigen Platz am Eingang des Klostergrundes verlegt. Der Volkmarskeller bleibt damit ein wichtiger Vorläufer der Geschichte Michaelsteins.
 
 Bei Ausgrabungen durch Baurat Brinkmann von 1884 bis 1887 wurden Mörtelputz, ein gemauerter Altarsockel und menschliche Skelette gefunden. Am südlichen Eingang erinnern eingehauene Weihekreuze und eine Felsnische an die sakrale Nutzung. Besucher sollten diese Spuren nur betrachten und keinesfalls nachziehen, reinigen oder berühren.
 
-#### Wanderung ab Kloster Michaelstein
+## Wanderung ab Kloster Michaelstein
 
 Der klassische Start liegt am Parkplatz des **Klosters Michaelstein**. Zunächst führt der Weg zum dritten Klosterteich, an dem HWN 59 steht. Von dort folgt man der Ausschilderung weiter durch den Klostergrund. Unterwegs passiert die Route ein Denkmal für Bergleute der Grube Volkmar, die 1893 bei einer Sprengstoffexplosion ums Leben kamen. Bis zum Volkmarskeller sind es laut Harzer Wandernadel insgesamt ungefähr vier Kilometer vom Kloster.
 
 Damit entsteht eine lohnende Hin-und-zurück-Tour, die Wald, Teiche, Bergbau- und Klostergeschichte verbindet. Forstwege wechseln mit schmaleren Abschnitten. Im Tal kann es feucht und kühl bleiben; im Herbst verdeckt Laub Wurzeln und Steine. Ein Kinderwagen ist spätestens am Höhlenpfad keine passende Wahl.
 
-#### Praktische Planung
+## Praktische Planung
 
 Das Kloster Michaelstein bietet je nach Öffnung Museum und Gastronomie, doch beides sollte separat geprüft werden. Am Volkmarskeller selbst gibt es weder Einkehr noch Toilette. Wasser und Proviant gehören in den Rucksack. Für den Rückweg bleibt man auf der markierten Route, statt unklare Forstspuren abzukürzen.
 
@@ -35,23 +35,18 @@ Im Frühjahr können die Talwege nach längeren Regenphasen aufgeweicht sein. Im
 
 Wer weiterwandern möchte, kann die Tour in Richtung Rübeland oder zur Otto-Ebert-Brücke verlängern. Das wird deutlich anspruchsvoller als der Besuch ab Michaelstein. Vor allem bei kurzen Wintertagen sollte die Umkehrzeit feststehen.
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Klostergrund Michaelstein“ (HWN 59)**](/stempelstelle-059-klostergrund-michaelstein/)
 - [**„Otto-Ebert-Brücke“ (HWN 79)**](/stempelstelle-079-otto-ebert-bruecke-am-herzogsweg/)
 
-#### Anfahrt zur Stempelstelle
+## Anfahrt zur Stempelstelle
 
-Die Zielkoordinaten führen zum Stempelkasten, nicht automatisch zu einem legalen Parkplatz. Über diesen [📍 Google-Maps-Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.78734%2C%2010.87332) lässt sich HWN 87 öffnen.
+[HWN 87 in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.78734%2C%2010.87332). Wähle für die Anfahrt einen ausgewiesenen Parkplatz.
 
-<div class="android-only">
-  Auf einem Smartphone kann auch der
-  <a href="geo:51.78734,10.87332">🗺️ Geo-Link</a>
-  in einer Karten-App geöffnet werden.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.78734,10.87332">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Quellen und weiterführende Informationen
+## Quellen und weiterführende Informationen
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 87](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-87-%20volkmarskeller/)
 - [Kloster Michaelstein: offizielle Besucherinformationen](https://www.kloster-michaelstein.de/)

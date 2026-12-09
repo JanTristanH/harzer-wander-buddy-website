@@ -1,12 +1,12 @@
 ---
 layout: share
-title: POI teilen
+title: Geteilter Ort
 permalink: /share/poi/
 comments: false
 share_kind: poi
-share_kicker: POI
-share_chip: Allgemeiner Ort
-description: "Teilt einen allgemeinen Ort als POI. Je nach Untertyp wird der passende App-Einstieg geöffnet."
+share_kicker: Harzer Wanderbuddy
+share_chip: Ort
+description: "Öffne den geteilten Ort in der Harzer Wanderbuddy App."
 image: assets/images/BuddyWithMapNoBG.webp
 ---
 

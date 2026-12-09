@@ -15,42 +15,37 @@ Der Böse Kleef ist eine Klippe oberhalb von Altenbrak. Unter alten Eichen liegt
 
 Die Hütte schützt bei einem Schauer, ist aber weder bewirtschaftet noch als Übernachtungsplatz gedacht. Besonders in belaubter Zeit kann das Panorama eingeschränkter sein als auf Winter- oder Frühjahrsfotos.
 
-#### Tourenplanung und Startpunkte
+## Tourenplanung und Startpunkte
 
 Der einfachste Start ist das **Alte Forsthaus Todtenrode (HWN 65)**. Von dort folgt man dem ausgeschilderten Waldweg zum Bösen Kleef. So lassen sich zwei Stempel auf einer kurzen Hin-und-zurück-Tour verbinden. Wer in Altenbrak startet, muss den Anstieg aus dem Tal bewältigen und kann den Aussichtspunkt in den Todtenroder Ringweg einbauen.
 
 Die regionalen Terrainkurwege führen eine 5,7 Kilometer lange Todtenroder Runde ab Altenbrak. Aktuell markierte Sperrungen einzelner Bodetal-Rundwege ändern sich; deshalb vor Ort nicht auf einen alten GPX-Track bestehen. Eine Verlängerung zur Schöneburg (HWN 63) ist möglich, ergibt aber eine deutlich größere Höhenrunde.
 
-#### Wegcharakter, Saison und Einkehr
+## Wegcharakter, Saison und Einkehr
 
 Der Zugang ab Todtenrode verläuft überwiegend auf Waldwegen, der Aufstieg aus Altenbrak ist steiler und länger. Wurzeln, feuchte Erde und Laub sind die typischen Schwierigkeiten. An der Klippe nicht über Absperrungen oder an die ungesicherte Kante treten.
 
 Eine mögliche Einkehr ist das Gasthaus Todtenrode, sofern es geöffnet ist. Vor jeder Kombitour lohnt ein Blick in die Defektmeldungen; aktuell betrifft eine Meldung in dieser Nachbarschaft HWN 63 Schöneburg, nicht HWN 64 oder HWN 65. Wer aus Altenbrak aufsteigt, sollte den Rückweg vorab festlegen: Der Abstieg über denselben bekannten Weg ist bei unsicherer Wegelage meist besser planbar als eine spontane Runde.
 
-#### Konkreter Tourencheck
+## Konkreter Tourencheck
 
 Für HWN 64 entscheidet der Start über den Charakter: Vom Forsthaus Todtenrode ist es eine kurze Waldverbindung, aus Altenbrak eine deutlich anstrengendere Höhenrunde. Der Kasten sitzt in der Schutzhütte, sodass weder eine Suche direkt an der Klippe noch ein Schritt über die Aussichtskante nötig ist. Bei voller Belaubung fällt der Blick kleiner aus, während nasses Herbstlaub den Zugang anspruchsvoller macht.
 
 Wer HWN 64 und 65 kombiniert, plant die Einkehr nur nach bestätigter Öffnung des Gasthauses. Eine Erweiterung zur Schöneburg bringt zusätzliche Kilometer und den aktuell gemeldeten Defekt von HWN 63 ins Spiel. Bei einer Talrunde werden Abstieg und Rückkehr nach Altenbrak auf der Karte vollständig geprüft, bevor man oben einen vermeintlichen Rundweg wählt. Die Hütte ist Wetterschutz für eine Pause, aber weder Notunterkunft mit Ausstattung noch Ort zur Müllentsorgung. Bei Gewitter bleibt die Klippe vollständig außen vor.
 
-#### Navigation zum Stempelkasten
+## Navigation zum Stempelkasten
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.73003%2C%2010.94957) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.73003%2C%2010.94957).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.73003,10.94957">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.73003,10.94957">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Gasthaus Todtenrode“ (HWN 65)**](/stempelstelle-065-gasthaus-todtenrode/)
 - [**„Wilhelmsblick“ (HWN 66)**](/stempelstelle-066-wilhelmsblick-aussichtspunkt/)
 - [**„Schöneburg“ (HWN 63)**](/stempelstelle-063-schoeneburg-aussichtspunkt/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 64 Böser Kleef](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-64-boeser-kleef-aussichtspunkt/)
 - [Bodetal Tourismus: Terrainkurwege](https://www.bodetal.de/wandern-aktiv/wanderurlaub/terrainkurwege)

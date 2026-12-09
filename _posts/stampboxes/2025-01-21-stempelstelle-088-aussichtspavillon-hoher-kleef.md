@@ -15,19 +15,19 @@ Der **Hohe Kleef** erhebt sich 442 Meter über dem Höhlenort Rübeland. Sein te
 
 Der Pavillon ist frei zugänglich. Aussicht und Stempel hängen nicht von den Öffnungszeiten der Rübeländer Tropfsteinhöhlen ab. Trotzdem lohnt die Kombination, wenn eine Höhlenführung geplant ist. Deren Tickets und Zeiten müssen separat beim Betreiber geprüft werden.
 
-#### Aufstieg ab Hermannshöhle
+## Aufstieg ab Hermannshöhle
 
 Die Harzer Wandernadel empfiehlt den Parkplatz an der **Hermannshöhle** als Ausgangspunkt. Von dort folgt man zunächst der Beschilderung in Richtung Susenburg. Ein schmaler, markierter Wanderpfad zweigt am Hang ab, passiert Spuren der ehemaligen Siedlung Birkenfeld und führt zum Stempelkasten sowie weiter zum Pavillon. Auf kurzer Strecke werden rund 77 Höhenmeter gewonnen.
 
 Der Harzer Tourismusverband beschreibt die offizielle Hin-und-zurück-Tour mit etwa **2,5 Kilometern** und rund 46 Minuten reiner Gehzeit. Das ist ein Planungswert, kein Versprechen: Fotostopps, nasser Untergrund und der Aussichtspunkt verlängern die Tour. Der Pfad ist stellenweise schmal, steinig und wurzelig. Nach Regen oder bei Laub braucht es griffige Schuhe.
 
-#### Kalkfelsen über dem Höhlenort
+## Kalkfelsen über dem Höhlenort
 
 Der Hohe Kleef besteht aus Kalkstein eines devonischen Riffkomplexes. Dieselben geologischen Prozesse bilden den Rahmen für die Höhlenlandschaft von Rübeland. Während Hermannshöhle und Baumannshöhle nur geführt betreten werden, lässt sich die oberirdische Landschaft am Aussichtspunkt jederzeit nachvollziehen: steile Talflanken, Felsen und der tief eingeschnittene Lauf der Bode prägen den Ort.
 
 Die Höhe ist moderat, aber der Pavillon liegt exponiert. Bei Gewitter bleibt man nicht auf der Kuppe; bei Schnee oder Eis kann der schmale Hangpfad ungeeignet sein. Im Sommer bietet der Wald Schatten, am Pavillon selbst kann die Sonne stark sein.
 
-#### Runde mit HWN 89
+## Runde mit HWN 89
 
 Wer mehr als den kurzen Zustieg gehen möchte, nutzt den offiziellen **Rundweg um Rübeland**. Die Tour verbindet HWN 88 mit dem Schornsteinberg (HWN 89) und umfasst laut Harzinfo gut fünf Kilometer. Dabei wird der Ort gequert und es kommen weitere Auf- und Abstiege hinzu. Eine aktuelle Karte hilft, die richtigen Straßenseiten und Brücken zu wählen.
 
@@ -35,24 +35,19 @@ Einkehrmöglichkeiten liegen im Ort, sind aber saisonal und teilweise an Höhlen
 
 Rübeland ist auch mit öffentlichen Verkehrsmitteln erreichbar. Wer Bus oder Rübelandbahn nutzt, rechnet den Weg vom jeweiligen Halt zum Höhleneingang in die Tour ein und prüft besonders für die Rückfahrt den aktuellen Fahrplan. So lässt sich die Aussichtswanderung gut mit einem Ortsbesuch verbinden, ohne am Höhlenparkplatz starten zu müssen.
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Schornsteinberg“ (HWN 89)**](/stempelstelle-089-schornsteinberg/)
 - [**„Volkmarskeller“ (HWN 87)**](/stempelstelle-087-volkmarskeller/)
 - [**„Otto-Ebert-Brücke“ (HWN 79)**](/stempelstelle-079-otto-ebert-bruecke-am-herzogsweg/)
 
-#### Anfahrt zur Stempelstelle
+## Anfahrt zur Stempelstelle
 
-Die Zielkoordinaten führen zum Stempelkasten, nicht automatisch zu einem legalen Parkplatz. Über diesen [📍 Google-Maps-Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.75370%2C%2010.84622) lässt sich HWN 88 öffnen.
+[HWN 88 in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.75370%2C%2010.84622). Wähle für die Anfahrt einen ausgewiesenen Parkplatz.
 
-<div class="android-only">
-  Auf einem Smartphone kann auch der
-  <a href="geo:51.75370,10.84622">🗺️ Geo-Link</a>
-  in einer Karten-App geöffnet werden.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.75370,10.84622">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Quellen und weiterführende Informationen
+## Quellen und weiterführende Informationen
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 88](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-88-aussichtspavillon-hoher-kleef/)
 - [Tourismus Oberharz am Brocken: Hoher Kleef und Rübeland](https://www.oberharzinfo.de/die-region/ruebeland)

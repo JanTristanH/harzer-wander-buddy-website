@@ -17,7 +17,7 @@ Der Liebesbankweg wurde 2007 als erster Premiumwanderweg im Harz und in Niedersa
 
 _Zuletzt geprüft: 30. Juli 2026. Bei Skibetrieb ist der Liebesbankweg nicht vollständig begehbar, weil er zwei Pisten kreuzt. Die offizielle Betreiberseite rät in dieser Zeit ausdrücklich von der Runde ab._
 
-#### HWN 112 kurz und knapp
+## HWN 112 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,7 +28,7 @@ _Zuletzt geprüft: 30. Juli 2026. Bei Skibetrieb ist der Liebesbankweg nicht vol
 | Besonderheit | Themenbänke, Teiche und Wasserspielplatz |
 | Koordinaten | 51.860638, 10.357306 |
 
-#### Die vollständige Liebesbankweg-Runde
+## Die vollständige Liebesbankweg-Runde
 
 Am **Tor der Liebe** beim Großparkplatz an der Stabkirche beginnt die empfohlene Laufrichtung. Zunächst geht es am Bocksberg bergauf. Unterhalb des Gipfels passiert die Route die Liebesbank-Hütte und erreicht später die Teichlandschaft des UNESCO-Welterbes. Der Rundweg kehrt zur Stabkirche zurück; du brauchst also keinen Transfer.
 
@@ -36,33 +36,28 @@ Die Wege sind gepflegt, behalten laut Betreiber aber ihren natürlichen Charakte
 
 Der HWN-Kasten liegt im ansteigenden Abschnitt unterhalb des Bocksbergs. Wer nur bis zur ersten dekorativen Bank läuft, erreicht ihn deshalb nicht automatisch. Folge weiter der Wegmarkierung des Liebesbankwegs und gleiche den Standort mit den Koordinaten ab; auf der kompletten Runde bleibt die erzählte Reihenfolge der Liebesstationen erhalten.
 
-#### Weitere Einstiege und Anreise
+## Weitere Einstiege und Anreise
 
 Neben dem Haupteinstieg nennt die Betreiberseite alternative Startpunkte. Für die klare chronologische Abfolge der Bänke ist die Stabkirche jedoch am einfachsten. Vom Bahnhof Goslar fährt die Buslinie in Richtung Hahnenklee; Fahrplan, Haltestelle und letzte Rückfahrt solltest du aktuell prüfen. In Hahnenklee gibt es mehrere ausgewiesene Parkmöglichkeiten, wobei einzelne Plätze gebührenpflichtig sein können.
 
-#### Kombinationen, Einkehr und Saison
+## Kombinationen, Einkehr und Saison
 
 Am Weg liegen Teiche und mögliche Einkehrpunkte, deren Öffnungszeiten sich ändern können. Nimm unabhängig davon Wasser und einen Snack mit. Der nahe [**Grumbacher Teich (HWN 113)**](/stempelstelle-113-grumbacher-teich/) passt besonders gut zu einer längeren Tour. [**Steinbergturm (HWN 111)**](/stempelstelle-111-steinbergturm-steinbergalm/) liegt weiter östlich und verlangt eine eigenständige Verbindung.
 
-Nach Sturm, Starkregen oder bei Eis können Wegabschnitte gesperrt oder rutschig sein. Im Winter entscheidet nicht nur die Schneelage, sondern vor allem der aktive Pistenbetrieb darüber, ob die Runde sinnvoll ist.
+Nach Sturm, Starkregen oder bei Eis können Wegabschnitte gesperrt oder rutschig sein. Prüfe im Winter die Schneelage und vor allem, ob die Piste in Betrieb ist.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.860638%2C%2010.357306) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.860638%2C%2010.357306).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.860638,10.357306">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.860638,10.357306">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Grumbacher Teich“ (HWN 113)**](/stempelstelle-113-grumbacher-teich/)
 - [**„Steinbergturm/Steinbergalm“ (HWN 111)**](/stempelstelle-111-steinbergturm-steinbergalm/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 112 / Liebesbank](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/steinbergturm-112-liebesbank/)
 - [Hahnenklee Tourismus: Verlauf und Winterhinweis des Liebesbankwegs](https://www.liebesbankweg.de/wandern)

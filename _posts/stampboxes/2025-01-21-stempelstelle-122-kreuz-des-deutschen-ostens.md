@@ -17,7 +17,7 @@ Das erste Kreuz wurde 1950 auf Initiative von Franz Kettmann errichtet. Ein Orka
 
 _Zuletzt geprüft: 30. Juli 2026. Die Tour verläuft teilweise im Nationalpark Harz. Wegegebot, Sperrungen und Leinenpflicht für Hunde sind einzuhalten._
 
-#### HWN 122 kurz und knapp
+## HWN 122 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,44 +28,39 @@ _Zuletzt geprüft: 30. Juli 2026. Die Tour verläuft teilweise im Nationalpark H
 | Einkehr | am Burgberg, Molkenhaus oder nach der Tour |
 | Koordinaten | 51.875305, 10.592583 |
 
-#### Vom Burgberg zu den Uhlenklippen
+## Vom Burgberg zu den Uhlenklippen
 
 Die bequemste Ausgangshöhe erreichst du mit der Burgberg-Seilbahn. Von der Bergstation bei [**HWN 121 Aussichtsreich**](/stempelstelle-121-aussichtsreich-burgberg/) folgst du den ausgeschilderten Wegen in Richtung Antoniusplatz und Uhlenklippen. Der genaue Verlauf sollte anhand der aktuellen Wegweisung gewählt werden; verlasse im Nationalpark keine markierten Wege.
 
 Die Seilbahn spart Höhenmeter, ersetzt aber nicht die Wanderung. Rechne mit Natur- und Forstwegen, einzelnen Steigungen und je nach Wetter mit Schlamm, Eis oder losem Schotter. Die Seilbahn ist vom 16. bis 20. November 2026 wegen Wartung geschlossen und kann witterungsbedingt ausfallen.
 
-#### Vollständiger Aufstieg ab Bad Harzburg
+## Vollständiger Aufstieg ab Bad Harzburg
 
 Ohne Seilbahn beginnst du im Bereich Kurpark/BurgbergCenter und steigst über den Herzogweg auf den Großen Burgberg. Danach setzt du die Tour zum Kreuz fort. Diese Variante sammelt deutlich mehr Höhenmeter und eignet sich für eine Halbtagestour. Plane den Rückweg so, dass du nicht auf die letzte Seilbahnfahrt angewiesen bist.
 
 Vom Großparkplatz an der B4 existieren weitere markierte Zugänge. Die örtliche Beschilderung ist verlässlicher als alte Wegnummern in Einzelberichten, da Forstarbeiten und Wegeführungen Änderungen verursachen können.
 
-#### Kombinationen im Bad Harzburger Wandergebiet
+## Kombinationen im Bad Harzburger Wandergebiet
 
 HWN 121 und HWN 122 lassen sich gut verbinden. Wer weiter in den Nationalpark wandert, kann [**Molkenhaus HWN 169**](/stempelstelle-169-molkenhaus/) und [**Rabenklippe HWN 170**](/stempelstelle-170-rabenklippe/) in eine längere Runde einbauen. Dabei entstehen schnell zweistellige Kilometer und mehrere hundert Höhenmeter. Prüfe Einkehrzeiten, Busbetrieb und Tageslicht.
 
-#### Sicherheit und Verhalten
+## Sicherheit und Verhalten
 
 Die Uhlenklippen sind ein Aussichtspunkt mit Absturzkanten. Halte Kinder und Hunde eng bei dir und betrete bei Sturm, Gewitter oder Eis keine exponierten Felsen. Das Mahnmal ist kein Klettergerät. Im Nationalpark gilt: auf den Wegen bleiben, nichts zurücklassen und Tiere nicht stören.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.875305%2C%2010.592583) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.875305%2C%2010.592583).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.875305,10.592583">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.875305,10.592583">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Aussichtsreich“ Burgberg (HWN 121)**](/stempelstelle-121-aussichtsreich-burgberg/)
 - [**Rabenklippe (HWN 170)**](/stempelstelle-170-rabenklippe/)
 - [**Molkenhaus (HWN 169)**](/stempelstelle-169-molkenhaus/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 122 / Kreuz des deutschen Ostens](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-122-kreuz-des-deutschen-ostens/)
 - [Tourismusmarketing Bad Harzburg: Großer Burgberg und Wanderziele](https://www.bad-harzburg.de/wanderland/wandererlebnisse)
