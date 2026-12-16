@@ -49,7 +49,7 @@ for (const file of ['_config.yml', '_pages/contact.md', '_pages/privacy-policy.m
 }
 const shareScript = read('assets/js/share-page.js');
 function runShare(kind, query, mobile = false) {
-  const nodes = Object.fromEntries(['state', 'chip', 'open', 'fineprint'].map(key => [key, {}]));
+  const nodes = Object.fromEntries(['state', 'chip', 'open', 'web', 'fineprint'].map(key => [key, {}]));
   const listeners = {};
   const timers = [];
   const location = { href: 'https://www.harzer-wander-buddy.de/share/?' + query, search: '?' + query };
@@ -65,10 +65,32 @@ function runShare(kind, query, mobile = false) {
 let result = runShare('generic', '');
 assert.equal(result.nodes.open.href, appUrl);
 assert.equal(result.nodes.open.textContent, 'Web-App öffnen');
+assert.equal(result.nodes.web.href, undefined, 'Generic shares keep the web app root');
 result = runShare('stamp', 'id=bad%2Fid');
 assert.equal(result.nodes.open.href, appUrl, 'Unsafe IDs must fall back to the web app');
+assert.equal(result.nodes.web.href, undefined, 'Unsafe IDs must not build a web deep link');
 result = runShare('stamp', 'id=42', true);
 assert.equal(result.nodes.open.href, 'harzerwanderbuddyapp://stamps/42', 'Preserve existing native share destinations');
+assert.equal(result.nodes.web.href, appUrl + '/app/rnweb/stamps/42', 'Web button must open the shared stamp');
+for (const [kind, query, route] of [
+  ['parking', 'id=2ef45a4d-f6d8', 'parking/2ef45a4d-f6d8'],
+  ['tour', 'id=abc', 'tours/abc'],
+  ['poi', 'id=7&poiKind=parking', 'parking/7'],
+  ['poi', 'id=8&kind=stamp', 'stamps/8'],
+]) {
+  const deep = runShare(kind, query);
+  assert.equal(deep.nodes.web.href, appUrl + '/app/rnweb/' + route, 'Web button must deep link ' + kind + ' ' + query);
+}
+for (const [kind, query] of [
+  ['generic', 'type=constructor&id=42'], ['generic', 'type=__proto__&id=42'],
+  ['poi', 'id=42&poiKind=__proto__'], ['poi', 'id=42&poiKind=constructor'],
+  ['stamp', 'id=.'], ['stamp', 'id=..'], ['parking', 'id='], ['tour', ''],
+]) {
+  const fallback = runShare(kind, query);
+  assert.equal(fallback.nodes.web.href, undefined, 'No web deep link for ' + kind + ' ' + query);
+  assert.equal(fallback.nodes.open.href, appUrl, 'Fall back to the web app for ' + kind + ' ' + query);
+}
+assert.equal(runShare('poi', 'id=9').nodes.web.href, undefined, 'Unknown POI kinds keep the web app root');
 assert.equal(result.timers.length, 1);
 result.timers[0]();
 assert.equal(result.location.href, 'harzerwanderbuddyapp://stamps/42');
