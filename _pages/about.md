@@ -7,7 +7,7 @@ comments: false
 imageshadow: true
 ---
 
-Der Harzer Wanderbuddy ist ein Hobbyprojekt aus Scharbeutz. Auf dieser Website sammeln wir Wegbeschreibungen zu den [222 Stempelstellen der Harzer Wandernadel](/overview). Dazu bauen wir eine [App zur Tourenplanung](/app-waitlist).
+Der Harzer Wanderbuddy ist ein Hobbyprojekt aus Scharbeutz. Auf dieser Website sammeln wir Wegbeschreibungen zu den [222 Stempelstellen der Harzer Wandernadel](/overview). Mit unserer [App zur Tourenplanung](/app) kannst du deine Wanderung vorbereiten.
 
 <a href="/authors" class="btn btn-dark">Unser Team &rarr;</a>
 

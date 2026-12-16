@@ -62,7 +62,7 @@
         <li><h3>Navigation</h3></li>
         {% for item in site.data.navigation %}
         <li>
-            <a href="{{ site.baseurl }}{{ item.url }}">
+            <a href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}">
                 {{ item.label }}
                 {% if item.badge %}
                 <span class="badge badge-primary">{{ item.badge }}</span>
@@ -127,10 +127,14 @@
             <div class="col-md-3 col-sm-12 text-center text-lg-left">
                 <a href="/impressum">Impressum</a>
                 |
-                <a href="/privacy-policy">Datenschutzerklärung</a>
+                <a href="/privacy-policy">Website-Datenschutz</a>
+                |
+                <a href="{{ site.app_privacy_url }}">App-Datenschutz</a>
+                |
+                <a href="/policies/terms-of-service">Nutzungsbedingungen</a>
             </div>
             <div class="col-md-3 col-sm-12 text-center text-lg-left">
-                <a href="{{ site.baseurl }}/app-waitlist">Warteliste zur App</a>
+                <a href="{{ site.app_url }}">App öffnen</a>
             </div>
             <div class="col-md-3 col-sm-12 text-center text-lg-right">    
                 <a target="_blank" href="https://www.wowthemes.net/memoirs-free-jekyll-theme/">Memoirs Jekyll Theme</a> by WowThemes.net
@@ -138,7 +142,7 @@
         </div>
         <div class="row" style="margin-top: 20px;">
             <div class="col-12 text-center">
-                Made with ❤️ in Scharbeutz 🌊
+                Mit ❤️ in Scharbeutz entwickelt 🌊
             </div>
         </div>
     </div>

@@ -2,8 +2,8 @@
   url: /
 - label: Alle 222 Stempelstellen
   url: /overview
-- label: Harzer Wandernadel App
-  url: /app-waitlist
+- label: App öffnen
+  url: https://app.harzer-wander-buddy.de
 - label: Leistungsabzeichen
   url: /badges
 - label: Über uns

@@ -7,7 +7,7 @@
 - [Alle 222 Stempelstellen](https://www.harzer-wander-buddy.de/overview): Tabelle nach Stempelnummer mit Links zu Lage, Anfahrt und Wanderwegen.
 - [Interaktive Karte und Liste](https://www.harzer-wander-buddy.de/preview/overview/): Web-Vorschau des Harzer Wanderbuddys.
 - [Leistungsabzeichen](https://www.harzer-wander-buddy.de/badges): Benötigte Stempel und Schutzgebühren.
-- [Warteliste zur App](https://www.harzer-wander-buddy.de/app-waitlist): Tourenvorschläge, Karte und Sammelfortschritt.
+- [Web-App](https://app.harzer-wander-buddy.de): Tourenvorschläge, Karte und Sammelfortschritt.
 
 ## Weitere Informationen
 
