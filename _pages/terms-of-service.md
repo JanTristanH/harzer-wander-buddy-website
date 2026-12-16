@@ -10,6 +10,8 @@ Stand 16. Dezember 2026
 
 Diese Nutzungsbedingungen gelten für die App und die Web-App **Harzer Wanderbuddy** von Nordfpad Solutions, Inhaber Tristan Heisecke. Die vollständigen Kontaktdaten findest du im [Impressum](/impressum).
 
+Wie wir deine Daten verarbeiten, erfährst du in der [Datenschutzerklärung der App]({{ site.app_privacy_url }}).
+
 ## Anmeldung und Konto
 
 Für die Anmeldung verwenden wir Supabase Auth. Wenn du „Mit Google anmelden“ wählst, bestätigst du bei Google, welches Konto du verwenden möchtest. Dein Google-Passwort gibst du ausschließlich bei Google ein.

@@ -25,8 +25,8 @@ Entdecke Stempelstellen auf der Karte und halte fest, welche du bereits besucht 
 
 Teile geplante Touren mit Freunden und bereitet eure nächste Wanderung gemeinsam vor.
 
-Die Web-App erreichst du unter [app.harzer-wander-buddy.de]({{ site.app_url }}). Ihre Datenschutzhinweise findest du innerhalb der App unter „Datenschutz“.
+Die Web-App erreichst du unter [app.harzer-wander-buddy.de]({{ site.app_url }}).
 
-Hier findest du die [Nutzungsbedingungen für die App](/policies/terms-of-service).
+[Datenschutzerklärung der App]({{ site.app_privacy_url }}) · [Nutzungsbedingungen für die App](/policies/terms-of-service)
 
 Bei Fragen schreib uns an [{{ site.email }}](mailto:{{ site.email }}).

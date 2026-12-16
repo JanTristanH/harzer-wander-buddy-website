@@ -22,7 +22,9 @@ jobs:
         env:
           JEKYLL_ENV: production
         run: bundle exec jekyll build --strict_front_matter
-      - name: Verify static terms page
+      - name: Verify public app policies
         run: |
           grep -F 'Supabase Auth' _site/policies/terms-of-service.html
           grep -F 'info@harzer-wander-buddy.de' _site/policies/terms-of-service.html
+          grep -F 'Supabase Auth' _site/policies/privacy-policy.html
+          grep -F 'href="https://www.harzer-wander-buddy.de/policies/privacy-policy"' _site/app.html

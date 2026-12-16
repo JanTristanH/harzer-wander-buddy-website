@@ -61,21 +61,14 @@ Die bereits im App-Repository vorbereiteten Änderungen benötigen ein separates
 2. Die Kontolöschung einschließlich Supabase Auth mit einem Testkonto prüfen. Die dafür benötigten Admin-Zugangsdaten ausschließlich serverseitig bereitstellen.
 3. Den vorbereiteten Einstieg `util/runAccountDeletionJob.js` als Cloud Run Job in europe-west1 deployen und über Cloud Scheduler, zum Beispiel alle fünf Minuten, ausführen lassen. Gleiche migrierte Datenbank und Server-Secrets verwenden. Job-Fehler/überfällige Warteschlangeneinträge überwachen. Die erfolgreiche Einrichtung mit `ACCOUNT_DELETION_SCHEDULER_CONFIRMED=true` bestätigen. Der Timer im Webserver allein ist bei anfragebasierter CPU-Zuteilung/Skalierung auf null kein verlässlicher Scheduler.
 4. `MOBILE_CORS_ORIGINS` auf die produktiven Web-Ursprünge setzen, `npm run check:legal-release --prefix backend/hwb` ausführen und mit einem isolierten produktionsnahen Testkonto Export, Kontolöschung und Provider-Wiederholung testen.
-5. Nach erfolgreichem Deployment die öffentlichen URLs prüfen. Anschließend in diesem Website-Repository `_config.yml` setzen:
-
-   ```yaml
-   app_privacy_url: 'https://app.harzer-wander-buddy.de/legal/datenschutz'
-   app_account_deletion_url: 'https://app.harzer-wander-buddy.de/legal/konto-loeschen'
-   ```
-
-   Die URLs bleiben bis dahin leer, damit dieser Website-PR keine noch nicht bereitgestellten API-Seiten verlinkt.
+5. Nach erfolgreichem Deployment die Löschseite ohne Anmeldung prüfen und erst dann `app_account_deletion_url` auf `https://app.harzer-wander-buddy.de/legal/konto-loeschen` setzen. Die App-Texte mit den öffentlichen Website-Fassungen abgleichen.
 
 6. Native Release-Builds mit den reduzierten Berechtigungen erstellen. Datenschutz-URL, Google-Play-Lösch-URL, Data Safety/Apple Privacy Labels, EU-Händlerstatus und Review-Testzugang in den Store-Konsolen vervollständigen. Falls Sign in with Apple angeboten wird, dessen Tokenwiderruf bei Löschung gesondert implementieren. Eine erfolgreiche Website-Veröffentlichung ersetzt diese Store-Schritte nicht.
 
 
 ## Google-Anmeldung
 
-Nach dem Website-Deployment https://www.harzer-wander-buddy.de/policies/terms-of-service ohne Anmeldung prüfen und im Google-Auth-Branding als Nutzungsbedingungen hinterlegen. Die separate App-Datenschutzerklärung ebenfalls auf öffentliche Erreichbarkeit prüfen.
+Nach dem Website-Deployment https://www.harzer-wander-buddy.de/policies/terms-of-service ohne Anmeldung prüfen und im Google-Auth-Branding als Nutzungsbedingungen hinterlegen. Als Startseite https://www.harzer-wander-buddy.de/app und als Datenschutzerklärung https://www.harzer-wander-buddy.de/policies/privacy-policy verwenden. Beide Seiten ohne Anmeldung prüfen.
 
 ## Rechtliche Quellen
 

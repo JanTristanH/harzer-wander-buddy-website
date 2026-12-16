@@ -5,7 +5,7 @@ permalink: /privacy-policy
 comments: false
 ---
 
-Stand: 14. Oktober 2026
+Stand: 16. Dezember 2026
 
 ## Verantwortlicher und Geltungsbereich
 
@@ -13,7 +13,7 @@ Nordfpad Solutions – Tristan Heisecke (Einzelunternehmen)<br>
 Rotdornweg 12, 23683 Scharbeutz, Deutschland<br>
 E-Mail: [info@harzer-wander-buddy.de](mailto:info@harzer-wander-buddy.de)
 
-Diese Erklärung beschreibt die Informationswebsite **www.harzer-wander-buddy.de** und die Kontaktaufnahme per E-Mail. Die Harzer-Wanderbuddy-App und ihre Web-App verarbeiten zusätzliche Konto-, Stempel-, Freundschafts- und Standortdaten. Ihre Datenschutzhinweise findest du innerhalb der App unter „Datenschutz“.
+Diese Erklärung beschreibt die Informationswebsite **www.harzer-wander-buddy.de** und die Kontaktaufnahme per E-Mail. Die Harzer-Wanderbuddy-App und ihre Web-App verarbeiten zusätzliche Konto-, Stempel-, Freundschafts- und Standortdaten.
 
 {% if site.app_privacy_url and site.app_privacy_url != '' %}
 [Datenschutzerklärung der App]({{ site.app_privacy_url }})
@@ -36,6 +36,10 @@ Die Kontaktseite enthält einen E-Mail-Link und kein Onlineformular. Beim Öffne
 Die Verarbeitung dient der Bearbeitung vorvertraglicher oder vertraglicher Anfragen (Art. 6 Abs. 1 lit. b DSGVO) oder unserem berechtigten Interesse, andere an uns gerichtete Anliegen zu beantworten und den Kommunikationsdienst abzusichern (Art. 6 Abs. 1 lit. f DSGVO).
 
 Die Inhalte werden aufbewahrt, solange sie zur Bearbeitung deiner Anfrage erforderlich sind. Nach Abschluss der Bearbeitung werden sie gelöscht, sobald keine gesetzlichen Aufbewahrungspflichten oder im Einzelfall notwendigen Gründe zur Rechtsverfolgung entgegenstehen. Dies betrifft auch Kopien im E-Mail-Postfach; eine allgemeine Steueraufbewahrungspflicht für jede private Anfrage besteht nicht.
+
+## Interaktive Kartenvorschau
+
+Wenn du die Karte in der [Stempelübersicht](/preview/overview/) öffnest, lädt dein Browser Kartendaten von [OpenFreeMap](https://openfreemap.org/). Dabei erhält der Dienst deine IP-Adresse, technische Browserdaten und den angeforderten Kartenausschnitt. Unser berechtigtes Interesse ist die Darstellung der Stempelstellen auf einer interaktiven Karte (Art. 6 Abs. 1 lit. f DSGVO). Alternativ kannst du die [Tabelle der Stempelstellen](/overview) verwenden.
 
 ## Lokale Inhalte, Cookies und externe Links
 

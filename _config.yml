@@ -15,8 +15,8 @@ include: ["_pages"]
 permalink: /:title/
 email: info@harzer-wander-buddy.de
 app_url: 'https://app.harzer-wander-buddy.de'
-# Enable only after the public app endpoints have been deployed and verified.
-app_privacy_url: ''
+app_privacy_url: 'https://www.harzer-wander-buddy.de/policies/privacy-policy'
+# Enable once the separate account deletion endpoint is live.
 app_account_deletion_url: ''
 # Only publish identifiers actually assigned to the proprietor (never a tax number).
 legal_vat_id: 'DE462683424'
