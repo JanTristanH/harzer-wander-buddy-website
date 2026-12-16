@@ -3,10 +3,12 @@
   const stateNode = document.querySelector('[data-share-state]');
   const chipNode = document.querySelector('[data-share-chip]');
   const openNode = document.querySelector('[data-share-open]');
+  const webNode = document.querySelector('[data-share-web]');
   const fineprintNode = document.querySelector('[data-share-fineprint]');
 
   const MOBILE_USER_AGENT = /Android|iPhone|iPad|iPod|Mobile/i;
   const SAFE_FALLBACK = 'https://app.harzer-wander-buddy.de';
+  const WEB_APP_BASE = SAFE_FALLBACK + '/app/rnweb';
 
   function readParam(name) {
     const value = new URLSearchParams(window.location.search).get(name);
@@ -17,40 +19,26 @@
     return /^[A-Za-z0-9._:-]+$/.test(value);
   }
 
-  function buildNativeTarget(kind, id, poiKind) {
+  function resolveRoute(kind, id, poiKind) {
     if (!isSafeId(id)) {
       return null;
     }
 
-    if (kind === 'poi') {
-      if (poiKind === 'parking') {
-        return `harzerwanderbuddyapp://parking/${encodeURIComponent(id)}`;
-      }
+    const type = kind === 'poi' ? poiKind : kind;
+    const segment = { parking: 'parking', stamp: 'stamps', tour: 'tours' }[type];
+    return segment ? `${segment}/${encodeURIComponent(id)}` : null;
+  }
 
-      if (poiKind === 'stamp') {
-        return `harzerwanderbuddyapp://stamps/${encodeURIComponent(id)}`;
-      }
+  function buildNativeTarget(kind, id, poiKind) {
+    const route = resolveRoute(kind, id, poiKind);
+    return route ? `harzerwanderbuddyapp://${route}` : null;
+  }
 
-      if (poiKind === 'tour') {
-        return `harzerwanderbuddyapp://tours/${encodeURIComponent(id)}`;
-      }
-
-      return null;
-    }
-
-    if (kind === 'stamp') {
-      return `harzerwanderbuddyapp://stamps/${encodeURIComponent(id)}`;
-    }
-
-    if (kind === 'parking') {
-      return `harzerwanderbuddyapp://parking/${encodeURIComponent(id)}`;
-    }
-
-    if (kind === 'tour') {
-      return `harzerwanderbuddyapp://tours/${encodeURIComponent(id)}`;
-    }
-
-    return null;
+  // The web app serves every detail route directly; opening only its root
+  // would drop the shared item and land on the list or the onboarding.
+  function buildWebTarget(kind, id, poiKind) {
+    const route = resolveRoute(kind, id, poiKind);
+    return route ? `${WEB_APP_BASE}/${route}` : null;
   }
 
   function setState(message) {
@@ -149,6 +137,10 @@
   }
 
   setOpenLink(effectiveTarget);
+  const webTarget = buildWebTarget(share.kind, share.id, share.poiKind);
+  if (webNode && webTarget) {
+    webNode.href = webTarget;
+  }
   if (openNode) {
     openNode.textContent = target ? 'In der App öffnen' : 'Web-App öffnen';
   }
