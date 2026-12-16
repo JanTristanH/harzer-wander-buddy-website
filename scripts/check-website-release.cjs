@@ -81,6 +81,15 @@ for (const [kind, query, route] of [
   const deep = runShare(kind, query);
   assert.equal(deep.nodes.web.href, appUrl + '/app/rnweb/' + route, 'Web button must deep link ' + kind + ' ' + query);
 }
+for (const [kind, query] of [
+  ['generic', 'type=constructor&id=42'], ['generic', 'type=__proto__&id=42'],
+  ['poi', 'id=42&poiKind=__proto__'], ['poi', 'id=42&poiKind=constructor'],
+  ['stamp', 'id=.'], ['stamp', 'id=..'], ['parking', 'id='], ['tour', ''],
+]) {
+  const fallback = runShare(kind, query);
+  assert.equal(fallback.nodes.web.href, undefined, 'No web deep link for ' + kind + ' ' + query);
+  assert.equal(fallback.nodes.open.href, appUrl, 'Fall back to the web app for ' + kind + ' ' + query);
+}
 assert.equal(runShare('poi', 'id=9').nodes.web.href, undefined, 'Unknown POI kinds keep the web app root');
 assert.equal(result.timers.length, 1);
 result.timers[0]();

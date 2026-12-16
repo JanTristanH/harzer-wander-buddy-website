@@ -9,6 +9,7 @@
   const MOBILE_USER_AGENT = /Android|iPhone|iPad|iPod|Mobile/i;
   const SAFE_FALLBACK = 'https://app.harzer-wander-buddy.de';
   const WEB_APP_BASE = SAFE_FALLBACK + '/app/rnweb';
+  const ROUTE_SEGMENTS = { parking: 'parking', stamp: 'stamps', tour: 'tours' };
 
   function readParam(name) {
     const value = new URLSearchParams(window.location.search).get(name);
@@ -16,7 +17,8 @@
   }
 
   function isSafeId(value) {
-    return /^[A-Za-z0-9._:-]+$/.test(value);
+    // "." and ".." would be resolved away by URL normalisation.
+    return /^[A-Za-z0-9._:-]+$/.test(value) && value !== '.' && value !== '..';
   }
 
   function resolveRoute(kind, id, poiKind) {
@@ -25,7 +27,7 @@
     }
 
     const type = kind === 'poi' ? poiKind : kind;
-    const segment = { parking: 'parking', stamp: 'stamps', tour: 'tours' }[type];
+    const segment = Object.prototype.hasOwnProperty.call(ROUTE_SEGMENTS, type) ? ROUTE_SEGMENTS[type] : null;
     return segment ? `${segment}/${encodeURIComponent(id)}` : null;
   }
 
