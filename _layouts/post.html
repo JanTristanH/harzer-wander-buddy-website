@@ -50,6 +50,10 @@ post_class: post-template
 </div>
 {% endif %}
 
+{% if page.categories contains 'Stempelstelle' %}
+<p><a href="{{ '/overview' | relative_url }}">Alle 222 Stempelstellen der Harzer Wandernadel</a></p>
+{% endif %}
+
 <!-- Author Box if enabled from _config.yml -->
 {% include author-box.html %}
 
@@ -91,6 +95,8 @@ https://search.google.com/structured-data/testing-tool/u/0/
 <script>
 // Detect Android device
 if (!/Android/i.test(navigator.userAgent)) {
-  document.querySelector('.android-only').style.display = 'none';
+  document.querySelectorAll('.android-only').forEach((link) => {
+    link.hidden = true;
+  });
 }
 </script>

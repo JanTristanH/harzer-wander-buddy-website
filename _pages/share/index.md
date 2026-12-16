@@ -1,12 +1,12 @@
 ---
 layout: share
-title: Harzer Wanderbuddy Link
+title: Geteilter Link vom Harzer Wanderbuddy
 permalink: /share/
 comments: false
 share_kind: generic
 share_kicker: Harzer Wanderbuddy
 share_chip: Geteilter Link
-description: "Harzer Wanderbuddy Share-Link. Öffnet Stempel, Touren, POIs oder Parkplätze in der App oder bietet die Web-App als Alternative."
+description: "Öffne eine geteilte Stempelstelle, Tour oder einen Parkplatz in der Harzer Wanderbuddy App."
 image: assets/images/BuddyWithMapNoBG.webp
 ---
 

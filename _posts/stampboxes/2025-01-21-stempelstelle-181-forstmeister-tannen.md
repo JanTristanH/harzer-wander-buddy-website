@@ -13,29 +13,29 @@ imageSource: '📷 [HWN181 Forstmeister Tannen in Ballenstedt](https://de.wikipe
 
 Das Arboretum "Forstmeister Tannen" liegt am Rand des Ballenstedter Schlossparks, oberhalb des Glockenteichs. 🌲 Es wurde 1766 als Forstplantage mit exotischen Gehölzen angelegt. Die beeindruckenden Weymouthskiefern stammen aus nordamerikanischem Saatgut von 1767 und gehören zu den ältesten ihrer Art in Deutschland. 
 
-#### Grablege von Oberforstrat Sachtler
+## Grablege von Oberforstrat Sachtler
 
 Anfang des 20. Jahrhunderts wurde hier Oberforstrat Franz-Wilhelm Sachtler (1865–1924) beigesetzt. 
 
-#### Wanderwege zur Forstmeister Tannen
+## Wanderwege zur Forstmeister Tannen
 
 - **Aktueller Zugang**: Wegen der Sanierung ist der Schlosspark derzeit gesperrt. Die Stadt Ballenstedt weist zur außerhalb der Baustelle liegenden Stempelstelle ausschließlich den **Amtmannweg** oder die **Alte Kreipe** aus.
 
-#### Aktuelle Sperrung des Schlossparks
+## Aktuelle Sperrung des Schlossparks
 
 Die historische Standardroute durch Schlosspark, vorbei an Schloss- und Glockenteich, ist zurzeit nicht nutzbar. Die Stadt Ballenstedt veröffentlicht ausdrücklich, dass der Park wegen umfangreicher Sanierungsmaßnahmen für Besucher gesperrt ist. HWN 181 liegt außerhalb des Baustellenbereichs und bleibt über Amtmannweg oder Alte Kreipe erreichbar. Absperrungen dürfen nicht umgangen werden. Da sich der Baufortschritt ändert, muss die städtische Projektseite unmittelbar vor der Tour erneut geprüft werden.
 
-#### Arboretum und Wegcharakter
+## Arboretum und Wegcharakter
 
 Die Forstmeister Tannen liegen auf etwa **275 Metern Höhe**. Das Arboretum geht auf eine 1766 angelegte Forstplantage zurück. Nordamerikanisches Saatgut wurde 1767 bestellt; die daraus hervorgegangenen Weymouthskiefern gehören laut offizieller HWN-Darstellung zu den ältesten Exemplaren ihrer Art in Deutschland. Die Tiroler Lärche ergänzte den Bestand 1810.
 
 Der Zugang verläuft auf Park- und Waldwegen mit nur moderaten Steigungen. Baustellenumleitungen können jedoch Oberfläche und Länge verändern. Bei Nässe sind Laub und unbefestigte Abschnitte rutschig. Alte Bäume und Wurzelbereiche werden geschützt, Äste oder Zapfen nicht als Souvenir entnommen.
 
-#### Kombinationen
+## Kombinationen
 
 Nach Aufhebung der Sperrung lässt sich der Stempel wieder natürlich mit Schloss und Park verbinden. Aktuell ist eine Waldtour zum [Schirm HWN 182](/stempelstelle-182-schirm/) die passendere Erweiterung, sofern Wege und Beschilderung frei sind. Für Einkehr und Schlossbesuch gelten eigene Öffnungszeiten; die Wanderung sollte nicht von einem geöffneten Betrieb abhängig gemacht werden.
 
-#### So gelingt der Besuch trotz Baustelle
+## So gelingt der Besuch trotz Baustelle
 
 Vor der Abfahrt wird die städtische Baustellenseite geöffnet und der erlaubte Zugang auf einer Karte markiert. Vor Ort folgt man ausschließlich dem Amtmannweg oder der Alten Kreipe. Provisorische Schilder können sich mit dem Baufortschritt verschieben; ältere GPX-Tracks durch den Schlosspark sind derzeit nicht maßgeblich. Der Google-Maps-Punkt kennzeichnet den Kasten, nicht die zulässige Baustellenquerung.
 
@@ -43,23 +43,18 @@ Wer mit Kindern unterwegs ist, erklärt die Sperrung vorab und plant keinen Spie
 
 Für die Baumbeobachtung ist ein Fernglas nicht nötig, wohl aber Aufmerksamkeit: Weymouthskiefern lassen sich an langen, weichen Nadeln in Fünferbündeln erkennen. Bestimmungen erfolgen vom Weg aus; Rinde, Zweige oder Zapfen alter Bäume werden nicht entnommen. So verbindet der Stempelbesuch aktuelle Rücksichtnahme mit der Forstgeschichte des Ortes.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.716110%2C%2011.210000) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.716110%2C%2011.210000).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.716110,11.210000">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.716110,11.210000">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Grauwacke Rieder“ (HWN 61)**](/stempelstelle-061-harzer-grauwacke-rieder/)
 - [**„Schirm“ (HWN 182)**](/stempelstelle-182-schirm/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Stadt Ballenstedt: aktuelle Schlossparksperrung und Zugang zu HWN 181](https://www.ballenstedt.de/kultur-und-tourismus/sehenswuerdigkeiten-in-ballenstedt/schlosspark-im-wandel)
 - [Harzer Wandernadel: offizielle Seite zu HWN 181](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-181-forstmeister-tannen/)

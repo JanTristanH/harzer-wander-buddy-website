@@ -15,19 +15,19 @@ Die **Ilfelder Wetterfahne** steht auf dem Herzberg über Ilfeld und ist seit me
 
 Der Aufstieg beginnt praktisch mitten im Ort und gewinnt dann schnell Höhe. Dadurch eignet sich HWN 95 für eine kompakte Tour, lässt sich aber ebenso als Einstieg zum Poppenberg nutzen. Bei Sturm bleibt man von der Metallkonstruktion fern; Aussicht und Foto sind kein Grund, sich auf exponiertem Gelände unnötig lange aufzuhalten.
 
-#### Eine Wetterfahne mit mehreren Generationen
+## Eine Wetterfahne mit mehreren Generationen
 
 Die erste Wetterfahne wurde 1870/71 als hölzernes Monument errichtet. Wind und Wetter machten mehrfachen Ersatz nötig. Die heutige Konstruktion stammt laut Harzer Wandernadel aus dem Jahr 1974 und wurde in den 1990er Jahren restauriert. Damit steht am Herzberg kein unverändertes Original von 1871, sondern die fortgeführte Tradition eines Ilfelder Wahrzeichens.
 
 Die wechselnden Ausführungen erzählen zugleich von lokaler Pflege. Eine exponierte Konstruktion muss regelmäßig kontrolliert und instandgesetzt werden. Besucher tragen ihren Teil bei, indem sie nicht an Bauteilen klettern oder Befestigungen als Sitzplatz nutzen.
 
-#### Markierter Weg aus Ilfeld
+## Markierter Weg aus Ilfeld
 
 Als Start nennt die Harzer Wandernadel den Gästeparkplatz in der Ortsmitte. Die beschilderte Route führt an der **Neanderklinik** vorbei und über den markanten Gänseschnabel zum Herzberg. Der Weg steigt spürbar an und enthält natürliche, teils steinige Passagen. Nach Regen oder bei Herbstlaub ist der Abstieg anspruchsvoller als der Hinweg.
 
 Ilfeld ist per Harzquerbahn, Straßenbahn und Bus erreichbar. Dadurch kann die Wanderung ohne Auto direkt im Ort beginnen. Fahrpläne werden aktuell geprüft; besonders bei einer Streckentour über den Poppenberg ist die letzte Rückfahrt wichtiger als die reine Gehzeit.
 
-#### Weiter zum Poppenberg
+## Weiter zum Poppenberg
 
 Der klassische Ausbau führt von HWN 95 weiter zum **Poppenberg (HWN 92)**. Dort wartet der 1897 errichtete Aussichtsturm mit 177 Stufen. Die Verbindung macht aus der kurzen Herzbergrunde eine längere Höhenwanderung. Wer anschließend nach Netzkater absteigt, kann zusätzlich den Dreitälerblick einplanen und per Bahn nach Ilfeld zurückkehren.
 
@@ -37,24 +37,19 @@ Am Herzberg gibt es keine verlässlich geöffnete Einkehr. Im Ort bestehen Verso
 
 Vor dem Abstieg lohnt ein letzter Blick auf Ilfeld, um Bahnhof, Talverlauf und den eigenen Rückweg räumlich einzuordnen. Bei dichter Bewölkung übernimmt die Wegmarkierung diese Orientierung.
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Poppenberg mit Aussichtsturm“ (HWN 92)**](/stempelstelle-092-poppenberg-mit-aussichtsturm/)
 - [**„Dreitälerblick“ (HWN 93)**](/stempelstelle-093-dreitaelerblick/)
 - [**„Ruine Hohnstein“ (HWN 98)**](/stempelstelle-098-ruine-hohnstein/)
 
-#### Anfahrt zur Stempelstelle
+## Anfahrt zur Stempelstelle
 
-Die Zielkoordinaten führen zum Stempelkasten, nicht automatisch zu einem legalen Parkplatz. Über diesen [📍 Google-Maps-Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.58742%2C%2010.79158) lässt sich HWN 95 öffnen.
+[HWN 95 in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.58742%2C%2010.79158). Wähle für die Anfahrt einen ausgewiesenen Parkplatz.
 
-<div class="android-only">
-  Auf einem Smartphone kann auch der
-  <a href="geo:51.58742,10.79158">🗺️ Geo-Link</a>
-  in einer Karten-App geöffnet werden.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.58742,10.79158">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Quellen und weiterführende Informationen
+## Quellen und weiterführende Informationen
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 95](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-95-ilfelder-wetterfahne/)
 - [Gemeinde Harztor: Ilfeld und seine Wanderziele](https://www.harztor.de/ortschaften/ilfeld/)

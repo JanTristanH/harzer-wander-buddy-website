@@ -17,7 +17,7 @@ Aus einem Stall für die Harzer Rinderherde wurde im Laufe der Zeit eine beliebt
 
 _Zuletzt geprüft: 30. Juli 2026. Der Rinderstall wird auf der aktuell geöffneten offiziellen Defektseite der Harzer Wandernadel nicht als defekt geführt. Prüfe die Seite trotzdem kurz vor der Tour, weil Schäden jederzeit neu gemeldet werden können._
 
-#### HWN 123 kurz und knapp
+## HWN 123 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,40 +28,35 @@ _Zuletzt geprüft: 30. Juli 2026. Der Rinderstall wird auf der aktuell geöffnet
 | Einkehr | Montag bis Freitag; Zeiten vorab prüfen |
 | Koordinaten | 51.716278, 10.562389 |
 
-#### Der einfache Zustieg ab Oderhaus
+## Der einfache Zustieg ab Oderhaus
 
 Für die kürzeste und unkomplizierteste Variante fährst du über die B 27 beziehungsweise die L 519 zum Ortsteil **Oderhaus**. Direkt hinter der Brücke liegen die von der Gaststätte empfohlenen Parkmöglichkeiten. Von dort folgst du der für den allgemeinen Kraftverkehr gesperrten Straße durch das Tal. Der Betreiber beschreibt diesen Weg ausdrücklich als besonders geeignet für kleine Kinder, ältere Menschen und Tage mit weniger gutem Wetter.
 
 „Einfach“ bedeutet dennoch nicht barrierefrei garantiert: Nach Regen können Pfützen, Schnee oder Eis den Weg erschweren. Informiere dich im Winter über die Bedingungen und plane für Hin- und Rückweg genug Tageslicht ein. Das Navi-Ziel unten markiert den Stempelkasten, nicht einen Parkplatz. Die Zufahrt in den Wald ist verboten; auch Gäste dürfen nicht bis zur Gaststätte fahren.
 
-#### Längere Touren und Naturverträglichkeit
+## Längere Touren und Naturverträglichkeit
 
 Aus Sankt Andreasberg, Königskrug oder vom Oderteich lassen sich längere Wanderungen zusammenstellen. Entfernungsangaben hängen stark vom gewählten Einstieg und von Umleitungen ab. Nutze deshalb eine aktuelle Wanderkarte und bleibe im Nationalpark auf den ausgeschilderten Wegen. Hunde gehören eng geführt, und Abfälle nimmst du wieder mit.
 
 Für eine Stempelrunde bieten sich [**Rehberger Grabenhaus (HWN 155)**](/stempelstelle-155-rehberger-grabenhaus/) und [**Dreibrodestein (HWN 154)**](/stempelstelle-154-dreibrodestein/) an. Beide Ziele machen aus dem ebenen Kurzbesuch allerdings eine deutlich längere Tour. Der [**Naturmythenpfad (HWN 148)**](/stempelstelle-148-naturmythenpfad-nph/) liegt näher bei Braunlage und sollte als eigene Runde geplant werden.
 
-#### Einkehr: ungewöhnliche Ruhetage beachten
+## Einkehr: ungewöhnliche Ruhetage beachten
 
 Der Betreiber nennt aktuell **Montag bis Freitag 11 bis 17 Uhr**, Küche bis 16 Uhr. Samstag, Sonntag, Feiertage und der 24. Dezember sind Ruhetage; Kartenzahlung ist möglich. Diese für ein Ausflugsziel ungewöhnliche Wochenendregel solltest du unbedingt beachten. Öffnungszeiten können sich kurzfristig ändern, daher vor dem Aufbruch die Betreiberseite kontrollieren und vorsichtshalber Getränke sowie einen Snack mitnehmen.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.716278%2C%2010.562389) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.716278%2C%2010.562389).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.716278,10.562389">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.716278,10.562389">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Naturmythenpfad“ (HWN 148)**](/stempelstelle-148-naturmythenpfad-nph/)
 - [**„Rehberger Grabenhaus“ (HWN 155)**](/stempelstelle-155-rehberger-grabenhaus/)
 - [**„Dreibrodestein“ (HWN 154)**](/stempelstelle-154-dreibrodestein/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 123 / Gaststätte Rinderstall](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-123-gaststaette-rinderstall/)
 - [Waldgaststätte Rinderstall: Anfahrt und Parkmöglichkeiten](https://www.gaststaette-rinderstall.de/anfahrt.htm)

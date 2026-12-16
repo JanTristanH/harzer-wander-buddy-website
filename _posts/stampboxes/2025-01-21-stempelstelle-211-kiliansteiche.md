@@ -13,13 +13,13 @@ imageSource: '📷 [Kiliansteich 162154](https://commons.wikimedia.org/wiki/File
 
 Die Stempelstelle 211 befindet sich am Erddamm der Vorsperre Kiliansteich bei Straßberg. Historische Bergbauteiche und eine moderne Talsperre liegen hier unmittelbar nebeneinander. Der Ort zeigt deshalb besonders anschaulich, wie sich die Aufgaben der Harzer Wasserwirtschaft von der Energieversorgung der Gruben zum Hochwasser- und Gewässerschutz verändert haben.
 
-#### Historische Bedeutung
+## Historische Bedeutung
 
 Im Tal bestand eine Kaskade mehrerer Teiche. Ein Teich und der zugehörige Rödelbachgraben sind bereits 1610 belegt; zu Beginn des 18. Jahrhunderts kamen weitere Speicher für den Bergbau hinzu. Dammbrüche 1901 und 1944 zeigen, welche Kräfte bei Hochwasser wirken.
 
 Von 1989 bis 1995 wurde die heutige Talsperre Kiliansteich errichtet. Der obere historische Teich wurde dabei als Vorsperre ausgebaut, Reste tiefer gelegener Dämme gingen im neuen Becken auf. Der Hauptdamm ist ein rund 210 Meter langer Steinschüttdamm; die Vorsperre besitzt einen niedrigeren Erddamm. Die Anlage dient vor allem Hochwasserschutz und Niedrigwasseraufhöhung, außerdem Fischerei und Naherholung. Betriebseinrichtungen werden nicht betreten.
 
-#### Wanderwege zu den Kiliansteichen
+## Wanderwege zu den Kiliansteichen
 
 - **Naturresort Schindelbruch**: Wanderweg vorbei am Frankenteich.
 - **Feriendorf Auerberg**: Route führt ebenfalls am Frankenteich entlang.
@@ -27,7 +27,7 @@ Von 1989 bis 1995 wurde die heutige Talsperre Kiliansteich errichtet. Der obere 
 
 Die Straßberger Variante verbindet mehrere Elemente der Unterharzer Wasserwirtschaft und ist inhaltlich die stärkste. Von Schindelbruch oder Auerberg entsteht eine Waldwanderung mit Frankenteich. Aktuelle Wegweiser und Sperrungen haben Vorrang vor alten GPX-Tracks.
 
-#### Sicherheit an Talsperre und Teichen
+## Sicherheit an Talsperre und Teichen
 
 Die Wasserflächen sind technische Anlagen. Böschungen, Überläufe und Betriebswege werden nicht betreten, wenn sie gesperrt sind. Baden, Eisbetreten und Wassersport sind nur dort zulässig, wo der Betreiber es ausdrücklich freigibt; eine ruhige Oberfläche ist kein Sicherheitsnachweis. Hunde gehen nicht in Ufer- oder Schutzbereiche.
 
@@ -41,23 +41,18 @@ Der obere historische Teich und der größere moderne Speicher unterscheiden sic
 
 Der Rödelbach verbindet die Becken hydrologisch mit dem Tal. Sein Abfluss wird nicht durch provisorische Steindämme, Stöcke oder Spielbauten verändert. Gerade bei Niedrigwasser wirken kleine Eingriffe harmlos, können aber Wanderhindernisse für Tiere und Probleme am technischen Gewässer schaffen.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.607582%2C11.014948) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.607582%2C11.014948).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.607582,11.014948">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.607582,11.014948">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Katzsohlteich“ (HWN 172)**](/stempelstelle-172-katzsohlteich/)
 - [**„Hirschbüchenkopf“ (HWN 173)**](/stempelstelle-173-waldwiese-hirschbuechenkopf/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 211](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-211-kiliansteiche/)
 - [Talsperrenbetrieb Sachsen-Anhalt: Betreiber und aktuelle Anlageninformationen](https://www.talsperrenbetrieb-lsa.de/)

@@ -89,24 +89,16 @@
     <a class="navbar-brand-noMarginTop" href="{{ site.baseurl }}/">
         <div style="white-space: nowrap;">
             <img src="{{ site.baseurl }}/{{ site.logo }}" alt="Logo - {{ site.name }}">
-            <h4 style="display: inline-block; vertical-align: middle; color: #189726;">{{ site.title }}</h4>
+            <span class="h4" style="display: inline-block; vertical-align: middle; color: #189726;">{{ site.title }}</span>
         </div>
     </a>  
    
 
-    <!-- Site Tag
-    ================================================== -->
-    {% if page.url == '/' %}
-        <p class="sitetag">
-            {{ site.description }}
-        </p>
-    {% endif %}
-
     <!-- Content
     ================================================== -->
-    <div class="main-content">
+    <main class="main-content">
         {{ content }}
-    </div>
+    </main>
 
     {% if site.mailchimp-list %}
     <!-- Newsletter
@@ -136,6 +128,8 @@
                 <a href="/impressum">Impressum</a>
                 |
                 <a href="/privacy-policy">Datenschutzerklärung</a>
+                |
+                <a href="/policies/terms-of-service">Nutzungsbedingungen</a>
             </div>
             <div class="col-md-3 col-sm-12 text-center text-lg-left">
                 <a href="{{ site.app_url }}">App öffnen</a>

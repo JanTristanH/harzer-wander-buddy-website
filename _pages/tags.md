@@ -1,5 +1,7 @@
 ---
 layout: tags
-title: Tags
+title: Schlagwörter
+robots: noindex,follow
+sitemap: false
 permalink: /tags
 ---

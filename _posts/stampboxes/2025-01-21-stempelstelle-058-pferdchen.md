@@ -15,42 +15,37 @@ Das „Pferdchen“ ist ein Aussichtspunkt auf etwa **430 Metern Höhe** oberhal
 
 Die Plattform ist frei zugänglich, aber keine bewirtschaftete Hütte. Bei Nebel ist die Fernsicht eingeschränkt, bei Nässe wird der steile Pfad anspruchsvoller.
 
-#### Tourenplanung und Startpunkte
+## Tourenplanung und Startpunkte
 
 Für die direkte Tour startet man im **Kurpark von Zorge**. Der ausgeschilderte Weg führt durch das Steigertal stetig bergauf und erreicht den Aussichtspunkt zuletzt über einen relativ steilen Pfad. Zurück kann man denselben Weg wählen oder die Runde über Grubenweg und Nordhäuser Blick erweitern. Die Fortsetzung zur Helenenruh (HWN 160) ergibt eine sinnvolle Stempelkombination.
 
 Als längere Streckenwanderung beschreibt die regionale Tourismusstelle eine Baudensteig-Etappe von Wieda nach Zorge. Sie ist 9,72 Kilometer lang, dauert etwa 3:15 Stunden und verbindet Kreuztalsklippe (HWN 162), Helenenruh (HWN 160) und Pferdchen (HWN 58). Für diese Variante muss der Rücktransport zwischen den Orten vorab geklärt sein.
 
-#### Wegcharakter, Saison und Einkehr
+## Wegcharakter, Saison und Einkehr
 
 Der direkte Anstieg ist kurz, aber steil und stellenweise wurzelig. Gute Profilsohlen und Wanderstöcke helfen besonders beim Abstieg. Die Baudensteig-Variante kombiniert Pfade, Schotter und befestigte Abschnitte und verlangt mittlere Kondition. Bei Eis sollte der steile Schlussanstieg nicht unterschätzt werden.
 
 In Zorge gibt es saisonale Gastronomie und Versorgungsmöglichkeiten; direkt am Pavillon nicht. Wer die Streckenwanderung geht, nimmt ausreichend Wasser mit. Aktuelle Waldarbeiten und Stempelmeldungen sollten am Tourtag geprüft werden. Für den steilen Rückweg empfiehlt sich, vor dem Abstieg am Pavillon eine Pause einzulegen und bei einsetzendem Regen lieber denselben bekannten Zugang zu wählen.
 
-#### Konkreter Tourencheck
+## Konkreter Tourencheck
 
 Beim Pferdchen ist weniger die Entfernung als die Steigung entscheidend. Vor dem Start im Zorger Kurpark sollten alle wissen, dass der Schluss über einen relativ steilen Pfad führt. Wanderstöcke werden für den Abstieg griffbereit getragen und nicht erst am Pavillon tief im Rucksack gesucht. Bei einsetzendem Regen ist derselbe bekannte Weg oft sicherer als eine unbekannte Verlängerung über Grubenweg und Nordhäuser Blick.
 
 Für die Baudensteig-Strecke von Wieda nach Zorge wird die Rückfahrt vor dem ersten Schritt geklärt. Die knapp 9,72 Kilometer enthalten mit Kreuztalsklippe, Helenenruh und Pferdchen drei Stempel, aber auch mehrere Anstiege und naturbelassene Abschnitte. Eine reine Gehzeit von 3:15 Stunden lässt Fotopausen und Stempeln unberücksichtigt. Proviant gehört mit, während eine Einkehr erst nach bestätigten Öffnungszeiten als Planbestandteil zählt. Bei Eis ist der Direktanstieg kein sinnvoller „schneller“ Ersatz. Der Pavillon ist der letzte ruhige Ausrüstungsscheck vor dem steilen Abstieg.
 
-#### Navigation zum Stempelkasten
+## Navigation zum Stempelkasten
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.63841%2C%2010.63053) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.63841%2C%2010.63053).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.63841,10.63053">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.63841,10.63053">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Helenenruh“ (HWN 160)**](/stempelstelle-160-helenenruh-zorge/)
 - [**„Dicke Tannen“ (HWN 45)**](/stempelstelle-045-dicke-tannen/)
 - [**„Roter Schuss“ (HWN 90)**](/stempelstelle-090-roter-schuss/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 58 Pferdchen](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-58-pferdchen/)
 - [Braunlage Tourismus: Baudensteig von Wieda nach Zorge](https://www.braunlage.de/en/tour/from-wieda-via-the-baudensteig-to-zorge)

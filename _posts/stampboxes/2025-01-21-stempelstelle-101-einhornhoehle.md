@@ -17,7 +17,7 @@ Der Name geht auf Knochenfunde zurück, die man früher dem sagenhaften Einhorn 
 
 _Zuletzt geprüft: 30. Juli 2026. Öffnungstage und Führungen sind veränderlich; maßgeblich ist der aktuelle Reservierungskalender des Betreibers._
 
-#### HWN 101 kurz und knapp
+## HWN 101 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,39 +28,39 @@ _Zuletzt geprüft: 30. Juli 2026. Öffnungstage und Führungen sind veränderlic
 | ÖPNV | Bus 450 bis Scharzfeld, danach etwa 30 Minuten zu Fuß |
 | Koordinaten | 51.63502, 10.40440 |
 
-#### Kurzer Zustieg vom Waldparkplatz
+## Kurzer Zustieg vom Waldparkplatz
 
 Mit dem Auto fährst du durch Scharzfeld über die befestigte Straße bis zum ausgeschilderten **Waldparkplatz Einhornhöhle**. Die Betreiber weisen ausdrücklich darauf hin, dass die Forststraßen bis zur Höhle nicht befahren werden dürfen. Vom Parkplatz folgst du dem ausgeschilderten Waldweg zum Haus Einhorn und zur Stempelstelle.
 
 Für Wohnmobile ist der Waldparkplatz nur tagsüber und laut Betreiber bis 20 Uhr nutzbar. Eine Übernachtung ist dort nicht vorgesehen. Im Ort gibt es einen gesonderten Wohnmobilstellplatz; von dort lassen sich Einhornhöhle und Steinkirche über den Karstwanderweg erwandern.
 
-#### Ohne Auto ab Scharzfeld
+## Ohne Auto ab Scharzfeld
 
 Die nächstgelegenen Bahnstationen sind **Herzberg am Harz** und **Bad Lauterberg-Barbis**. Von dort fährt die VSN-Linie 450 nach Scharzfeld. Ab den Haltestellen **Hasenwinkelweg** oder **Glogauer Straße** nennt der Höhlenbetreiber ungefähr **30 Minuten Fußweg**. Prüfe den Fahrplan am Tourtag, besonders an Wochenenden und in den Ferien.
 
-#### Höhlenführung und Ausrüstung
+## Höhlenführung und Ausrüstung
 
 Die Höhle wird im regulären Besuchsbetrieb im Rahmen einer Führung gezeigt. Für die Sommersaison 2026 nennt der Betreiber derzeit Freitag bis Sonntag von 11 bis 16 Uhr, stündliche Führungen und die letzte Führung um 15 Uhr; zusätzliche Tage stehen im Reservierungskalender. Eine Vorabreservierung wird empfohlen.
 
 Unter Tage herrschen auch im Sommer nur etwa **7 °C**. Nimm eine warme Schicht und geschlossene Schuhe mit. Die ungefähr 45-minütige Führung verläuft durch große Hallen und niedrigere Gänge. Der Zugang wurde für Rollstuhl und Rollator ausgebaut; besondere Anforderungen solltest du bei der Reservierung trotzdem ankündigen, da auch der Waldweg zum Besucherzentrum berücksichtigt werden muss.
 
-#### Rundwanderung zu Ruine und Steinkirche
+## Rundwanderung zu Ruine und Steinkirche
 
 Drei „Natur live“-Rundwege mit rund 60 Erlebnisstationen verbinden die Einhornhöhle mit der **Steinkirche** und der **Burgruine Scharzfels**. Für Stempelsammler ist besonders die Verbindung zur [**Ruine Scharzfels (HWN 151)**](/stempelstelle-151-ruine-scharzfels/) sinnvoll. Die Wege führen durch Wald und Karstlandschaft; für die konkrete Länge und Laufrichtung nutzt du am besten die aktuelle Karte am Haus Einhorn.
 
 Mit Kindern ist die Kombination aus kurzer Wanderung, Einhornlegende und Führung besonders abwechslungsreich. Im Wald und in der Höhle gilt dennoch: auf den Wegen bleiben, nichts anfassen oder mitnehmen und an kühlen, feuchten Untergrund denken.
 
-#### Anfahrt
+## Anfahrt
 
 Die Stempelstelle der Harzer Wandernadel findest du über diesen [📍 Google-Maps-Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.63502%2C%2010.40440).
 
 Auf dem Smartphone funktioniert auch der <a href="geo:51.63502,10.40440">🗺️ Karten-Link</a>.
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Ruine Scharzfels“ (HWN 151)**](/stempelstelle-151-ruine-scharzfels/)
 
-#### Quellen und weiterführende Informationen
+## Quellen und weiterführende Informationen
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 101](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-101-einhornhoehle/)
 - [Einhornhöhle: offizielle Besucherinformationen, Öffnung 2026 und Anreise](https://einhornhoehle.de/index.html)

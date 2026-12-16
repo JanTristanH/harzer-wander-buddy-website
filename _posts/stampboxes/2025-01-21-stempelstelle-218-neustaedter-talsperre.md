@@ -13,19 +13,19 @@ imageSource: '📷 [Talsperre Neustadt](https://commons.wikimedia.org/wiki/File:
 
 Die Neustädter Talsperre, auch Nordhäuser Talsperre genannt, liegt nordöstlich von Neustadt im Südharz und staut den Krebsbach. Sie ist Thüringens älteste Trinkwassertalsperre und versorgt die Region Nordhausen bis heute mit Rohwasser. Der Stempel steht am westlichen Ende des Sees, nicht auf der Staumauer.
 
-#### Historische Bedeutung
+## Historische Bedeutung
 
 Nordhausen litt im 19. Jahrhundert unter Trinkwasserknappheit. Die waldreiche, siedlungsarme Krebsbachregion bot ein Einzugsgebiet mit geringer Nährstoffbelastung. Der Bau begann 1904; 1905 ging die Anlage in Betrieb. Italienische Facharbeiter wirkten am Mauerbau mit, und eine Feldbahn transportierte Material.
 
 Weil der Wasserbedarf stieg, wurde die Mauer 1922/23 um mehr als sechs Meter erhöht. Von 1997 bis 2001 erfolgte eine denkmalgerechte Generalsanierung. Die historische Brüstung blieb dabei so niedrig, dass sie heutigen Sicherheitsanforderungen nicht genügt: Die Mauerkrone ist deshalb ausdrücklich nicht als Wanderweg freigegeben.
 
-#### Wanderwege zur Neustädter Talsperre
+## Wanderwege zur Neustädter Talsperre
 
 - **Ruine Hohnstein:** Von [**HWN 98**](/stempelstelle-098-ruine-hohnstein/) folgt man Wegen der Deutschen Kaiser und Könige beziehungsweise der historischen Poststraße in Richtung Talsperre.
 - **Hufhaus:** Vom Wanderparkplatz „Tisch“ entsteht ein ruhiger Waldzugang.
 - **Rundweg:** Ein etwa drei Kilometer langer Weg umrundet das Becken, muss wegen der gesperrten Mauerkrone aber der offiziellen Führung folgen.
 
-#### Regeln im Trinkwasserschutzgebiet
+## Regeln im Trinkwasserschutzgebiet
 
 Die Talsperre ist kein Badesee. Baden, Angeln ohne Erlaubnis, Bootfahren, Campen und das Betreten betrieblicher Flächen sind nicht zulässig. Hunde bleiben aus dem Wasser und werden im Schutzgebiet kontrolliert geführt. Die Mauer wird auch dann nicht überquert, wenn ein Kartenprogramm dort eine Linie zeigt.
 
@@ -39,24 +39,19 @@ Die Talsperre übernimmt neben der Rohwasserbereitstellung Aufgaben für Hochwas
 
 Am Denkmalbauwerk lässt sich die Erhöhung der Staumauer historisch einordnen, auch wenn die Krone gesperrt bleibt. Gute Aussichtspunkte werden ausschließlich vom freigegebenen Uferweg genutzt. Wer die Runde entgegen der geplanten Richtung beginnt, prüft frühzeitig, wie die gesperrte Mauer umgangen wird, damit am Ende kein unerlaubter Übergang nötig erscheint.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.578888%2C10.863333) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.578888%2C10.863333).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.578888,10.863333">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.578888,10.863333">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Ruine Hohnstein“ (HWN 98)**](/stempelstelle-098-ruine-hohnstein/)
 - [**„Ilfelder Wetterfahne“ (HWN 95)**](/stempelstelle-095-ilfelder-wetterfahne/)
 - [**„Poppenbergturm“ (HWN 92)**](/stempelstelle-092-poppenberg-mit-aussichtsturm/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 218](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-218-neustaedter-talsperre/)
 - [Thüringer Fernwasserversorgung: Trinkwassertalsperre Neustadt](https://www.thueringer-fernwasser.de/talsperren/talsperren/detail/trinkwassertalsperre-neustadt.html)

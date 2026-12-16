@@ -17,7 +17,7 @@ Auf dem Plateau liegen die Reste der zwischen 1065 und 1068 unter Heinrich IV. e
 
 _Zuletzt geprüft: 30. Juli 2026. HWN 121 wird auf der offiziellen Defektseite aktuell als defekt geführt. Prüfe vor der Tour, ob der Kasten wieder nutzbar ist. Die Burgberg-Seilbahn ist außerdem vom 16. bis einschließlich 20. November 2026 wegen Wartung geschlossen._
 
-#### HWN 121 kurz und knapp
+## HWN 121 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,19 +28,19 @@ _Zuletzt geprüft: 30. Juli 2026. HWN 121 wird auf der offiziellen Defektseite a
 | Einkehr | Aussichtsreich, Zeiten aktuell prüfen |
 | Koordinaten | 51.871670, 10.566469 |
 
-#### Zu Fuß auf den Burgberg
+## Zu Fuß auf den Burgberg
 
 Start ist im Kurpark beziehungsweise am BurgbergCenter nahe der Talstation. Der **Herzogweg** führt bergauf zum Plateau. Der Anstieg ist kurz, aber steil genug, um feste Schuhe und Kondition zu verlangen. Für den Abstieg kannst du denselben Weg oder eine vorher geplante Rundroute nutzen.
 
 Eine längere Alternative beginnt am Radauwasserfall oder verbindet den Burgberg mit dem Nationalpark-Wegenetz. Dann werden aus dem Ausflug mehrere Stunden. Nimm eine aktuelle Karte mit und kalkuliere die letzte Talfahrt nicht zu knapp.
 
-#### Auffahrt mit der Seilbahn
+## Auffahrt mit der Seilbahn
 
 Die Seilbahn fährt in ungefähr drei Minuten auf den Burgberg. Für 2026 veröffentlicht Bad Harzburg saisonale Fahrzeiten: während der Sommerzeit 9:30 bis 18 Uhr, während der Winterzeit 10 bis 17 Uhr. Preise und Betriebsstatus können sich ändern. Bei Sturm oder Technikproblemen ist eine Schließung möglich; wer nicht zu Fuß absteigen kann, prüft den Betrieb vor der Auffahrt.
 
 Die Bergstation macht den Stempel für viele Menschen leichter erreichbar. Das Burgplateau und der Außenbereich sind dennoch nicht überall stufenlos oder eben. Prüfe individuelle Barrierefreiheit direkt beim Betreiber.
 
-#### Einkehr und längere Stempeltour
+## Einkehr und längere Stempeltour
 
 Das Aussichtsreich ist nur zu Fuß oder per Seilbahn erreichbar und bietet regionale Gastronomie. Öffnungszeiten stehen auf der Betreiberseite; nimm trotzdem Wasser mit. Der Kasten ist außen zugänglich und nicht an eine Bestellung gebunden.
 
@@ -48,24 +48,19 @@ Vom Burgberg führt eine beliebte Runde zur [**Rabenklippe HWN 170**](/stempelst
 
 
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.871670%2C%2010.566469) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.871670%2C%2010.566469).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.871670,10.566469">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.871670,10.566469">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Kreuz des deutschen Ostens“ (HWN 122)**](/stempelstelle-122-kreuz-des-deutschen-ostens/)
 - [**„Rabenklippe“ (HWN 170)**](/stempelstelle-170-rabenklippe/)
 - [**„Molkenhaus“ (HWN 169)**](/stempelstelle-169-molkenhaus/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 121 / Aussichtsreich Burgberg](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-121-aussichtsreich-burgberg/)
 - [Tourismusmarketing Bad Harzburg: Burgberg-Seilbahn, Fahrzeiten und Wartung 2026](https://www.bad-harzburg.de/wanderland/burgberg-seilbahn/All)

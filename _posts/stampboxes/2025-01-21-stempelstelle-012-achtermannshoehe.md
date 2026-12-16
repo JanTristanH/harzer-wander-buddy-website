@@ -17,7 +17,7 @@ Der Nationalpark nennt in aktuellen Veranstaltungshinweisen **925 m ü. NHN**. D
 
 _Zuletzt geprüft: 30. Juli 2026. Strecken und Gehzeiten sind Richtwerte und können je nach gewähltem Weg sowie GPS-Aufzeichnung leicht abweichen._
 
-#### HWN 12 kurz und knapp
+## HWN 12 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -29,13 +29,13 @@ _Zuletzt geprüft: 30. Juli 2026. Strecken und Gehzeiten sind Richtwerte und kö
 | Kinderwagen / Rollstuhl | nicht geeignet |
 | Koordinaten des Stempelkastens | 51.76145, 10.56913 |
 
-#### Wo genau steht der Stempelkasten?
+## Wo genau steht der Stempelkasten?
 
 HWN 12 befindet sich an der Schutzhütte am Fuß der felsigen Gipfelkuppe. Du musst den letzten steilen Abschnitt also nicht hinauf, um zu stempeln. Für das volle Bergerlebnis lohnt sich der kurze Abstecher zum höchsten Punkt trotzdem, sofern Wetter, Sicht und Trittsicherheit passen.
 
 Diese Unterscheidung ist bei der Navigation wichtig: Die unten verlinkten Koordinaten führen gezielt zum **Stempelkasten an der Hütte** und nicht zu einem beliebigen Punkt auf dem Berg.
 
-#### Route ab Königskrug: kurz, aber steil
+## Route ab Königskrug: kurz, aber steil
 
 Von der ausgewiesenen Parkfläche auf der alten Straßenfläche kurz vor Königskrug führen markierte Wege zur Achtermannshöhe. Nutze nicht einfach den Gaststätten- oder Hotelparkplatz und beachte die aktuelle Beschilderung. Der direkte **Milliardenweg** ist mit ungefähr **2 km und 180 Höhenmetern pro Richtung** die kürzeste Variante. Er verläuft steil über Steine und Wurzeln und verlangt festes Schuhwerk sowie Trittsicherheit.
 
@@ -43,19 +43,19 @@ Seinen ungewöhnlichen Namen erhielt der Weg nach einer lokalen Überlieferung i
 
 Wer den steilen Pfad vermeiden möchte, nimmt den etwas längeren, bequemeren Weg von Königskrug. Als kleine Runde lassen sich beide Varianten verbinden: über den Milliardenweg hinauf und auf dem einfacheren Weg zurück. Für die kurze Tour solltest du ungefähr **1,5 bis 2 Stunden plus Gipfelpause** einplanen.
 
-#### Route ab Oderbrück: der gemäßigtere Zustieg
+## Route ab Oderbrück: der gemäßigtere Zustieg
 
 Ab dem kostenfreien Parkplatz Oderbrück sind es ungefähr **2,2 bis 2,4 km und 140 Höhenmeter je Richtung**. Der Anstieg ist insgesamt gemäßigter als der Milliardenweg und deshalb für viele die angenehmere Wahl. Der letzte Abschnitt ab der Achtermannhütte bleibt jedoch steinig und steil; ein Geländer unterstützt beim Aufstieg zur Kuppe.
 
 Eine längere Alternative beginnt in Braunlage. Vom Großparkplatz sind es etwa **5,9 km bis zur Stempelstelle**. Diese Strecke ist technisch einfacher, erfordert durch die Länge aber mehr Kondition.
 
-#### Aussicht und Geologie der Achtermannshöhe
+## Aussicht und Geologie der Achtermannshöhe
 
 Die baumfreie Felskuppe ragt über den Wald hinaus. Bei guter Fernsicht erkennst du besonders gut den Brocken, den nahen Wurmberg und die Anlagen bei Torfhaus; sehr klare Tage können sogar Fernblicke bis zum Thüringer Wald ermöglichen.
 
 Auch geologisch ist der Berg ungewöhnlich: Der Sockel gehört zum Granitmassiv des Brockens, während die markante Kuppe aus einer etwa zehn Meter mächtigen Schicht **Hornfels** besteht. Das widerstandsfähige Gestein und die Blockfelder geben dem letzten Aufstieg seinen alpinen Charakter.
 
-#### Praktische Hinweise für deine Tour
+## Praktische Hinweise für deine Tour
 
 - Packe feste Wanderschuhe sowie wind- und wetterfeste Kleidung ein. Auf der freien Kuppe ist es oft deutlich windiger als im Wald.
 - Mit wandererfahrenen Kindern ist die kurze Tour möglich; der felsige Gipfelanstieg braucht aber Aufsicht und sicheres Auftreten.
@@ -63,18 +63,13 @@ Auch geologisch ist der Berg ungewöhnlich: Der Sockel gehört zum Granitmassiv 
 - Bei Eis, Sturm oder starkem Schneefall solltest du die Tour verschieben. Prüfe die [aktuellen Wegesperrungen](https://www.nationalpark-harz.de/de/startseite/Wegesperrungen_Aktuell/) und beachte Hinweise vor Ort.
 - Im Nationalpark gilt Wegegebot: Bleibe auf den ausgeschilderten Wanderwegen und nimm deinen Müll wieder mit.
 
-#### Navigation zur HWN 12
+## Navigation zur HWN 12
 
 Unter diesem [📍 Google-Maps-Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.76145%2C%2010.56913) findest du den Stempelkasten an der Achtermannhütte.
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.76145,10.56913">🗺️ Kartenlink</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.76145,10.56913">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Welche Stempel lassen sich kombinieren?
+## Welche Stempel lassen sich kombinieren?
 
 - [**Hahnenkleeklippen (HWN 75)**](/stempelstelle-075-hahnenkleeklippen/) – rund 3,3 km entfernt
 - [**Sonnenkappe am Oderteich (HWN 217)**](/stempelstelle-217-sonnenkappe-oderteich-nph/) – rund 3,8 km entfernt
@@ -82,7 +77,7 @@ Unter diesem [📍 Google-Maps-Link](https://www.google.com/maps/dir/?api=1&orig
 
 Alle Nummern findest du in der [**Übersicht der HWN-Stempelstellen**](/overview).
 
-#### Häufige Fragen zur Achtermannshöhe
+## Häufige Fragen zur Achtermannshöhe
 
 **Welche Route ist am einfachsten?**
 
@@ -96,7 +91,7 @@ Ja. Der Kasten hängt an der Achtermannhütte unterhalb des letzten Anstiegs.
 
 Nein. Spätestens die naturbelassenen und felsigen Abschnitte sind für Kinderwagen und Rollstuhl ungeeignet.
 
-#### Quellen und weiterführende Informationen
+## Quellen und weiterführende Informationen
 
 - [Harzer Wandernadel: offizielle Seite zur Stempelstelle 12](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-12-achtermannshoehe/)
 - [Braunlage Tourismus: Wanderrouten mit Achtermann-Runde ab Königskrug](https://www.braunlage.de/erleben/wandern/wanderrouten-rund-um-braunlage-st-andreasberg-und-hohegeiss)

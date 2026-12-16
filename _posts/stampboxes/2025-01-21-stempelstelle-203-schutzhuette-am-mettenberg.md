@@ -13,11 +13,11 @@ imageSource: '📷 [Schutzhütte am Mettenberg](https://commons.wikimedia.org/wi
 
 Die **Schutzhütte am Mettenberg (HWN 203)** liegt im Selketal zwischen der Thalmühle und der Selkemühle. Das etwa acht Kilometer lange Talstück ist frei vom öffentlichen Autoverkehr. Der breite Weg entlang der Selke eignet sich zum Wandern und Radfahren.
 
-#### Natur im Selketal
+## Natur im Selketal
 
 Entlang der Selke säumen Röhrichte und Weidengebüsche das Ufer. Wasseramsel und Eisvogel finden hier geeignete Lebensräume. An den Hängen wachsen naturnahe Laubwälder, während der Talgrund von Grünland geprägt ist. Auch Wildkatzen kommen in der Region vor.
 
-#### Wandern zur Schutzhütte
+## Wandern zur Schutzhütte
 
 - **Meisdorf:** Vom öffentlichen Parkplatz an der Allee führt der Weg entlang der Selke bis zur Schutzhütte, etwa 6,1 km.
 - **Selkemühle:** Von der Selkemühle sind es entlang der Selke etwa 3,3 km.
@@ -27,42 +27,37 @@ Die Wanderung kann über den Eselstieg zur [**Burg Falkenstein (HWN 200)**](/ste
 
 Der breite Talweg wirkt einfach, doch eine Hin-und-zurück-Tour ab Meisdorf summiert sich auf eine beträchtliche Distanz. Fahrräder teilen den Weg mit Wandernden; in unübersichtlichen Kurven bleibt man aufmerksam. Nach Hochwasser, Sturm oder Forstarbeiten können Abschnitte beeinträchtigt sein. Die aktuelle Selketal-Beschilderung hat Vorrang vor alten Trackdateien.
 
-#### Rast an der Schutzhütte
+## Rast an der Schutzhütte
 
 Die Schutzhütte bietet eine einfache Rastmöglichkeit. Daneben informiert eine kleine Übersicht über verschiedene Holzarten und macht deren unterschiedliches Gewicht anschaulich.
 
 Eine bewirtschaftete Hütte ist HWN 203 nicht. Wasser und Verpflegung werden deshalb mitgebracht. Im Tal kann Mobilfunkempfang fehlen; Karte und Rückweg sind offline verfügbar. Die Selke wird nur an Brücken gequert, auch wenn flache Stellen im Sommer harmlos aussehen.
 
-#### Naturbeobachtung mit Abstand
+## Naturbeobachtung mit Abstand
 
 Das Untere Selketal ist Schutzgebiet und Lebensraum seltener Arten. Die Harzer Wandernadel hebt eine besonders bedeutende Baumbrüterkolonie des Mauerseglers hervor. Die Vögel nutzen Höhlen alter Bäume statt Gebäudenischen. Fernglas und ruhiges Beobachten sind hier sinnvoller als das Verlassen des Weges. Auch Wasseramsel und Eisvogel können am Fluss vorkommen; ein Sichtungserfolg lässt sich nie garantieren.
 
 Weidengebüsche, Röhricht und Auwiesen reagieren empfindlich auf Tritt. Hunde bleiben unter Kontrolle und gehen nicht in Brutbereiche oder Wildruhezonen. In Dämmerung und Nacht gehört der Wald der Tierwelt. Wildkatzen leben zwar in der Region, sind aber scheu; Futterstellen oder Lockversuche wären schädlich.
 
-#### Welche Route passt?
+## Welche Route passt?
 
 Für einen entspannten Talspaziergang eignet sich der kürzere Zugang von Selkemühle oder Thalmühle. Ab Meisdorf entsteht eine längere, weitgehend steigungsarme Wanderung. Der Eselstieg zur Burg Falkenstein ändert den Charakter deutlich: Der zusätzliche Aufstieg erfordert Trittsicherheit und Zeit. Zur Selkesicht an der Ackeburg muss die Talseite gewechselt und kräftig gestiegen werden.
 
 Im Sommer spendet der Wald Schatten, gleichzeitig können Mücken und Zecken lästig sein. Im Frühjahr oder nach Starkregen steht Wasser auf Wegabschnitten. Im Winter sind vereiste Uferwege möglich. Eine geplante Einkehr an Selkemühle, Gartenhaus oder Burg wird stets gegen aktuelle Öffnungszeiten geprüft.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.679111%2C11.232556) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.679111%2C11.232556).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.679111,11.232556">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.679111,11.232556">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Burgruine Anhalt“ (HWN 197)**](/stempelstelle-197-burgruine-anhalt/)
 - [**„Burg Falkenstein“ (HWN 200)**](/stempelstelle-200-burg-falkenstein/)
 - [**„Selkesicht an der Ackeburg“ (HWN 204)**](/stempelstelle-204-selkesicht-an-der-ackeburg/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 203](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-203-schutzhuette-am-mettenberg/)
 - [Stadt Ballenstedt: Selketal und Selketal-Stieg](https://www.ballenstedt.de/kultur-und-tourismus/radeln-und-wandern/wandern-und-radeln/selketal)

@@ -104,13 +104,13 @@
 
   if (share.kind === 'poi') {
     if (share.poiKind === 'parking') {
-      setChip('POI · Parkplatz');
+      setChip('Parkplatz');
     } else if (share.poiKind === 'stamp') {
-      setChip('POI · Stempel');
+      setChip('Stempelstelle');
     } else if (share.poiKind === 'tour') {
-      setChip('POI · Tour');
+      setChip('Tour');
     } else {
-      setChip('POI');
+      setChip('Ort');
     }
   } else if (share.kind === 'stamp') {
     setChip('Stempelstelle');
@@ -125,7 +125,7 @@
   if (!target && share.kind !== 'generic') {
     setState('Ungültiger oder unvollständiger Link. Du wirst zur Web-App weitergeleitet.');
   } else if (target) {
-    setState('Link wird in der App geöffnet ...');
+    setState('Link wird in der App geöffnet …');
   } else {
     setState('Web-App wird geöffnet ...');
   }
@@ -166,7 +166,7 @@
     }
 
     if (share.kind !== 'generic' && effectiveTarget) {
-      setState('Tippe auf "In der App öffnen", um den Link direkt zu starten.');
+      setState('Tippe auf "In der App öffnen", um den geteilten Link zu öffnen.');
       return;
     }
 

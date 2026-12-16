@@ -13,13 +13,13 @@ imageSource: '📷 [SchnarcherklippenSüd](https://commons.wikimedia.org/wiki/Fi
 
 Die **Schnarcherklippen (HWN 14)** sind zwei ungefähr 28 Meter hohe Granittürme südlich von Schierke. Der Stempelkasten steht nicht oben auf dem Fels, sondern an der nahe gelegenen Schutzhütte. Damit kannst du den Stempel auch holen, wenn du die exponierte Leiterpassage auslässt.
 
-#### Warum „schnarchen“ die Felsen?
+## Warum „schnarchen“ die Felsen?
 
 Bei Südostwind können an den Klippen Geräusche entstehen, die an Schnarchen erinnern. Besonders gut erkennst du hier außerdem die typische **Wollsackverwitterung** des Brockengranits: Vertikale und horizontale Klüfte teilen den Fels in abgerundete, übereinander liegende Blöcke.
 
 Der höchste zugängliche Punkt wird über eine Eisenleiter erreicht. Von dort blickst du über Schierke zum Hohnekamm und Erdbeerkopf. Die Leiter ist kein normaler Wanderwegabschnitt: Sie setzt Schwindelfreiheit, sichere Hände und trockene Bedingungen voraus. Bei Nässe, Eis, Wind oder Gewitter bleibst du an der Hütte.
 
-#### Zugang aus dem Elendstal
+## Zugang aus dem Elendstal
 
 Die offizielle Stationsbeschreibung nennt den Wanderweg im **Elendstal zwischen Schierke und Elend** als Ausgangslinie. Von dort führt ein Weg über die Mauseklippe zu den Schnarcherklippen. So lässt sich der Besuch mit einer Wanderung entlang der Kalten Bode verbinden.
 
@@ -27,7 +27,7 @@ Alternativ startest du in Schierke und folgst der örtlichen Beschilderung in Ri
 
 Das offizielle Tourenportal nennt am Stations-POI keine feste Gehstrecke. Die dort angezeigte **8,3-km-Tour „Schierke – Natur pur am HohneHof“** ist lediglich eine automatisch erzeugte Empfehlung in der Nähe und führt nicht zur HWN 14. Nutze diese Werte daher nicht für den Zustieg zu den Schnarcherklippen, sondern plane deine konkrete Route über die Mauseklippe beziehungsweise ab Schierke auf einer aktuellen Wanderkarte.
 
-#### Kombinationen und Wegcharakter
+## Kombinationen und Wegcharakter
 
 In der Schierker Klippenlandschaft liegen auch [**Ahrensklint (HWN 13)**](/stempelstelle-013-ahrensklint/) und [**Trudenstein (HWN 17)**](/stempelstelle-017-trudenstein/). Mehrere Stationen lassen sich verbinden, doch Höhenmeter und verzweigte Pfade summieren sich schnell. Plane eine konkrete Runde auf aktueller Karte und rechne Pausen am Fels ein.
 
@@ -35,25 +35,20 @@ Die Wege führen über Waldpfade, Steine und Wurzeln. Feste Schuhe sind sinnvoll
 
 Auf Strecken im Nationalpark bleibst du auf markierten Wegen und führst Hunde an der Leine. Prüfe vor dem Start Sperrungen und Wetter, besonders nach Sturm oder bei winterlichen Verhältnissen.
 
-#### Navigation zum Stempelkasten
+## Navigation zum Stempelkasten
 
 Dieser [📍 Google-Maps-Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.754444%2C%2010.665639) markiert **die Schutzhütte mit HWN 14**, nicht den oberen Fels.
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.754444,10.665639">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.754444,10.665639">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**Ahrensklint (HWN 13)**](/stempelstelle-013-ahrensklint/)
 - [**Trudenstein (HWN 17)**](/stempelstelle-017-trudenstein/)
 - [**Barenberg (HWN 20)**](/stempelstelle-020-barenberg-aussichtspunkt/)
 - [**Helenenruh Elend (HWN 21)**](/stempelstelle-021-helenenruh/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 14 / Schnarcherklippe](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-14-schnarcherklippe-schutzhuette/)
 - [Harzer Tourismusverband: POI, Koordinaten und Zugang der Schnarcherklippen](https://touren.harzinfo.de/de/poi/stempelstation/14-schnarcherklippen/51424094/)

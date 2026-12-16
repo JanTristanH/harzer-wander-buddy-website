@@ -17,7 +17,7 @@ Der **Jägersbleeker Teich** liegt zwischen Clausthal-Zellerfeld und dem Sperber
 
 Die Stempelstelle ist daher mehr als ein Rastplatz: Hier treffen jahrhundertealte Wassertechnik, moderne Versorgung und Naturschutz aufeinander. Baden, Uferabkürzungen und Störungen der Tierwelt passen nicht zu diesem sensiblen Ort.
 
-#### HWN 127 kurz und knapp
+## HWN 127 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,41 +28,36 @@ Die Stempelstelle ist daher mehr als ein Rastplatz: Hier treffen jahrhundertealt
 | Einkehr | Polsterberger Hubhaus, Zeiten vorab prüfen |
 | Koordinaten | 51.797916, 10.388889 |
 
-#### Zustieg vom Polsterberger Hubhaus
+## Zustieg vom Polsterberger Hubhaus
 
 Die Harzer Wandernadel empfiehlt als Ausgangspunkt die Waldgaststätte **Polsterberger Hubhaus**. Oberhalb der Terrasse beginnt ein Wanderweg, der durch den Wald zum Jägersbleeker Teich führt. Eine aktuelle Karte hilft an den Verzweigungen, denn im Gebiet kreuzen sich mehrere Graben-, Forst- und Themenwege.
 
 Der Betreiber des Hubhauses nennt aktuell Freitag bis Sonntag von 11 bis 18 Uhr sowie Feiertage und Brückentage. Gastronomiezeiten können sich ändern; kontrolliere sie am Tourtag. Wenn du dort parkst oder einkehrst, beachte die ausgeschilderten Flächen und Zufahrtsregeln. Alternativ lässt sich der Teich in eine längere Welterbe-Runde einbauen.
 
-#### Teich, Hütte und Welterbe
+## Teich, Hütte und Welterbe
 
 Die Oberharzer Wasserwirtschaft ist ein System aus Teichen, Gräben und unterirdischen Wasserläufen, mit dem Bergleute Wasser sammelten und als Antriebskraft zu den Gruben transportierten. Das Ensemble ist heute Bestandteil des UNESCO-Welterbes. Der Jägersbleeker Teich erfüllt zusätzlich eine aktuelle Aufgabe als Trinkwasserspeicher.
 
 Bleibe auf den Wegen, halte Hunde am Wasser eng bei dir und wirf weder Steine noch Futter in den Teich. Die Weppner Hütte eignet sich für eine Pause, ist aber keine bewirtschaftete Hütte. Proviant und Müll nimmst du selbst mit beziehungsweise wieder zurück.
 
-#### Runde mit der Huttaler Widerwaage
+## Runde mit der Huttaler Widerwaage
 
 Eine längere Themenwanderung kann den Jägersbleeker Teich mit der [**Huttaler Widerwaage (HWN 128)**](/stempelstelle-128-huttaler-widerwaage/) verbinden. Der offizielle Welterbe-Guide beschreibt eine leichte Runde durch das Wasserwirtschaftssystem, die von der Widerwaage über den Dammgraben zum Polsterberger Hubhaus und am Jägersbleeker zurückführt. „Leicht“ bezieht sich auf den sportlichen Anspruch; mehrere Stunden, wechselnder Untergrund und Wetter bleiben einzuplanen.
 
 Auch [**Bärenbrucher Teich (HWN 137)**](/stempelstelle-137-baerenbrucher-teich/) liegt in der weiteren Teichlandschaft, ist aber kein kurzer Nebenabstecher. Informiere dich vor längeren Kombinationen über aktuelle Stempeldefekte und Wegehinweise.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.797916%2C%2010.388889) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.797916%2C%2010.388889).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.797916,10.388889">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.797916,10.388889">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Huttaler Widerwaage“ (HWN 128)**](/stempelstelle-128-huttaler-widerwaage/)
 - [**„Bärenbrucher Teich“ (HWN 137)**](/stempelstelle-137-baerenbrucher-teich/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 127 / Weppner Hütte, Jägersbleeker Teich](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-127-weppner-huette-jaegersbleeker-teich/)
 - [Harzer Wandernadel: aktuelle Defekte und Wegesperrungen](https://www.harzer-wandernadel.de/defektmeldungen/)

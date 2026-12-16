@@ -13,11 +13,11 @@ imageSource: '📷 [Heimberg Wolfshagen](https://commons.wikimedia.org/wiki/File
 
 HWN 109 liegt an einem Aussichtspunkt **nördlich oberhalb des ehemaligen Diabas-Steinbruchs Heimberg** bei Wolfshagen. Statt eines klassischen Gipfelpanoramas blickst du hier in eine vom Bergbau geprägte und später renaturierte Landschaft. Mehr als ein Jahrhundert wurde Diabas gewonnen; nach der Stilllegung Mitte der 1980er-Jahre entwickelte sich der Steinbruch zu einem wertvollen Biotop.
 
-Der Themenweg **„Spur der Steine“** erklärt diese Veränderung mit Tafeln, Fotos, Skulpturen und Reliefs aus örtlichem Diabas. Damit ist HWN 109 besonders für Wandernde interessant, die nicht nur Aussicht suchen, sondern Geologie, Industriegeschichte und Naturschutz zusammen erleben möchten.
+Der Themenweg **„Spur der Steine“** erklärt diese Veränderung mit Tafeln, Fotos, Skulpturen und Reliefs aus örtlichem Diabas. Auf dem Weg zu HWN 109 erfährst du, wie der Diabasabbau die Landschaft verändert hat und was dort heute geschützt wird.
 
 _Zuletzt geprüft: 30. Juli 2026. Die offizielle HWN-Seite nennt rund 3,3 km, die aktuelle Tour der Tourist-Information 3,8 km. Solche Unterschiede entstehen durch Startpunkt und Aufzeichnung._
 
-#### HWN 109 kurz und knapp
+## HWN 109 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,7 +28,7 @@ _Zuletzt geprüft: 30. Juli 2026. Die offizielle HWN-Seite nennt rund 3,3 km, di
 | Start und Parken | öffentlicher Parkplatz am Sportplatz, Streittorstraße |
 | Koordinaten | 51.912806, 10.330167 |
 
-#### Themenweg „Spur der Steine“
+## Themenweg „Spur der Steine“
 
 Die von der Tourist-Information Wolfshagen veröffentlichte Runde startet am **öffentlichen Parkplatz am Sportplatz in der Streittorstraße**. Sie ist **3,8 km lang**, überwindet etwa **71 Höhenmeter** und wird mit ungefähr **1:05 Stunden Gehzeit** als leicht eingestuft. Für Informationstafeln, Aussicht und eine längere Pause solltest du eher 1,5 bis 2 Stunden einplanen.
 
@@ -36,38 +36,33 @@ Der Untergrund wechselt deutlich: etwa 1,8 km Schotterweg, knapp 1 km Pfad sowie
 
 Von den Aussichtspunkten blickst du auf Felswände und die kleinen Gewässer im ehemaligen Abbaugelände. Der Themenweg nennt unter den geschützten Arten unter anderem Uhu, Geburtshelferkröte und seltene Libellen. Das sind keine garantierten Tierbeobachtungen: Bleibe auf dem Weg, verhalte dich ruhig und betrete das abgesperrte Steinbruchgelände nicht.
 
-#### Direkter Zustieg aus Wolfshagen
+## Direkter Zustieg aus Wolfshagen
 
 Wer nur zum Stempelkasten möchte, kann der Beschreibung der Harzer Wandernadel folgen: vom Parkplatz im Ort über die Hauptstraße in den **schmalen Sattlerstieg**, am Friedhof vorbei und weiter durch den Wald. Diese Variante ist kürzer als die vollständige Themenrunde, lässt aber einen Teil der Stationen aus. Orientiere dich an der örtlichen Markierung, da kleine Pfade nach Forstarbeiten anders wirken können als auf älteren Karten.
 
-#### Anreise ohne Auto
+## Anreise ohne Auto
 
 Als nächstgelegene ÖPNV-Station nennt die Tourenbeschreibung die Haltestelle **Wolfshagen Mitte / Die Meine**. Von dort lässt sich der Einstieg zu Fuß erreichen. Prüfe vorab den aktuellen Regionalbusfahrplan; Takt und Anschlüsse können an Wochenenden abweichen.
 
-#### Kombinationen und praktische Hinweise
+## Kombinationen und praktische Hinweise
 
 Nach Regen können die Pfade weich und die Stiegen rutschig sein. Für wandererfahrene Kinder ist die Runde gut überschaubar, an den Aussichtspunkten ist wegen der Abbruchkanten jedoch Aufmerksamkeit nötig. Nimm Wasser mit und plane eine mögliche Einkehr im Ort, nicht direkt am Stempelkasten.
 
 Für einen längeren Wandertag lassen sich [**Granestausee (HWN 110)**](/stempelstelle-110-granestausee/) oder [**Steinbergturm (HWN 111)**](/stempelstelle-111-steinbergturm-steinbergalm/) ergänzen. Beide liegen nicht auf der kurzen Themenrunde; plane die Verbindung separat mit aktueller Karte.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.912806%2C%2010.330167) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.912806%2C%2010.330167).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.912806,10.330167">🗺️ Link</a> 
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.912806,10.330167">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Altarklippen“ (HWN 171)**](/stempelstelle-171-altarklippen-oberhalb-d-granestausees/)
 - [**„Granestausee“ (HWN 110)**](/stempelstelle-110-granestausee/)
 - [**„Steinbergturm“ (HWN 111)**](/stempelstelle-111-steinbergturm-steinbergalm/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 109](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-109-heimberg/)
 - [Tourist-Information Wolfshagen: Themenweg „Spur der Steine“ mit Tourdaten](https://www.outdooractive.com/mobile/de/route/themenweg/harz/themenpfad-spur-der-steine-in-wolfshagen-im-harz/18486646/)

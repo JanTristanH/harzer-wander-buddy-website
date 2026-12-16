@@ -17,7 +17,7 @@ Zwischen den alten Bergstädten liegen vier Grumbacher Teiche. Der Untere und de
 
 _Zuletzt geprüft: 30. Juli 2026. Der Stempel liegt am Unteren Grumbacher Teich; Badestellen und Gastronomie am Oberen Grumbacher oder Kuttelbacher Teich sind andere Orte._
 
-#### HWN 113 kurz und knapp
+## HWN 113 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,40 +28,35 @@ _Zuletzt geprüft: 30. Juli 2026. Der Stempel liegt am Unteren Grumbacher Teich;
 | Versorgung | keine verlässliche Einkehr direkt am Stempel |
 | Koordinaten | 51.849194, 10.299389 |
 
-#### Zustieg vom Kuttelbacher Teich
+## Zustieg vom Kuttelbacher Teich
 
 Die offizielle HWN-Seite empfiehlt den Parkplatz am **Kuttelbacher Teich** an der Straße zwischen Lautenthal und Bockswiese. Der Wanderweg beginnt auf der gegenüberliegenden Straßenseite und führt durch das Dreckstal zur Schutzhütte. Beim Queren der L516 ist Aufmerksamkeit nötig; betrete den Wald erst am ausgeschilderten Weg und parke nicht in unübersichtlichen Buchten.
 
 Der direkte Zustieg ist überschaubar, aber kein befestigter Spazierweg. Nach Regen können feuchte Talabschnitte, Wurzeln und Laub rutschig sein. Eine durchgehende Eignung für Kinderwagen oder Rollstuhl ist nicht ausgewiesen. Bei Sturm sowie während Forstarbeiten sind Sperrungen möglich.
 
-#### Große Teichrunde und Liebesbankweg
+## Große Teichrunde und Liebesbankweg
 
 Wer die Wasserwirtschaft verstehen möchte, plant mehr als den reinen Hin- und Rückweg. Geführte Welterbe-Touren erschließen die Kaskade aus Auerhahn-, Grumbacher- und Flößteichen und erklären Striegelhaus, Ausflut und Wasserführung. Die offizielle Welterbe-Exkursion wird mit etwa 2,5 Stunden und leichtem bis mittelschwerem Anspruch beschrieben.
 
 Eine weitere Möglichkeit ist die Verbindung nach Hahnenklee zum [**Liebesbankweg mit HWN 112**](/stempelstelle-112-liebesbank/). Der sieben Kilometer lange Themenweg berührt den Bereich der oberen Teiche; HWN 113 erfordert je nach genauer Route einen zusätzlichen Abstecher. Für eine lange Stempeltour lassen sich außerdem [**Maaßener Gaipel (HWN 107)**](/stempelstelle-107-maassener-gaipel/) oder [**Schalker Turm (HWN 125)**](/stempelstelle-125-schalker-turm/) einplanen, jedoch nicht als kurzer Nebenweg.
 
-#### Praktische Hinweise
+## Praktische Hinweise
 
 Die historischen Dämme und wassertechnischen Anlagen sind Denkmale und teils weiterhin in Betrieb. Bleibe auf den Wegen, öffne keine Einrichtungen und halte Abstand zu Böschungen und Überläufen. Im Winter können Dämme und schattige Talwege vereisen. Proviant und eine offline verfügbare Karte gehören in den Rucksack; mögliche Einkehr am Oberen Grumbacher Teich sollte tagesaktuell geprüft werden.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.849194%2C%2010.299389) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.849194%2C%2010.299389).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.849194,10.299389">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.849194,10.299389">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Maaßener Gaipel“ (HWN 107)**](/stempelstelle-107-maassener-gaipel/)
 - [**„Liebesbankweg“ (HWN 112)**](/stempelstelle-112-liebesbank/)
 - [**„Schalker Turm“ (HWN 125)**](/stempelstelle-125-schalker-turm/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 113 / Grumbacher Teich](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-113-grumbacher-teich/)
 - [UNESCO-Welterbe im Harz: Oberharzer Wasserwirtschaft über Tage](https://www.welterbeimharz.de/unterwegs-im-welterbe/fuehrungen/oberharzer-wasserwirtschaft-ueber-tage-1)

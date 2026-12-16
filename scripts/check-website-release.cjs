@@ -16,6 +16,14 @@ assert.ok(layout.includes("item.url contains '://'"), 'External menu links must 
 assert.ok(layout.includes('href="{{ site.app_url }}">App öffnen'));
 const page = read('_pages/app.md');
 assert.ok(page.includes('href="{{ site.app_url }}">App jetzt öffnen'));
+const terms = read('_pages/terms-of-service.md');
+const termsPath = '/policies/terms-of-service';
+assert.ok(terms.includes('permalink: ' + termsPath + '\n'));
+assert.ok(layout.includes('href="' + termsPath + '"'));
+assert.ok(page.includes('](' + termsPath + ')'));
+assert.match(terms, /Supabase Auth/);
+assert.match(terms, /Google/);
+assert.doesNotMatch(terms, /Auth0/i);
 const redirect = read('_pages/redirects/app-waitlist.html');
 assert.match(redirect, /permalink: \/app-waitlist/);
 assert.match(redirect, /http-equiv="refresh" content="0; url={{ site.app_url }}"/);

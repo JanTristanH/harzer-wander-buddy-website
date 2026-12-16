@@ -1,0 +1,22 @@
+---
+layout: page
+title: "Bildnachweise für Sonderstempel"
+description: "Bildquellen, Urheber und Creative-Commons-Lizenzen der Fotos zu Sonderstempeln der Harzer Wandernadel im Harzer Wander Buddy."
+permalink: /sonderstempel-bildnachweise/
+---
+<div class="special-stamp-image-credits" style="overflow-wrap:anywhere">
+<p>Die Fotos zeigen die Orte der Sonderstempel. Der Kasten kann an einer anderen Stelle stehen. Unter jedem Foto findest du die Quelle und die Lizenz, die auch für die WebP-Fassung gilt. Wir haben die Fotos ohne Beschnitt auf höchstens 1280 Pixel verkleinert.</p>
+<p>Stand des Sonderstempelkatalogs {{ site.data.special_stamp_images.checkedAt | date: "%d.%m.%Y" }}. <a href="/data/special-stamp-images.json">Bildzuordnungen für die App (JSON)</a>.</p>
+{% for stamp in site.data.special_stamp_images.stamps %}
+<section id="{{ stamp.catalogKey }}">
+  <h2>{{ stamp.name | escape }}</h2>
+  {% if stamp.imageStatus == 'verified' %}
+  <img src="/{{ stamp.path }}" alt="{{ stamp.name | escape }}" loading="lazy" width="320" style="max-width:100%;height:auto">
+  <div>{{ stamp.imageCaption | markdownify }}</div>
+  {% else %}
+  <p>{{ stamp.missingReason | escape }}</p>
+  {% endif %}
+</section>
+{% endfor %}
+
+</div>

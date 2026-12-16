@@ -1,6 +1,6 @@
 ---
 layout: share
-title: Tour teilen
+title: Geteilte Tour
 permalink: /share/tour/
 comments: false
 share_kind: tour

@@ -17,7 +17,7 @@ Die Aussicht muss man sich verdienen: Der direkte Weg von Torfhaus ist stark dur
 
 _Zuletzt geprüft: 30. Juli 2026. HWN 135 wird auf der aktuell geöffneten Defektseite der Harzer Wandernadel nicht als defekt geführt. Aktuelle Nationalpark-Sperrungen haben Vorrang vor jeder Routenbeschreibung._
 
-#### HWN 135 kurz und knapp
+## HWN 135 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,19 +28,19 @@ _Zuletzt geprüft: 30. Juli 2026. HWN 135 wird auf der aktuell geöffneten Defek
 | Schwierigkeit | wurzelreich, steinig, oft nass |
 | Koordinaten | 51.790237, 10.503641 |
 
-#### Offizielle Runde ab Torfhaus
+## Offizielle Runde ab Torfhaus
 
 Die Nationalpark-Tour W8 beginnt am **Nationalpark-Besucherzentrum TorfHaus**. Zunächst gehst du relativ eben westwärts. Nach der Querung des Clausthaler Flutgrabens folgt der deutlich anspruchsvollere Anstieg auf wurzel- und steinreichem Untergrund. Hin und zurück sind es ungefähr sechs Kilometer und zwei Stunden.
 
 Für eine längere Runde nennt der Nationalpark den Rückweg über Clausthaler Flutgraben, Sonnenkappe, Oderteich und Märchenweg; die Gesamtstrecke wächst dann auf etwa neun Kilometer. Diese Variante solltest du nur mit aktueller Karte gehen, weil Wege im Nationalpark zeitweise gesperrt oder umgeleitet werden können.
 
-#### Alternativen von Altenau und der L 504
+## Alternativen von Altenau und der L 504
 
 Von Altenau führen längere, abschnittsweise bequemere Forstwege hinauf. Vom Parkplatz **Am Mühlenberg** gelangst du über den Gustav-Baumann-Weg zum Dammgraben, an [**HWN 134**](/stempelstelle-134-gustav-baumann-weg/) vorbei zum Okerstein und über den Oberen Bruchbergweg zur Wolfswarte.
 
 Kürzer sind Einstiege an ausgewiesenen Parkmöglichkeiten der Straße zwischen Altenau und Torfhaus. Der Wolfswarter Fußweg bleibt jedoch sehr steinig und oft feucht. Parke nicht in unübersichtlichen Kurven oder vor Forstzufahrten.
 
-#### Kernzone, Fels und Sicherheit
+## Kernzone, Fels und Sicherheit
 
 Die Wolfswarte liegt in der Kernzone des Nationalparks. Bleibe strikt auf den markierten Wegen und klettere nicht quer durch Blockhalden oder junge Vegetation. Der eigentliche Bruchberggipfel ist kein freigegebenes Wanderziel. Hunde werden kurz gehalten.
 
@@ -48,24 +48,19 @@ Auf der Felskuppe fehlen Komfort und Absturzsicherung eines Aussichtsturms. Kind
 
 Direkt an HWN 135 gibt es weder Schutzhütte noch Gastronomie. Nimm Wasser, Wetterschutz und einen Snack mit. In Torfhaus bestehen Einkehrmöglichkeiten, deren Öffnungszeiten du vorab prüfst. Der [**Förster-Ludewig-Platz (HWN 133)**](/stempelstelle-133-foerster-ludewig-platz/) ist eine eigenständige, deutlich leichtere Dammgraben-Tour.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.790237%2C%2010.503641) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.790237%2C%2010.503641).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.790237,10.503641">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.790237,10.503641">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Gustav-Baumann-Weg“ (HWN 134)**](/stempelstelle-134-gustav-baumann-weg/)
 - [**„Förster-Ludewig-Platz“ (HWN 133)**](/stempelstelle-133-foerster-ludewig-platz/)
 - [**„Herzweg Mühlenberg“ (HWN 149)**](/stempelstelle-149-altenauer-herzweg-muehlenberg/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 135 / Wolfswarte](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-135-wolfswarte/)
 - [Nationalpark Harz: Tour W8 von Torfhaus zur Wolfswarte](https://www.nationalpark-harz.de/de/natur-erleben/wandern/torfhaus-wolfswarte/)

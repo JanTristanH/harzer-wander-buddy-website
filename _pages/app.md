@@ -27,4 +27,6 @@ Teile geplante Touren mit Freunden und bereitet eure nächste Wanderung gemeinsa
 
 Die Web-App erreichst du unter [app.harzer-wander-buddy.de]({{ site.app_url }}). Ihre Datenschutzhinweise findest du innerhalb der App unter „Datenschutz“.
 
+Hier findest du die [Nutzungsbedingungen für die App](/policies/terms-of-service).
+
 Bei Fragen schreib uns an [{{ site.email }}](mailto:{{ site.email }}).

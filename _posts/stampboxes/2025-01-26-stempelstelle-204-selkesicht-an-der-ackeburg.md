@@ -13,13 +13,13 @@ imageSource: '📷 [Selkesicht](https://commons.wikimedia.org/wiki/File:Selkesic
 
 Die **Selkesicht (HWN 204)** liegt am rund 333 Meter hohen Bergsporn der Ackeburg und gehört zu den schönsten Aussichtspunkten im Harz. Von einem Felsvorsprung oberhalb des Selketals öffnet sich der Blick auf die gegenüberliegende **Burg Falkenstein (HWN 200)**. Die Stempelstelle 204 wurde 2021 zur **schönsten Stempelstelle des Jahres** gewählt.
 
-#### Geschichte der Ackeburg
+## Geschichte der Ackeburg
 
 Die **Ackeburg**, auch als Ackenburg bekannt, wurde erstmals **1216** im Umfeld der Grafen von Falkenstein erwähnt. Bereits im 14. Jahrhundert war sie offenbar aufgegeben. Haupt- und Vorburg, Gräben und Wälle lassen sich heute nur noch als Geländeformen lesen. Die oft genannte Breite der Kernanlage ist eine archäologische Rekonstruktion, keine erhaltene Mauerfront.
 
 Gerade deshalb wird auf dem Burgstall nicht gegraben, geklettert oder nach „Fundstücken“ gesucht. Wurzeln, Laub und lockeres Gestein verdecken Unebenheiten. Der Aussichtspunkt liegt im Naturschutzgebiet; markierte Wege schützen sowohl die Vegetation als auch die archäologischen Spuren.
 
-#### Wanderwege zur Selkesicht
+## Wanderwege zur Selkesicht
 
 Die Selkesicht kann auf verschiedenen Wegen erreicht werden:
 
@@ -29,7 +29,7 @@ Die Selkesicht kann auf verschiedenen Wegen erreicht werden:
 
 Der Zugang aus dem Tal ist zwar kürzer, gewinnt seine Höhenmeter jedoch auf engem Raum. Nach Regen und unter nassem Herbstlaub ist er deutlich schwieriger. Die Variante ab „Am Kohlenschacht“ ist länger, verteilt den Anstieg aber besser und bindet [**HWN 180 Alter Kohlenschacht**](/stempelstelle-180-alter-kohlenschacht/) ein.
 
-#### Aussicht und Tourenplanung
+## Aussicht und Tourenplanung
 
 Der Blick zur Burg Falkenstein ist das Hauptmotiv der Selkesicht. Gute Fernsicht gibt es eher bei klarer, trockener Luft; belaubte Bäume können den Bildausschnitt verändern. Der Felsvorsprung besitzt natürliche Absturzkanten. Selfies, Drohnenstarts oder das Überschreiten von Geländern rechtfertigen kein Risiko.
 
@@ -42,18 +42,13 @@ Die Auszeichnung als besonders schöne Stempelstelle im Jahr 2021 erklärt die B
 > Tipp: Morgen- und Abendlicht können die Burg besonders plastisch zeigen. Der Rückweg wird dann nur mit genügend Tageslicht oder verlässlicher Beleuchtung begonnen.
 
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.685471%2C11.254444) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden. Navigiert wird zum Waldziel; für das Auto wird ein legaler Ausgangspunkt gewählt.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.685471%2C11.254444). Navigiert wird zum Waldziel; für das Auto wird ein legaler Ausgangspunkt gewählt.
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.685471,11.254444">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.685471,11.254444">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Alter Kohlenschacht“ (HWN 180)**](/stempelstelle-180-alter-kohlenschacht/)
 - [**„Forstmeister Tannen“ (HWN 181)**](/stempelstelle-181-forstmeister-tannen/)
@@ -61,7 +56,7 @@ Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.6
 - [**„Burgruine Anhalt“ (HWN 197)**](/stempelstelle-197-burgruine-anhalt/)
 - [**„Bismarckturm“ (HWN 199)**](/stempelstelle-199-bismarckturm/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 204](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-204-selkesicht-an-der-ackeburg/)
 - [Stadt Ballenstedt: Wandervorschläge zwischen Kohlenschacht und Selketal](https://www.ballenstedt.de/kultur-und-tourismus/radeln-und-wandern/wandern-und-radeln/wandervorschlaege)

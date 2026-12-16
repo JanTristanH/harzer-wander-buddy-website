@@ -15,20 +15,20 @@ imageSource: '📷 [Grillenburg 5](https://commons.wikimedia.org/wiki/File:Grill
 
 Die Burgruine Grillenburg liegt auf einer bewaldeten Anhöhe östlich des Sangerhäuser Ortsteils Grillenberg. Mauerreste und Geländespuren erinnern an eine mittelalterliche Befestigung am Rand der Sangerhäuser Mulde. Der Stempelweg beginnt sinnvoll am Waldbad und führt in die Übergangslandschaft des Biosphärenreservats Karstlandschaft Südharz.
 
-#### Historische Bedeutung
+## Historische Bedeutung
 
 Die Burg wird 1217 erstmals urkundlich genannt. Ihre Lage eignete sich zur Kontrolle von Wegen und zur Sicherung des Beckens um Sangerhausen. In Fehden des 14. Jahrhunderts wurde die Anlage mehrfach umkämpft; 1366 gelangte sie in den Einflussbereich von Herzog Magnus von Braunschweig. Später war sie Lehen verschiedener Familien und verlor schließlich ihre Funktion.
 
 Eine Besonderheit ist die Verwendung von Ziegeln neben Bruchstein – im Harzer Burgenbau kein alltägliches Material. Erhalten ist keine vollständig begehbare Burg, sondern eine Ruine. Mauerwerk wird nicht beklettert, Fugen werden nicht berührt und lose Steine bleiben liegen. Sensationelle Erzählungen, die spätere Hexenverfolgungen unmittelbar mit der Burg verbinden, sind für die Wanderung weniger belastbar als die sichtbare Baugeschichte.
 
-#### Wanderwege zur Burgruine Grillenburg
+## Wanderwege zur Burgruine Grillenburg
 
 - **Startpunkt:** Parkplatz am Waldbad in Grillenberg.
 - **Route:** Von dort dem ausgeschilderten Wanderweg zur Burgruine folgen.
 
 Der Waldweg ist moderat, kann nach Niederschlag aber schlammig sein. Wurzeln, Laub und unebene Stufen im Ruinenbereich erfordern feste Schuhe. Das Waldbad ist ein guter Orientierungspunkt, seine Öffnung oder Gastronomie wird jedoch nicht vorausgesetzt. Geparkt wird auf aktuell freigegebenen Flächen.
 
-#### Naturraum und Tourenplanung
+## Naturraum und Tourenplanung
 
 Grillenberg liegt im Biosphärenreservat Karstlandschaft Südharz. Auch wenn die Ruine selbst nicht an einer spektakulären Schauhöhle liegt, gehört die Umgebung zum größeren Gipskarst- und Waldraum. Wegegebote, Ruhezonen und saisonale Hinweise der Reservatsverwaltung werden beachtet. Alte Mauern können zugleich Lebensraum für Moose, Flechten und Kleintiere sein.
 
@@ -40,18 +40,13 @@ Familien sollten Kindern erklären, dass die Burgreste ein Denkmal sind. Schatzs
 
 Vom Waldbad aus verändert sich der Blick auf die Ruine erst kurz vor dem Ziel; eine freie Fernsicht wie an einer Höhenburg ist nicht zu erwarten. Gerade das dichte Waldumfeld macht die Orientierung an der Beschilderung wichtig. Im Frühjahr sind Mauerzüge vor der Vollbelaubung besser lesbar, während im Sommer Moose und Vegetation die Materialwechsel zwischen Ziegel und Bruchstein betonen.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.534500%2C11.314444) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.534500%2C11.314444).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.534500,11.314444">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.534500,11.314444">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 208](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-208-burgruine-grillenburg/)
 - [Tourist-Information Sangerhausen: Grillenburg](https://www.sangerhausen-tourist.de/de/region-entdecken/sehenswertes-in-der-umgebung/10-highlights/403-grillenberg)

@@ -9,7 +9,7 @@ Stand: 14. Oktober 2026. Website und App sind getrennte Projekte. Die Website ve
 - Impressum auf § 5 DDG umgestellt; veraltete TMG-/OS-Plattform-Texte entfernt.
 - Website-Datenschutz getrennt von App-Datenschutz beschrieben.
 - Formspree-Kontaktformular und Konfiguration entfernt; Kontakt ausschließlich per E-Mail über STRATO.
-- Tally-Einbettung und Wartelistenwerbung entfernt. Navigation, Footer, Autorenbeschreibung, Stempelübersicht und Share-Fallback verlinken auf https://app.harzer-wander-buddy.de.
+- Tally-Einbettung und Wartelistenwerbung entfernt. Navigation, Footer und Share-Fallback verlinken auf https://app.harzer-wander-buddy.de.
 - Produktseite unter /app; alte URL /app-waitlist führt zur Web-App weiter.
 - Jekyll-Ausschlussliste zusammengeführt, damit docs und scripts nicht veröffentlicht werden.
 
@@ -49,7 +49,7 @@ Es werden über die Website keine neuen Tally-Anmeldungen mehr erhoben. Bereits 
 2. Alte Tally-Warteliste schließen und nicht mehr benötigte Einträge/Kopien löschen. Erledigte Kontaktanfragen auch in Formspree und E-Mail-Postfach löschen.
 3. Betreiberangaben und gegebenenfalls separat zugeteilte Wirtschafts-ID/Registereintrag prüfen. Eine USt-ID ist kein Nachweis einer Wirtschafts-ID. Tristan Heisecke als redaktionell verantwortliche Person für die Beiträge bestätigen.
 4. Grüne CI prüfen, PR mergen und GitHub-Pages-Deployment abwarten.
-5. /impressum, /privacy-policy, /contact, /app und /app-waitlist sowie Navigation, Footer und Share-Links kontrollieren. App-Links müssen zur produktiven Web-App führen; keine Verbindung zu Tally oder Formspree soll entstehen.
+5. /impressum, /privacy-policy, /contact, /policies/terms-of-service, /app und /app-waitlist sowie Navigation, Footer und Share-Links kontrollieren. App-Links müssen zur produktiven Web-App führen; keine Verbindung zu Tally oder Formspree soll entstehen.
 
 Prüfungen: `node scripts/check-website-release.cjs` und mit passender Ruby-/Bundler-Version `JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter`. Die CI nutzt Ruby 3.3.
 
@@ -57,8 +57,8 @@ Prüfungen: `node scripts/check-website-release.cjs` und mit passender Ruby-/Bun
 
 Die bereits im App-Repository vorbereiteten Änderungen benötigen ein separates App-/Backend-Deployment:
 
-1. AVV/DPA und Transfergarantien bei Auth0/Okta, Supabase und Google Cloud prüfen; `LEGAL_TRANSFER_DETAILS` im Backend entsprechend vervollständigen. Auth0 US-4 liegt in den USA, Supabase eu-west-2 in London (Vereinigtes Königreich), Cloud Run europe-west1 in Belgien.
-2. Das App-Datenbankschema mit den neuen Lösch-, Melde- und Blockierungstabellen regulär migrieren. Auth0-M2M-Anwendung mit `delete:users` und serverseitigen Zugangsdaten einrichten. Vollständige Auth0-Nutzerlöschung nur für einen dafür geeigneten/dedizierten Tenant aktivieren, damit keine Konten anderer Anwendungen betroffen sind.
+1. Für die Anmeldung wird Supabase Auth verwendet. AVV/DPA und Transfergarantien für Supabase und Google Cloud prüfen und `LEGAL_TRANSFER_DETAILS` im Backend vervollständigen.
+2. Die Kontolöschung einschließlich Supabase Auth mit einem Testkonto prüfen. Die dafür benötigten Admin-Zugangsdaten ausschließlich serverseitig bereitstellen.
 3. Den vorbereiteten Einstieg `util/runAccountDeletionJob.js` als Cloud Run Job in europe-west1 deployen und über Cloud Scheduler, zum Beispiel alle fünf Minuten, ausführen lassen. Gleiche migrierte Datenbank und Server-Secrets verwenden. Job-Fehler/überfällige Warteschlangeneinträge überwachen. Die erfolgreiche Einrichtung mit `ACCOUNT_DELETION_SCHEDULER_CONFIRMED=true` bestätigen. Der Timer im Webserver allein ist bei anfragebasierter CPU-Zuteilung/Skalierung auf null kein verlässlicher Scheduler.
 4. `MOBILE_CORS_ORIGINS` auf die produktiven Web-Ursprünge setzen, `npm run check:legal-release --prefix backend/hwb` ausführen und mit einem isolierten produktionsnahen Testkonto Export, Kontolöschung und Provider-Wiederholung testen.
 5. Nach erfolgreichem Deployment die öffentlichen URLs prüfen. Anschließend in diesem Website-Repository `_config.yml` setzen:
@@ -73,9 +73,13 @@ Die bereits im App-Repository vorbereiteten Änderungen benötigen ein separates
 6. Native Release-Builds mit den reduzierten Berechtigungen erstellen. Datenschutz-URL, Google-Play-Lösch-URL, Data Safety/Apple Privacy Labels, EU-Händlerstatus und Review-Testzugang in den Store-Konsolen vervollständigen. Falls Sign in with Apple angeboten wird, dessen Tokenwiderruf bei Löschung gesondert implementieren. Eine erfolgreiche Website-Veröffentlichung ersetzt diese Store-Schritte nicht.
 
 
+## Google-Anmeldung
+
+Nach dem Website-Deployment https://www.harzer-wander-buddy.de/policies/terms-of-service ohne Anmeldung prüfen und im Google-Auth-Branding als Nutzungsbedingungen hinterlegen. Die separate App-Datenschutzerklärung ebenfalls auf öffentliche Erreichbarkeit prüfen.
+
 ## Rechtliche Quellen
 
 - [§ 5 DDG](https://www.gesetze-im-internet.de/ddg/__5.html)
 - [Eingestellte OS-Plattform](https://consumer-redress.ec.europa.eu/site-relocation_en)
-- [Auth0-DPA](https://support.auth0.com/center/s/article/how-to-obtain-a-copy-of-the-auth0-data-processing-addendum-dpa), [Supabase-DPA](https://supabase.com/legal/customer-resources/data-processing-addendum), [Google Cloud CDPA](https://support.google.com/cloud/answer/6329727?hl=en)
+- [Supabase-DPA](https://supabase.com/legal/customer-resources/data-processing-addendum), [Google Cloud CDPA](https://support.google.com/cloud/answer/6329727?hl=en)
 - [Cloud Run Jobs mit Cloud Scheduler](https://docs.cloud.google.com/run/docs/execute/jobs-on-schedule)

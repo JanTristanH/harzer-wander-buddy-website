@@ -15,20 +15,20 @@ Der Bergbaulehrpfad Wettelrode liegt nahe Sangerhausen im südöstlichen Harzvor
 
 > **Aktueller Hinweis, Stand 30.07.2026:** Die offizielle Defektliste der Harzer Wandernadel führt HWN 222 als defekt. Die Wanderung und der Lehrpfad sind dadurch nicht automatisch gesperrt, ein regulärer Stempelabdruck kann aber fehlen. Vor der Tour wird die [Defektseite](https://www.harzer-wandernadel.de/defektmeldungen/) erneut geprüft.
 
-#### Schaubergwerk Röhrigschacht
+## Schaubergwerk Röhrigschacht
 
 Der Röhrigschacht öffnete 1991 als Schaubergwerk. Sein stählernes Fördergerüst zählt zu den ältesten erhaltenen seiner Art in Europa. Mit der originalen Förderanlage fahren Besucher 283 Meter tief; anschließend bringt eine Grubenbahn sie mehr als einen Kilometer in ein Abbaufeld des 19. Jahrhunderts. Unter Tage werden Abbaumethoden von den Anfängen bis zur neueren Technik erklärt.
 
 Der Außenpfad ergänzt diese Führung um Pingen, Halden, Rekonstruktionen und Landschaftsspuren. Teile verlaufen zugleich auf dem Karstwanderweg. Wer nur unter Tage fährt, sieht deshalb nicht automatisch den gesamten Lehrpfad – und umgekehrt.
 
-#### Wanderwege zum Bergbaulehrpfad
+## Wanderwege zum Bergbaulehrpfad
 
 - **Startpunkt:** Parkplatz am Röhrigschacht
   - **Route:** Vom Parkplatz dem beschilderten Bergbaulehrpfad folgen. Der Weg ist gut markiert und führt durch die historische Bergbaulandschaft.
 
 Die Runde verläuft auf Wald- und Feldwegen. Nach Regen können lehmige Abschnitte rutschig sein, im Sommer liegen Haldenbereiche offen in der Sonne. Alte Vertiefungen und Bergbaureste werden nicht betreten. Absperrungen schützen vor Hohlräumen und instabilem Gelände.
 
-#### Führung, Öffnungszeiten und Ausrüstung
+## Führung, Öffnungszeiten und Ausrüstung
 
 Der Betreiber veröffentlicht ganzjährig Mittwoch bis Sonntag 10–16 Uhr. Reguläre Seilfahrten beginnen derzeit um 10:30, 11:45, 13:00 und 14:15 Uhr; die Führung dauert etwa 75 Minuten. Reservierung wird ausdrücklich empfohlen. Feiertags- und Sonderveranstaltungen können abweichen, weshalb die Buchungsseite am Reisetag maßgeblich ist.
 
@@ -40,22 +40,17 @@ Für eine längere Wanderung kann die [**Moltkewarte (HWN 209)**](/stempelstelle
 
 Auf den Außentafeln wird sichtbar, wie flach der Kupferschiefer teils abgebaut wurde und wie mühsam die Arbeit vor moderner Technik war. Die Rekonstruktionen werden von außen betrachtet. Wer vor der Grubenfahrt bereits den Lehrpfad geht, kann Begriffe und Werkzeuge unter Tage leichter einordnen; danach erschließen sich Halden und Geländespuren oft noch deutlicher.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.520386%2C11.276943) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.520386%2C11.276943).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.520386,11.276943">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.520386,11.276943">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Moltkewarte“ (HWN 209)**](/stempelstelle-209-moltkewarte-aussichtsturm/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 222](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-222-bergbaulehrpfad-wettelrode/)
 - [Harzer Wandernadel: aktuelle Defekte und Wegesperrungen](https://www.harzer-wandernadel.de/defektmeldungen/)

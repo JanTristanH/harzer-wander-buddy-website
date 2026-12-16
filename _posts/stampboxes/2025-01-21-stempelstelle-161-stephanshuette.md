@@ -15,7 +15,7 @@ Die **Stephanshütte (HWN 161)** steht auf etwa 620 Metern Höhe zwischen dem Ra
 
 _Zuletzt geprüft: 30. Juli 2026. HWN 161 wird auf der aktuell geöffneten Defektseite der Harzer Wandernadel nicht als defekt geführt._
 
-#### HWN 161 kurz und knapp
+## HWN 161 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -26,47 +26,42 @@ _Zuletzt geprüft: 30. Juli 2026. HWN 161 wird auf der aktuell geöffneten Defek
 | Verlängerung | Richtung Stöberhai |
 | Koordinaten | 51.630917, 10.542694 |
 
-#### Wer war Heinrich von Stephan?
+## Wer war Heinrich von Stephan?
 
 Namensgeber ist **Heinrich von Stephan (1831–1897)**, Generalpostmeister des Deutschen Reiches und langjähriger Gast am Ravensberg. Regionale Darstellungen nennen ihn häufig den „Erfinder der Postkarte“. Präziser ist: Stephan unterbreitete 1865 auf der Deutschen Postkonferenz einen konkreten Vorschlag zur Einführung eines offenen Postblatts. Die Museumsstiftung Post und Telekommunikation bewahrt dazu einen historischen Jubiläumsdruck.
 
 Seine international bedeutendste Leistung war die Vorbereitung eines einheitlichen Postgebiets. Auf seine Initiative kamen 1874 Vertreter von 22 Staaten in Bern zusammen und gründeten den Allgemeinen Postverein, der 1878 in Weltpostverein umbenannt wurde. Dadurch wurden die zuvor komplizierten nationalen Regeln für grenzüberschreitende Briefe stark vereinheitlicht.
 
-Die Hütte erinnert also nicht nur an eine Person, sondern an die Idee, Kommunikation über Grenzen zu vereinfachen. Einen Briefkasten gibt es dort trotzdem nicht.
+Die Hütte erinnert an Stephans Arbeit für einen einfacheren Postverkehr über Ländergrenzen hinweg. Einen Briefkasten gibt es dort trotzdem nicht.
 
-#### Zustieg vom Dreiherrenstein
+## Zustieg vom Dreiherrenstein
 
 Als Ausgangspunkt nennt die Harzer Wandernadel den Parkplatz **Dreiherrenstein** an der Ravensbergstraße. Von dort gelangst du auf Waldwegen ohne große Steigungen zur Hütte. Die Strecke ist nicht als barrierefrei zertifiziert; Unebenheiten, Nässe und Schnee können die Bedingungen verändern.
 
 Der Parkplatz ist zugleich Startpunkt mehrerer Loipen und Touren im Ravensberggebiet. Im Winter gilt die ausgeschilderte Trennung von Wanderweg und gespurter Loipe. Tritt nicht in die klassische Spur und beachte Hinweise zum aktuellen Loipenbetrieb.
 
-#### Weiter zum Stöberhai
+## Weiter zum Stöberhai
 
 Von der Stephanshütte kannst du die Wanderung zum **Stöberhai (HWN 159)** fortsetzen. Eine veröffentlichte schwere Runde über Dr.-Hampe-Hütte, Stöberhai und weitere Punkte erreicht mehr als 15 Kilometer und viele Höhenmeter. Das ist keine kurze Ergänzung. Prüfe Route, Wetter, Tageslicht und Rückweg sorgfältig.
 
 Am Stempel gibt es keine Bewirtung. Eine mögliche Einkehr liegt am Berghof Ravensberg oder am historischen Bahnhof Stöberhai, jeweils mit eigenen Öffnungszeiten. Nimm trotzdem Wasser und Proviant mit.
 
-#### Praktische Hinweise
+## Praktische Hinweise
 
 Die Hütte bietet Schutz für eine Pause, aber nicht vor jeder Wetterlage. Bei Sturmwarnung, Gewitter, Eis oder starkem Schneefall verschiebst du die Tour. Hunde bleiben im Wald unter Kontrolle. Eine Offlinekarte ist sinnvoll, weil Mobilfunkempfang nicht garantiert ist.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.630917%2C%2010.542694) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.630917%2C%2010.542694).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.630917,10.542694">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.630917,10.542694">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Stöberhai“ (HWN 159)**](/stempelstelle-159-stoeberhai/)
 - [**„Hassenstein“ (HWN 158)**](/stempelstelle-158-hassenstein/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 161 / Stephanshütte](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-161-stephanshuette/)
 - [Gemeinde Walkenried: HWN 161 und Lage des Stempelkastens](https://walkenried-tourismus.de/aktivitaeten/wandern/harzer-wandernadel/)

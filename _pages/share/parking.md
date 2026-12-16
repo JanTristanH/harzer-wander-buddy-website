@@ -1,6 +1,6 @@
 ---
 layout: share
-title: Parkplatz teilen
+title: Geteilter Parkplatz
 permalink: /share/parking/
 comments: false
 share_kind: parking

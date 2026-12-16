@@ -1,5 +1,7 @@
 ---
 layout: categories
-title: Categories
+title: Kategorien
+robots: noindex,follow
+sitemap: false
 permalink: /categories
 ---

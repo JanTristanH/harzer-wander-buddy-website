@@ -13,11 +13,11 @@ imageSource: '📷 [Kochweg](https://commons.wikimedia.org/wiki/File:Kochweg.jpg
 
 Das **Oberförster-Koch-Denkmal (HWN 25)** steht auf etwa **585 Metern Höhe** zwischen Hasserode und Ilsenburg. Der schmale Granitstein liegt am gleichnamigen Oberförster-Koch-Weg und bildet mit einem kleinen Rastplatz ein stilles Waldziel. Aussicht oder Gastronomie gibt es hier nicht – der Weg und die Kombination mit benachbarten Stempeln machen die Station interessant.
 
-#### Was über Oberförster Koch bekannt ist
+## Was über Oberförster Koch bekannt ist
 
 Der Harzklub errichtete den Stein **1914 zum 50-jährigen Dienstjubiläum** des Oberförsters. Eine ergänzende regionale Darstellung datiert das Jubiläum auf den 18. April 1914 und nennt den Harzklub-Zweigverein Wernigerode als Stifter. Der volle Name und eine ausführliche Biografie des Geehrten sind am Denkmal nicht dokumentiert. Weitergehende Lebensgeschichten wären deshalb Spekulation und gehören nicht in die Tourenplanung.
 
-#### Route aus Hasserode
+## Route aus Hasserode
 
 Die Harzer Wandernadel empfiehlt, von **Hasserode** zunächst zur [**Mönchsbuche (HWN 26)**](/stempelstelle-026-moenchsbuche/) aufzusteigen. Von dort folgst du dem Oberförster-Koch-Weg bis zum Denkmal. Die Kombination sammelt zwei Stempel und lässt sich über andere ausgeschilderte Waldwege zu einer Runde erweitern.
 
@@ -25,36 +25,31 @@ Ein möglicher Ausgangspunkt ist das Umfeld des Bahnhofs Steinerne Renne. Die St
 
 Der Bahnhof ist mit der Harzquerbahn erreichbar. Prüfe wegen saisonaler Fahrplanwechsel die Hin- und besonders die Rückfahrt direkt bei der HSB.
 
-#### Variante aus Darlingerode
+## Variante aus Darlingerode
 
 Ilsenburg Tourismus beschreibt eine längere Runde ab **Sandtalhalle in Darlingerode**: Sie führt über die Darlingeröder Schweiz und Plessenburg zum Huyseburger-Häu-Weg, anschließend am Oberförster-Koch-Denkmal vorbei zur Mönchsbuche und über den Pahnbergshangweg zurück. Diese Variante eignet sich für einen halben bis ganzen Wandertag und verbindet HWN 25 mit [**Plessenburg (HWN 7)**](/stempelstelle-007-gasthaus-plessenburg/) und HWN 26.
 
 Die [**Wolfsklippe (HWN 24)**](/stempelstelle-024-wolfsklippe/) ist über das umliegende Wegenetz ebenfalls erreichbar. Beachte dort jedoch die Sperrung des Aussichtsturms und des Gipfelzugangs; der Stempelkasten steht am Alexanderstieg.
 
-#### Wegcharakter und Vorbereitung
+## Wegcharakter und Vorbereitung
 
 Breite Waldwege können mit schmaleren, wurzeligen Abschnitten wechseln. Nach Regen werden Laub und Steine rutschig. Feste Schuhe, Getränke und eine offline gespeicherte Karte sind sinnvoll. Am Denkmal gibt es keine verlässlich geöffnete Versorgung. Einkehrmöglichkeiten wie Plessenburg oder Steinerne Renne müssen separat auf aktuelle Öffnungszeiten geprüft werden.
 
 Bei Sturm und Forstarbeiten können sich Wege kurzfristig ändern. Respektiere Sperrungen und versuche nicht, den Stempel quer durch den Wald zu erreichen.
 
-#### Standort
+## Standort
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.82528%2C%2010.68840) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.82528%2C%2010.68840).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.82528,10.68840">🗺️ Link</a> 
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.82528,10.68840">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Gasthaus Plessenburg“ (HWN 7)**](/stempelstelle-007-gasthaus-plessenburg/)
 - [**„Mönchsbuche“ (HWN 26)**](/stempelstelle-026-moenchsbuche/)
 - [**„Gasthaus Steinerne Renne“ (HWN 28)**](/stempelstelle-028-gasthaus-steinerne-renne/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 25 / Oberförster-Koch-Denkmal](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-25-oberfoerster-koch-denkmal/)
 - [Ilsenburg Tourismus: Wanderflyer mit Route Darlingerode–Koch-Denkmal–Mönchsbuche](https://www.ilsenburg-tourismus.de/fileadmin/user_upload/PDF/Flyer_Wandern_2023_web_01.pdf)
