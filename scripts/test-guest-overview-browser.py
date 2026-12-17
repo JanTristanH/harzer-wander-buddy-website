@@ -59,7 +59,9 @@ def run(site, executable, screenshots):
             app = page.frame_locator('.app-frame')
             search = app.get_by_placeholder('Suche nach Nummer oder Ort')
             expect(search).to_be_visible(timeout=30000)
-            expect(app.get_by_text('222 gesamt', exact=True)).to_be_visible()
+            # Die App zeigt Gästen keine Gesamtzahl mehr im Kopf (früher "222 gesamt");
+            # die Anzahl der Stempelstellen prüft unten der No-JavaScript-Fallback.
+            expect(app.get_by_text('Harz entdecken', exact=True)).to_be_visible()
             expect(app.get_by_text('Stempelstellen', exact=True)).to_be_visible()
             def check_shell():
                 # Neither wheel gestures nor programmatic scrolling may reveal
