@@ -94,7 +94,7 @@ def run(site, executable, screenshots):
             app.get_by_text('Karte', exact=True).click()
             expect(app.locator('.leaflet-container')).to_be_visible(timeout=30000)
             expect(app.locator('.leaflet-marker-icon').first).to_be_visible(timeout=30000)
-            expect(app.get_by_placeholder('Suche Stempel oder Parkplatz')).to_be_visible()
+            expect(app.get_by_placeholder('Stempel oder Parkplatz suchen')).to_be_visible()
             check_shell()
             if screenshots:
                 page.screenshot(path=str(screenshots / 'mobile-map.png'))
@@ -102,14 +102,14 @@ def run(site, executable, screenshots):
             check_shell()
             if screenshots:
                 page.screenshot(path=str(screenshots / 'desktop-map.png'))
-            app.get_by_text('Liste', exact=True).click()
+            app.get_by_role('tab', name='Stempel', exact=True).click()
             expect(search).to_be_visible()
             # Canonical detail navigation must leave the frame for the article.
             search.fill('Brockenhaus')
             app.get_by_text(re.compile(r'9.*Brockenhaus')).click()
             page.wait_for_url('**/stempelstelle-009-brockenhaus/')
             page.goto(url)
-            app.get_by_text('Dein Fortschritt', exact=True).click()
+            app.get_by_text('Dein digitaler Stempelpass', exact=True).click()
             # Catch the navigation before a real authenticated server is contacted.
             page.wait_for_url('https://app.harzer-wander-buddy.de/app/rnweb/login', wait_until='commit')
             assert not forbidden, forbidden
