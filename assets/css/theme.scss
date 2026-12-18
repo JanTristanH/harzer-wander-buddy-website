@@ -5,9 +5,11 @@
 $brown: #B59F62;
 $teal: #40FFDC;
 $hwbGreen: #189726;
+// Darker brand green for text and buttons: white on #137a1e = 5.48:1 (WCAG AA).
+$hwbGreenAccessible: #137a1e;
 $black: #111;
 $hwbBlack: #3d3c38;
-$primary: $hwbGreen;
+$primary: $hwbGreenAccessible;
 $dark:    $hwbBlack;
 $enable-rounded: false;
 
@@ -128,13 +130,37 @@ img, img:hover {
     z-index: 1022;
     background:#fff;
 }
+.skip-link {
+    position: absolute;
+    left: 15px;
+    top: -100px;
+    z-index: 1100;
+    padding: 10px 16px;
+    background: #fff;
+    color: $hwbBlack;
+    font-weight: 700;
+    border: 2px solid $primary;
+    &:focus {
+        top: 15px;
+    }
+}
+.main-content:focus {
+    outline: none;
+}
 .nav-icon {
     position: fixed;
     left: 15px;
     top: 15px;
     width: 50px;
     height: 50px;
+    padding: 0;
+    border: 0;
+    background: transparent;
     cursor: pointer;
+    &:focus-visible {
+        outline: 3px solid $primary;
+        outline-offset: 2px;
+    }
     border-radius: 30px;
     z-index: 1026;
     .hamburger-bar {
@@ -197,17 +223,26 @@ img, img:hover {
     padding: 0;
     margin: 0;
     transform: translate(-100%, 0);
+    visibility: hidden;
+    // Hide only after the slide-out; show at once so links can receive focus.
+    transition: transform .3s ease-in-out, visibility 0s linear .3s;
     z-index: 1022;
     &.active {
         transform: translate(0%, 0);
+        visibility: visible;
+        transition: transform .3s ease-in-out, visibility 0s;
+    }
+    .menu-title {
+        margin: 0;
+        padding: 80px 30px 0 100px;
+        font-size: 1.75rem;
+        font-weight: 700;
+        line-height: 1.2;
     }
     ul {
         float: left;
         width: 100%;
-        padding: 80px 30px 80px 100px;
-        h3 {
-            margin-bottom:30px;
-        }
+        padding: 30px 30px 80px 100px;
         li {
             list-style: none;
             width: 100%;
@@ -217,7 +252,9 @@ img, img:hover {
                 padding: 2vh 0px 2vh 0px;
                 line-height: 20px;
                 text-decoration: none;
-                color: #8E9AA7;
+                color: #5F6B78; // 5.44:1 on white (was #8E9AA7, 2.86:1)
+                // No visibility transition, so the first link can take focus on open.
+                transition: color .3s ease-in-out;
                 font-weight: 400;
                 font-size: 18px;
                 position: relative;
@@ -628,6 +665,11 @@ body.active-side {
     }
 }
 //footer
+.independence-note {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #5F6B78;
+}
 .footer {
     margin-top:120px;
     padding:30px;
@@ -727,8 +769,11 @@ body.active-side {
         margin: 10px 15px !important;
     }
     
+    #menu .menu-title {
+        padding: 80px 30px 0 30px;
+    }
     #menu ul {
-        padding: 80px 30px 80px 30px;
+        padding: 30px 30px 80px 30px;
     }
     .related-posts {
         h2 {

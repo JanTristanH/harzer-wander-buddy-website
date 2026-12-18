@@ -1,6 +1,6 @@
 {% if page.image %}
 <div class="entry-featured-image">
-    <img class="featured-image{% if page.imageshadow %} image-shadow{% endif %}" src="{% if page.image contains "://" %}{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %}" alt="{{ page.image_alt | default: page.title | escape }}">
+    <img class="featured-image{% if page.imageshadow %} image-shadow{% endif %}" src="{% if page.image contains "://" %}{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %}" alt="{% if page.ai_image %}KI-generiert: {% endif %}{{ page.image_alt | default: page.title | escape }}">
 </div>
 {% endif %}
 {% if page.imageSource %}

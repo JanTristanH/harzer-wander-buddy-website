@@ -10,6 +10,8 @@ Mit acht verschiedenen Stempeln bekommst du die Wandernadel in Bronze. Für den 
 
 Für die Broschen des Harzer Steigers und des Wanderkaisers wählen Dr. Elke Steiger und Dr. Torsten Steiger Gestein aus dem Harz aus.
 
+*Stand: Dezember 2026, Quelle: [Leistungsabzeichen auf harzer-wandernadel.de](https://www.harzer-wandernadel.de/die-wandernadel/leistungsabzeichen/). Schutzgebühren legt die Harzer Wandernadel GmbH fest; maßgeblich sind die aktuellen Angaben dort.*
+
 ## Bronze, Silber und Gold
 
 ### Bronze
@@ -27,7 +29,7 @@ Für die Broschen des Harzer Steigers und des Wanderkaisers wählen Dr. Elke Ste
 ## Harzer Wanderprinzessin / Wanderprinz
 - **Mindestens 11 unterschiedliche Stempel**
 - **Schutzgebühr:** 5,00 € (inkl. Pin & Urkunde)
-- **Optional:** T-Shirt mit Name (22,00 €)
+- **Optional:** T-Shirt mit Name (22,00 €, Angabe ohne Gewähr, Preis bitte prüfen)
 
 ## Der Harzer Wanderkönig
 - **Mindestens 50 unterschiedliche Stempel**

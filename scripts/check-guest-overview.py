@@ -71,6 +71,9 @@ def check(site):
     assert any(urlsplit(u).path == '/overview' for u in urls)
     overview = Document(output_file(site, '/overview').read_text())
     assert not any('noindex' in m.get('content', '') for m in overview.find('meta', name='robots'))
+    assert (site / '.well-known/security.txt').is_file(), 'security.txt must be published'
+    legal = [a['href'] for a in preview.find('a') if a.get('class') == 'legal-bar-link']
+    assert legal == ['/impressum', '/privacy-policy'], 'Legal links must stay visible next to the app'
     for internal in ['scripts', 'docs', 'static-app-source.json']:
         assert not (site / internal).exists()
     print('PASS: real Expo bundles, shared source revision, 222 canonical article URLs, static parking, noindex and sitemap')

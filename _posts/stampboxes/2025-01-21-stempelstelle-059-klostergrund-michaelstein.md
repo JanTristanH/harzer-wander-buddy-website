@@ -9,6 +9,8 @@ comments: false
 imageshadow: true
 last_modified_at: 2026-07-30
 imageSource: 'Bild: Erstellt mit KI in DALL·E durch Harzer Wanderbuddy'
+ai_image: true
+image_alt: 'Gezeichnete Illustration eines Fachwerkhauses am Teich im Klostergrund Michaelstein'
 ---
 
 Kloster Michaelstein liegt im wasserreichen Klostergrund zwischen Blankenburg und Heimburg. Die Zisterzienserabtei wurde **1146** gegründet und entwickelte sich in bewusster Entfernung zu größeren Siedlungen. Klausur, Wirtschaftsbereiche und mehr als 20 Teiche zeigen bis heute, wie eng geistliches Leben, Landwirtschaft und Wassernutzung verbunden waren. Nach der Reformation endete 1543 die Amtszeit des letzten katholischen Abtes; später dienten Teile der Anlage als Klosterschule und Predigerseminar.

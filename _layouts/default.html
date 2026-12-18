@@ -24,42 +24,21 @@
 <script src="{{ site.baseurl }}/assets/js/jquery.min.js"></script>
 
 </head>
-<!--
-    {% if jekyll.environment == 'production' %}
-    -- change your GA id in _config.yml --
-    <script async src="https://www.googletagmanager.com/gtag/js?id={{site.google_analytics}}"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        
-        gtag('config', '{{site.google_analytics}}');
-    </script>
-{% endif %}
--->
-
 {% capture layout %}{% if page.layout %}layout-{{ page.layout }}{% endif %}{% endcapture %}
 <body>
-	<!-- defer loading of font and font awesome -->
-    <noscript id="deferred-styles">
-            <!--
-            <link href="https://fonts.googleapis.com/css?family=Sen:400,700&display=swap" rel="stylesheet">
-            <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" crossorigin="anonymous">
-            -->
-    </noscript>
-
+<a class="skip-link" href="#main-content">Zum Inhalt springen</a>
 <!-- Begin Sidebar Navigation
 ================================================== -->
 
 <div class="sidebar">    
 </div>   
-<div class="nav-icon">
-    <div class="hamburger-bar"></div>
-</div>
+<button type="button" class="nav-icon" aria-expanded="false" aria-controls="menu" aria-label="Menü">
+    <span class="hamburger-bar" aria-hidden="true"></span>
+</button>
 <div id="blackover-nav" class="blackover"></div>
-<nav id="menu">
+<nav id="menu" aria-label="Hauptnavigation" inert>
+    <p class="menu-title" aria-hidden="true">Navigation</p>
     <ul>
-        <li><h3>Navigation</h3></li>
         {% for item in site.data.navigation %}
         <li>
             <a href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}">
@@ -96,23 +75,10 @@
 
     <!-- Content
     ================================================== -->
-    <main class="main-content">
+    <main class="main-content" id="main-content" tabindex="-1">
         {{ content }}
     </main>
 
-    {% if site.mailchimp-list %}
-    <!-- Newsletter
-    ================================================== -->
-    <div class="newsletter text-center">
-        <span class="h4"><img src="{{ site.baseurl }}/{{ site.logo }}" class="newsletter-logo" alt="Logo - {{site.title}}"> &nbsp; Never miss a <b>story</b> from us, subscribe to our newsletter</span>
-        <form action="{{site.mailchimp-list}}" method="post" name="mc-embedded-subscribe-form" class="wj-contact-form validate" target="_blank" novalidate>
-            <div class="mc-field-group d-inline-flex">
-            <input type="email" placeholder="Your e-mail" name="EMAIL" class="required email" id="mce-EMAIL" autocomplete="on" required>
-            <input type="submit" value="Subscribe" name="subscribe" class="heart">
-            </div>
-        </form>
-    </div>
-    {% endif %}
     
 </div>
 
@@ -137,12 +103,15 @@
                 <a href="{{ site.app_url }}">App öffnen</a>
             </div>
             <div class="col-md-3 col-sm-12 text-center text-lg-right">    
-                <a target="_blank" href="https://www.wowthemes.net/memoirs-free-jekyll-theme/">Memoirs Jekyll Theme</a> by WowThemes.net
+                <a target="_blank" rel="noopener" href="https://www.wowthemes.net/memoirs-free-jekyll-theme/">Memoirs Jekyll Theme</a> by WowThemes.net
             </div>
         </div>
         <div class="row" style="margin-top: 20px;">
             <div class="col-12 text-center">
                 Mit ❤️ in Scharbeutz entwickelt 🌊
+            </div>
+            <div class="col-12 text-center independence-note">
+                {% include independence-note.html %}
             </div>
         </div>
     </div>
@@ -162,12 +131,6 @@
 {% if site.lazyimages == "enabled" %}
 <script src="{{ site.baseurl }}/assets/js/lazyload.js"></script>
 {% endif %}
-
-<!--
-    {% if page.layout == 'post' %}
-    <script id="dsq-count-scr" src="//{{site.disqus}}.disqus.com/count.js"></script>
-    {% endif %}
--->
 
 </body>
 </html>
