@@ -11,7 +11,7 @@ Stand 16. Dezember 2026
 Diese Erklärung gilt für die mobile App Harzer Wanderbuddy und die [Web-App]({{ site.app_url }}). Für den Besuch dieser Informationsseite gilt zusätzlich der [Website-Datenschutz](/privacy-policy).
 
 **Verantwortlicher**<br>
-Nordfpad Solutions – Tristan Heisecke (Einzelunternehmen)<br>
+Nordpfad Solutions – Tristan Heisecke (Einzelunternehmen)<br>
 Rotdornweg 12, 23683 Scharbeutz, Deutschland<br>
 E-Mail [{{ site.email }}](mailto:{{ site.email }})
 
@@ -21,7 +21,7 @@ E-Mail [{{ site.email }}](mailto:{{ site.email }})
 
 Wenn du „Mit Google anmelden“ auswählst, authentifiziert dich Google. Über Supabase Auth erhalten wir von Google deine Kontokennung und E-Mail-Adresse sowie, soweit freigegeben, den Bestätigungsstatus der Adresse, deinen Namen und dein Profilbild. Wir verwenden diese Angaben, um dich wiederzuerkennen, deine Anmeldung abzusichern und dein Profil einzurichten. Dein Google-Passwort erhalten wir nicht. Die Anmeldung benötigt keinen Zugriff auf Gmail, Kontakte oder Google Drive.
 
-Bei der Anmeldung mit E-Mail und Passwort verwaltet Supabase Auth das Passwort als Hashwert. Unser App-Backend erhält kein Klartextpasswort. Wir speichern die Zuordnung zwischen deiner Anmeldekennung und deinem App-Konto sowie die für die Sitzung nötigen Daten. Grundlage ist die Bereitstellung deines Kontos nach Art. 6 Abs. 1 lit. b DSGVO.
+Bestätigungs- und Passwort-E-Mails verschickt Supabase Auth über den SMTP-Dienst von STRATO. Dafür verarbeitet STRATO deine E-Mail-Adresse und den Nachrichteninhalt. Bei der Anmeldung mit E-Mail und Passwort verwaltet Supabase Auth das Passwort als Hashwert. Unser App-Backend erhält kein Klartextpasswort. Wir speichern die Zuordnung zwischen deiner Anmeldekennung und deinem App-Konto sowie die für die Sitzung nötigen Daten. Grundlage ist die Bereitstellung deines Kontos nach Art. 6 Abs. 1 lit. b DSGVO.
 
 Wir verkaufen deine Google-Nutzerdaten nicht und nutzen sie weder für Werbung noch zum Training von KI-Modellen. Für Anmeldung, Speicherung und Betrieb verarbeiten die unten genannten Dienstleister die jeweils erforderlichen Daten. Welche Profilangaben andere sehen können, erfährst du im nächsten Abschnitt.
 
@@ -29,7 +29,7 @@ Wir verkaufen deine Google-Nutzerdaten nicht und nutzen sie weder für Werbung n
 
 Für deine Kontofunktionen speichern wir Profil und Profilbild, Einrichtungsstatus, Abzeichen, Stempelbesuche mit Zeitangaben, persönliche Notizen, Touren, Freundschaftsanfragen und Stempelberechtigungen (Art. 6 Abs. 1 lit. b DSGVO). Ein ausgewähltes Profilfoto wird verkleinert und hochgeladen.
 
-Andere angemeldete Personen können deinen Profilnamen und dein Profilbild finden. Auch Fortschritt, Besuche und Touren können in den jeweiligen Ansichten für andere angemeldete Personen sichtbar sein. Deine privaten Stempelnotizen bleiben dir vorbehalten. In der Freundeansicht verwaltest du, wer für dich stempeln darf.
+Andere angemeldete Personen können deinen Profilnamen und dein Profilbild finden. Touren und deine ausgewählte Abzeichen-Vitrine sind für andere angemeldete Personen sichtbar. Besuche und Fortschritt können gegenseitig bestätigte Freunde und Administratoren einsehen. Deine privaten Stempelnotizen bleiben dir vorbehalten. In der Freundeansicht verwaltest du, wer für dich stempeln darf.
 
 Wenn du eine Tour als Link oder GPX-Datei teilst, können Empfänger den Verlauf und die enthaltenen Orte erfahren. Bereits weitergegebene Dateien können wir nicht zurückholen. Hinweise zu Stempelstellen verarbeiten wir zur Aktualisierung der Informationen. Meldungen und Blockierungen verarbeiten wir zum Schutz der Nutzer und zur Prüfung von Missbrauch (Art. 6 Abs. 1 lit. f DSGVO).
 

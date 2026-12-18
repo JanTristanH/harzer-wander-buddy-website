@@ -7,7 +7,7 @@ comments: false
 
 ## Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)
 
-**Nordfpad Solutions**<br>
+**Nordpfad Solutions**<br>
 Inhaber: Tristan Heisecke<br>
 Einzelunternehmen<br>
 Rotdornweg 12<br>

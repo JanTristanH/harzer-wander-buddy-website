@@ -9,7 +9,7 @@ Stand: 18. Dezember 2026
 
 ## Verantwortlicher und Geltungsbereich
 
-Nordfpad Solutions – Tristan Heisecke (Einzelunternehmen)<br>
+Nordpfad Solutions – Tristan Heisecke (Einzelunternehmen)<br>
 Rotdornweg 12, 23683 Scharbeutz, Deutschland<br>
 E-Mail: [info@harzer-wander-buddy.de](mailto:info@harzer-wander-buddy.de)
 

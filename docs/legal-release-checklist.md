@@ -4,7 +4,7 @@ Stand: 14. Oktober 2026. Website und App sind getrennte Projekte. Die Website ve
 
 ## Erledigt im Website-PR
 
-- Betreiber: Nordfpad Solutions – Tristan Heisecke, Einzelunternehmen, Rotdornweg 12, 23683 Scharbeutz.
+- Betreiber: Nordpfad Solutions – Tristan Heisecke, Einzelunternehmen, Rotdornweg 12, 23683 Scharbeutz.
 - USt-ID **DE462683424**, aus dem vom Betreiber bereitgestellten Zuteilungsschreiben übernommen. Keine separate behördliche Validierung behauptet.
 - Impressum auf § 5 DDG umgestellt; veraltete TMG-/OS-Plattform-Texte entfernt.
 - Website-Datenschutz getrennt von App-Datenschutz beschrieben.
@@ -25,7 +25,7 @@ Quellen: [STRATO AVV-FAQ](https://www.strato.de/faq/vertrag/fragen-zur-auftragsv
 
 GitHub bestätigt das Protokollieren der Besucher-IP für Sicherheitszwecke. Die Datenschutzerklärung beschreibt internationale Verarbeitung, EU-US Data Privacy Framework und Standardvertragsklauseln. Der veröffentlichte DPA bildet einen Teil des GitHub Customer Agreement; daraus lässt sich ohne Konto-/Vertragsunterlagen keine pauschale Einbeziehung für dieses persönliche Pages-Konto bestätigen. GitHub unterscheidet eigene Verantwortlichkeit und Auftragsverarbeitung je nach Zweck.
 
-Für dieses persönliche Konto ist die Einbeziehung nicht bestätigt. Es gibt aber einen von GitHub dokumentierten konkreten Weg: Eine Organisation für Nordfpad Solutions – Tristan Heisecke verwenden, unter Organisations-Einstellungen → Terms of Service das GitHub Customer Agreement lesen und über „Sign GitHub customer terms“ im Namen des Unternehmens annehmen. Anschließend die Website in dieser Organisation betreiben und die geltenden Vertrags-/DPA-Unterlagen archivieren. Die aktuelle Customer-Terms-Übersicht nennt beim DPA Enterprise Cloud, Enterprise Unified, Teams und Copilot; deshalb keine automatische DPA-Abdeckung von Pages unter einem Free-Organisationskonto zusichern. Den gewünschten Tarif und Pages-Umfang vor einer kostenpflichtigen Buchung oder Repository-Übertragung anhand der Vereinbarung bzw. mit GitHub bestätigen. Das bloße Anlegen einer Organisation genügt nicht.
+Für dieses persönliche Konto ist die Einbeziehung nicht bestätigt. Es gibt aber einen von GitHub dokumentierten konkreten Weg: Eine Organisation für Nordpfad Solutions – Tristan Heisecke verwenden, unter Organisations-Einstellungen → Terms of Service das GitHub Customer Agreement lesen und über „Sign GitHub customer terms“ im Namen des Unternehmens annehmen. Anschließend die Website in dieser Organisation betreiben und die geltenden Vertrags-/DPA-Unterlagen archivieren. Die aktuelle Customer-Terms-Übersicht nennt beim DPA Enterprise Cloud, Enterprise Unified, Teams und Copilot; deshalb keine automatische DPA-Abdeckung von Pages unter einem Free-Organisationskonto zusichern. Den gewünschten Tarif und Pages-Umfang vor einer kostenpflichtigen Buchung oder Repository-Übertragung anhand der Vereinbarung bzw. mit GitHub bestätigen. Das bloße Anlegen einer Organisation genügt nicht.
 
 Alternativ kann GitHub als Quellcode-/Build-Plattform bleiben, während die erzeugten statischen Website-Dateien bei einem Hostinganbieter mit klarer AVV bereitgestellt werden. Ein STRATO-Webhostingpaket wäre hierfür eine mögliche Option; das vorhandene Domain-/Mailpaket belegt noch keinen verfügbaren Webspace. Ein solcher Umzug und DNS-Änderungen sind nicht Teil dieses PR.
 
