@@ -12,7 +12,7 @@ jQuery(document).ready(function($){
       }, 1);
 
       // taken from: https://css-tricks.com/snippets/jquery/smooth-scrolling/
-      $('a[href*=\\#]:not([href=\\#])').click(function() {
+      $('a[href*=\\#]:not([href=\\#]):not(.skip-link)').click(function() {
         if (location.pathname.replace(/^\//,'') == this.pathname.replace(/^\//,'') && location.hostname == this.hostname) {
           smoothScrollTo($(this.hash));
           return false;
@@ -31,11 +31,6 @@ jQuery(document).ready(function($){
     });
 	
 	
-	// toggle comments
-    $('.show-comments').on('click', function() {  
-		$('#comments').toggleClass('comments--show');		
-	});
-
 	//toggle search
 	$('.show-search').on('click', function() {  
 		$('.bd-search').toggleClass('search--show');		
@@ -48,58 +43,37 @@ jQuery(document).ready(function($){
     
  });   
 
-// deferred style loading
-var loadDeferredStyles = function () {
-	var addStylesNode = document.getElementById("deferred-styles");
-	var replacement = document.createElement("div");
-	if (addStylesNode) {
-		replacement.innerHTML = addStylesNode.textContent;
-		document.body.appendChild(replacement);
-		addStylesNode.parentElement.removeChild(addStylesNode);
-	}
-};
-var raf = window.requestAnimationFrame || window.mozRequestAnimationFrame ||
-	window.webkitRequestAnimationFrame || window.msRequestAnimationFrame;
-if (raf) raf(function () {
-	window.setTimeout(loadDeferredStyles, 0);
-});
-else window.addEventListener('load', loadDeferredStyles);
-
-
 // Reset animations on page: body.preload
 setTimeout(function(){
 	document.body.className="";
 },500);
 
-// Open/close navigation when clicked .nav-icon
-$(document).ready(function(){
-	$('.nav-icon').click(function(){
-		$('.nav-icon').toggleClass('active');
-	});
-	$(".nav-icon").click(function(){
-		$("#menu").toggleClass('active');
-	});
-	$(".nav-icon").click(function(){
-		$("#blackover-nav").toggleClass('active');
-	});
-	$(".nav-icon").click(function(){
-		$("body").toggleClass('active-side');
-	});
-});
+// Off-canvas navigation: keyboard operable, hidden from focus while closed
+function setNavigation(open, returnFocus) {
+	var toggle = document.querySelector('.nav-icon');
+	var menu = document.getElementById('menu');
+	if (!toggle || !menu) return;
+	$(toggle).toggleClass('active', open);
+	$(menu).toggleClass('active', open);
+	$('#blackover-nav').toggleClass('active', open);
+	$('body').toggleClass('active-side', open);
+	toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+	if (open) {
+		menu.removeAttribute('inert');
+		var firstLink = menu.querySelector('a');
+		if (firstLink) firstLink.focus();
+	} else {
+		menu.setAttribute('inert', '');
+		if (returnFocus) toggle.focus();
+	}
+}
 
-// Close navigation when clicked .blackover (Black background)
 $(document).ready(function(){
-	$("#blackover-nav").click(function(){
-		$(".nav-icon").removeClass('active');
+	$('.nav-icon').on('click', function(){
+		setNavigation(this.getAttribute('aria-expanded') !== 'true', false);
 	});
-	$("#blackover-nav").click(function(){
-		$("#menu").removeClass('active');
-	});
-	$("#blackover-nav").click(function(){
-		$("#blackover-nav").removeClass('active');
-	});
-	$("#blackover-nav").click(function(){
-		$("body").removeClass('active-side');
+	$('#blackover-nav').on('click', function(){
+		setNavigation(false, false);
 	});
 });
 
@@ -114,11 +88,8 @@ $(document).ready(function(){
 });
 
 $(document).keyup(function(e) {
-	if (e.keyCode == 27) { 
-		$(".nav-icon").removeClass('active');
-		$("#menu").removeClass('active');
-		$("#blackover-nav").removeClass('active');
-		$("body").removeClass('active-side');
+	if (e.keyCode == 27 && $('#menu').hasClass('active')) {
+		setNavigation(false, true);
 	}
 });
 

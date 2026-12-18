@@ -9,6 +9,8 @@ last_modified_at: 2026-07-30
 comments: false
 imageshadow: true
 imageSource: 'Bild: Erstellt mit KI in DALL·E durch Harzer Wanderbuddy'
+ai_image: true
+image_alt: 'Gezeichnete Illustration einer Schutzhütte mit Bänken im Fichtenwald'
 ---
 
 Die **Stephanshütte (HWN 161)** steht auf etwa 620 Metern Höhe zwischen dem Ravensberg bei Bad Sachsa und dem Stöberhai oberhalb von Wieda. Der grüne Stempelkasten befindet sich im Inneren der Schutzhütte. Der Platz verbindet einen vergleichsweise moderaten Waldzustieg mit einem ungewöhnlichen Thema: der Geschichte des modernen Postwesens.

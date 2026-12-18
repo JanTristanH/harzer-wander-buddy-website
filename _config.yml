@@ -8,10 +8,7 @@ locale: de_DE
 logo: 'assets/images/BuddyWithMapNoBG.webp'
 favicon: 'assets/images/BuddyWithMapNoBG.webp'
 baseurl: ''
-#google_analytics: 'UA-xxxxxxxx-1' #also comment back in, in default.html
-# disqus: 'demowebsite'
-#mailchimp-list: 'https://wowthemes.us11.list-manage.com/subscribe/post?u=8aeb20a530e124561927d3bd8&amp;id=8c3d2d214b'
-include: ["_pages"]
+include: ["_pages", ".well-known"]
 permalink: /:title/
 email: info@harzer-wander-buddy.de
 app_url: 'https://app.harzer-wander-buddy.de'
@@ -77,11 +74,6 @@ kramdown:
       disable : true
 
 
-
-# Adsense (change to "enabled" to activate, also your client id and ad slot. Create a new ad unit from your Adsense account to get the slot.)
-adsense: "disabled"
-adsense-data-ad-client: "ca-pub-3412143450191416"
-adsense-data-ad-slot: "1363087678"
 
 # Lazy Images ("enabled" or "disabled")
 lazyimages: "enabled"

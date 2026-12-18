@@ -5,11 +5,11 @@ permalink: /privacy-policy
 comments: false
 ---
 
-Stand: 16. Dezember 2026
+Stand: 18. Dezember 2026
 
 ## Verantwortlicher und Geltungsbereich
 
-Nordfpad Solutions – Tristan Heisecke (Einzelunternehmen)<br>
+Nordpfad Solutions – Tristan Heisecke (Einzelunternehmen)<br>
 Rotdornweg 12, 23683 Scharbeutz, Deutschland<br>
 E-Mail: [info@harzer-wander-buddy.de](mailto:info@harzer-wander-buddy.de)
 
@@ -21,11 +21,13 @@ Diese Erklärung beschreibt die Informationswebsite **www.harzer-wander-buddy.de
 
 ## Bereitstellung der Website
 
-Die Website wird über **GitHub Pages** bereitgestellt. Beim Abruf erhält GitHub insbesondere deine IP-Adresse und technische Informationen zum Abruf. GitHub erklärt, die IP-Adressen von Besuchern von Pages-Websites für Sicherheitszwecke zu protokollieren. Unser berechtigtes Interesse ist die sichere und zuverlässige Auslieferung der angeforderten Website (Art. 6 Abs. 1 lit. f DSGVO).
+Die Website wird über **GitHub Pages** bereitgestellt. Beim Abruf erhält GitHub insbesondere deine IP-Adresse und technische Informationen zum Abruf. GitHub erklärt, die IP-Adressen von Besuchern von Pages-Websites für Sicherheitszwecke zu protokollieren. Für die Auslieferung setzt GitHub Content-Delivery-Dienste ein; in der Liste der Unterauftragsverarbeiter von GitHub ist dafür **Fastly, Inc.** (USA) aufgeführt, das die Abrufe dabei ebenfalls verarbeitet. Unser berechtigtes Interesse ist die sichere und zuverlässige Auslieferung der angeforderten Website (Art. 6 Abs. 1 lit. f DSGVO).
+
+Du bist weder gesetzlich noch vertraglich verpflichtet, uns personenbezogene Daten bereitzustellen. Ohne die technisch notwendigen Zugriffsdaten, insbesondere deine IP-Adresse, kann die Website jedoch nicht an dein Gerät ausgeliefert werden.
 
 Die Domain und unsere E-Mail werden bei **STRATO** betrieben. STRATO hostet nicht das App-Backend. Wenn du uns per E-Mail kontaktierst, verarbeitet der E-Mail-Dienst die zur Zustellung erforderlichen Kommunikationsdaten und Nachrichteninhalte.
 
-GitHub verarbeitet Daten auch in den USA. Hinweise zu Empfängern, Verarbeitung, Speicherfristen und veröffentlichten Transferregelungen findest du in der [GitHub-Datenschutzerklärung](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Informationen zur E-Mail-Verarbeitung findest du bei [STRATO Datenschutz](https://www.strato.de/datenschutz/).
+GitHub verarbeitet Daten auch in den USA. Hinweise zu Empfängern, Verarbeitung, Speicherfristen und veröffentlichten Transferregelungen findest du in der [GitHub-Datenschutzerklärung](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) und in der [Liste der GitHub-Unterauftragsverarbeiter](https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors). Informationen zur E-Mail-Verarbeitung findest du bei [STRATO Datenschutz](https://www.strato.de/datenschutz/).
 
 ## Kontakt per E-Mail
 
@@ -39,11 +41,22 @@ Die Inhalte werden aufbewahrt, solange sie zur Bearbeitung deiner Anfrage erford
 
 ## Interaktive Kartenvorschau
 
-Wenn du die Karte in der [Stempelübersicht](/preview/overview/) öffnest, lädt dein Browser Kartendaten von [OpenFreeMap](https://openfreemap.org/). Dabei erhält der Dienst deine IP-Adresse, technische Browserdaten und den angeforderten Kartenausschnitt. Unser berechtigtes Interesse ist die Darstellung der Stempelstellen auf einer interaktiven Karte (Art. 6 Abs. 1 lit. f DSGVO). Alternativ kannst du die [Tabelle der Stempelstellen](/overview) verwenden.
+Die [Stempelübersicht](/preview/overview/) bettet eine Vorschau der Harzer-Wanderbuddy-Web-App ein. Die Vorschau lädt die Stempelstellen als statische Datei von dieser Website und stellt keine Verbindung zum App-Backend her; es gibt dort keine Anmeldung.
+
+Wenn du die Karte öffnest, lädt dein Browser je nach Kartenstil Kartendaten direkt von einem dieser Dienste:
+
+- **OpenFreeMap** (`tiles.openfreemap.org`): Laut [Datenschutzhinweisen von OpenFreeMap](https://openfreemap.org/privacy/) betreibt die Hyperknot Software Kft. (Ungarn) den Dienst; die Kartenserver stehen bei der Hetzner Online GmbH in Deutschland und Finnland, ausgeliefert wird über Cloudflare als Auftragsverarbeiter.
+- **OpenStreetMap-Kartenkacheln** (`tile.openstreetmap.org`) der OpenStreetMap Foundation (OSMF) mit Sitz im Vereinigten Königreich. Diese Rasterkarte verwendet die Vorschau insbesondere auf Touch-Geräten und kleinen Bildschirmen; du kannst sie auch selbst als Kartenstil wählen. Die OSMF liefert die Kacheln über ein Content-Delivery-Netzwerk aus. Hinweise findest du in der [Datenschutzerklärung der OSMF](https://osmfoundation.org/wiki/Privacy_Policy).
+
+Dabei erhält der jeweilige Dienst deine IP-Adresse, technische Browserdaten und den angeforderten Kartenausschnitt. Unser berechtigtes Interesse ist die Darstellung der Stempelstellen auf einer interaktiven Karte (Art. 6 Abs. 1 lit. f DSGVO). Alternativ kannst du die [Tabelle der Stempelstellen](/overview) verwenden.
+
+**Speicher im Browser:** Die Vorschau speichert Daten im lokalen Speicher deines Browsers (`localStorage`), insbesondere einen Zwischenspeicher der geladenen öffentlichen Stempelstellen-Daten (bis zu 14 Tage) und gegebenenfalls Einstellungen der App. Diese Daten bleiben auf deinem Gerät und werden nicht an uns übermittelt. Du kannst sie jederzeit über die Website-Daten deines Browsers löschen. Rechtsgrundlage für den Zugriff auf dein Endgerät ist § 25 Abs. 2 Nr. 2 TDDDG.
+
+**Standort:** Die Standortanzeige auf der Karte und der Filter „In der Nähe“ nutzen die Standortbestimmung deines Browsers erst, nachdem du sie in deinem Browser erlaubt hast. Der Standort wird in deinem Browser verarbeitet, um deine Position auf der Karte zu zeigen und Entfernungen zu berechnen; die Vorschau übermittelt ihn nicht an uns. Lädt die Karte dabei den Ausschnitt um deinen Standort, erhält der jeweilige Kartendienst wie oben beschrieben die angeforderten Kartenkacheln. Die Freigabe kannst du in den Browsereinstellungen jederzeit widerrufen.
 
 ## Lokale Inhalte, Cookies und externe Links
 
-Schriften, Styles und die verwendeten Website-Skripte werden lokal mit der Website ausgeliefert. Google Analytics, Google AdSense, Disqus und die Newsletter-Funktion des Website-Themes sind derzeit nicht aktiviert. Wir betreiben damit auf dieser Website keine entsprechende Analyse-, Werbe- oder Newsletter-Tracking-Erfassung.
+Schriften, Styles und die verwendeten Website-Skripte werden lokal mit der Website ausgeliefert. Google Analytics, Google AdSense, Disqus und eine Newsletter-Funktion sind nicht eingebunden. Wir betreiben damit auf dieser Website keine entsprechende Analyse-, Werbe- oder Newsletter-Tracking-Erfassung.
 
 Auf dieser Informationswebsite werden keine externen Anmeldeformulare eingebettet. Für notwendige Endgerätezugriffe zur Bereitstellung ausdrücklich angeforderter Funktionen gilt § 25 Abs. 2 Nr. 2 TDDDG.
 
@@ -51,9 +64,11 @@ Links zu sozialen Netzwerken und anderen Angeboten führen zu deren eigenen Webs
 
 ## Empfänger und internationale Übermittlungen
 
-Die oben genannten Anbieter erhalten die für ihre jeweiligen Funktionen erforderlichen Daten. GitHub kann Daten in den USA verarbeiten; bei anderen Anbietern können je nach Dienst und Unterauftragnehmer weitere Verarbeitungsorte relevant sein. Eine pauschale Zusicherung, dass alle Website-Daten ausschließlich in der EU bleiben, geben wir nicht.
+Die oben genannten Anbieter erhalten die für ihre jeweiligen Funktionen erforderlichen Daten. Empfänger sind GitHub (mit Fastly als Auslieferungsdienst), STRATO und beim Öffnen der Karte OpenFreeMap beziehungsweise die OpenStreetMap Foundation. GitHub und Fastly können Daten in den USA verarbeiten; bei anderen Anbietern können je nach Dienst und Unterauftragnehmer weitere Verarbeitungsorte relevant sein. Eine pauschale Zusicherung, dass alle Website-Daten ausschließlich in der EU bleiben, geben wir nicht.
 
 GitHub beschreibt in seiner Datenschutzerklärung die Teilnahme am EU-US Data Privacy Framework (Art. 45 DSGVO) und die Verwendung von EU-Standardvertragsklauseln für entsprechende Übermittlungen (Art. 46 Abs. 2 lit. c DSGVO). Informationen und Kopien der für deine Daten relevanten Garantien kannst du unter der angegebenen E-Mail-Adresse anfordern.
+
+Für Übermittlungen an die OpenStreetMap Foundation in das Vereinigte Königreich besteht ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).
 
 ## Deine Rechte und Kontakt
 

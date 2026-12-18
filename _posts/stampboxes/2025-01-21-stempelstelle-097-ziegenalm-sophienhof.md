@@ -9,6 +9,8 @@ last_modified_at: 2026-07-30
 comments: false
 imageshadow: true
 imageSource: 'Bild: Erstellt mit KI in DALL·E durch Harzer Wanderbuddy'
+ai_image: true
+image_alt: 'Gezeichnete Illustration von Ziegen vor Holzscheunen auf einer Alm'
 ---
 
 HWN 97 steht auf der **Ziegenalm** im Bergdorf Sophienhof. Neben Ziegen leben dort laut Harzer Wandernadel Wollschweine, Rotes Harzer Höhenvieh, Esel und Schafe. Wenn du mit Kindern kommst, bleibt auf den ausgewiesenen Wegen und beachtet die Hofregeln und Zäune.

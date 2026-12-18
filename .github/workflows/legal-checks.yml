@@ -28,3 +28,4 @@ jobs:
           grep -F 'info@harzer-wander-buddy.de' _site/policies/terms-of-service.html
           grep -F 'Supabase Auth' _site/policies/privacy-policy.html
           grep -F 'href="https://www.harzer-wander-buddy.de/policies/privacy-policy"' _site/app.html
+          grep -F 'Contact: mailto:info@harzer-wander-buddy.de' _site/.well-known/security.txt

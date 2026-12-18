@@ -9,6 +9,8 @@ last_modified_at: 2026-07-30
 comments: false
 imageshadow: true
 imageSource: 'Bild: Erstellt mit KI in DALL·E durch Harzer Wanderbuddy'
+ai_image: true
+image_alt: 'Gezeichnete Illustration der Staumauer an der Talsperre Königshütte'
 ---
 
 Die **Stempelstelle 42** steht an der Staumauer der Talsperre Königshütte, die auch Überleitungssperre Trogfurther Brücke genannt wird. Hier treffen Technik-, Verkehrs- und Landschaftsgeschichte zusammen: Die Bode wird gestaut, Wasser wird in das Rappbode-System übergeleitet und die heutige Staumauer übernimmt zugleich die Querung, die früher eine Brücke leistete.

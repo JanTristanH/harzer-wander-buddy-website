@@ -15,11 +15,15 @@
     .article-index ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px 30px; padding-left: 24px; }
     .article-index footer { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 24px; font-size: 14px; }
     :focus-visible { outline: 3px solid #397b52; outline-offset: 3px; }
+    /* Always-visible legal links; sits below the app's bottom tab bar and map controls. */
+    .legal-bar { position: fixed; right: 8px; bottom: calc(2px + env(safe-area-inset-bottom, 0px)); z-index: 10; display: flex; gap: 4px; align-items: center; padding: 0 8px; border-radius: 9px; background: rgba(255, 255, 255, .92); color: #21382b; font-size: 12px; line-height: 18px; box-shadow: 0 1px 3px rgba(0, 0, 0, .15); }
+    .legal-bar a { color: #21382b; text-decoration: underline; }
   </style>
-  <noscript><style>html, body { height: auto; overflow: auto; } .app-frame { display: none; }</style></noscript>
+  <noscript><style>html, body { height: auto; overflow: auto; } .app-frame, .legal-bar { display: none; }</style></noscript>
 </head>
 <body>
   <iframe class="app-frame" src="{{ '/preview/overview/app/' | relative_url }}" title="Interaktive Karte und Liste der Stempelstellen" allow="geolocation 'self'"></iframe>
+  <nav class="legal-bar" aria-label="Rechtliches"><a class="legal-bar-link" href="{{ '/impressum' | relative_url }}">Impressum</a><span aria-hidden="true">·</span><a class="legal-bar-link" href="{{ '/privacy-policy' | relative_url }}">Datenschutz</a></nav>
   <noscript><main class="article-index">{{ content }}</main></noscript>
 </body>
 </html>
