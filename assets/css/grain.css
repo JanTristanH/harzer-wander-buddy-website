@@ -1,0 +1,8 @@
+body {
+    min-height: 100vh;
+    /* Paper texture and colors from the app's BuddyBackdrop. */
+    background-color: #F0EBE1;
+    background-image: url("../images/grain.png"), linear-gradient(180deg, #F7F5EF, #F3EFE6, #F0EBE1);
+    background-repeat: repeat, no-repeat;
+    background-size: 96px 96px, 100% 100vh;
+}
