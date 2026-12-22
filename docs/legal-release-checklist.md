@@ -15,6 +15,10 @@ Stand: 14. Oktober 2026. Website und App sind getrennte Projekte. Die Website ve
 
 ## Recherche: bestätigt und noch kontobezogen zu prüfen
 
+### Resend: Konto-E-Mails der App
+
+Seit Dezember 2026 versendet Resend statt STRATO die Bestätigungs- und Passwort-E-Mails von Supabase Auth. STRATO bleibt für Domain und Postfach. Änderungen immer zugleich in `_pages/app-privacy-policy.md` und in der App-Datenschutzerklärung (`backend/hwb/srv/legal-content.js` im App-Repository) nachziehen. Quellen: [DPA](https://resend.com/legal/dpa), [DSGVO-Seite](https://resend.com/security/gdpr).
+
 ### STRATO: Domain und E-Mail
 
 Der Betreiber hat bestätigt, dass die STRATO-AVV automatisch Bestandteil seines Vertrags ist. Dieser Punkt ist geklärt; geltende Vertragsunterlagen zur Dokumentation aufbewahren. Die öffentliche STRATO-FAQ bestätigt die automatische Einbeziehung für Verträge ab 18.07.2022. Keine Hosting-Protokollfrist von STRATO auf GitHub Pages übertragen.
