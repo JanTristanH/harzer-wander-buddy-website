@@ -6,7 +6,7 @@ permalink: /policies/privacy-policy
 comments: false
 ---
 
-Stand 16. Dezember 2026
+Stand 22. Dezember 2026
 
 Diese Erklärung gilt für die mobile App Harzer Wanderbuddy und die [Web-App]({{ site.app_url }}). Für den Besuch dieser Informationsseite gilt zusätzlich der [Website-Datenschutz](/privacy-policy).
 
@@ -21,7 +21,7 @@ E-Mail [{{ site.email }}](mailto:{{ site.email }})
 
 Wenn du „Mit Google anmelden“ auswählst, authentifiziert dich Google. Über Supabase Auth erhalten wir von Google deine Kontokennung und E-Mail-Adresse sowie, soweit freigegeben, den Bestätigungsstatus der Adresse, deinen Namen und dein Profilbild. Wir verwenden diese Angaben, um dich wiederzuerkennen, deine Anmeldung abzusichern und dein Profil einzurichten. Dein Google-Passwort erhalten wir nicht. Die Anmeldung benötigt keinen Zugriff auf Gmail, Kontakte oder Google Drive.
 
-Bestätigungs- und Passwort-E-Mails verschickt Supabase Auth über den SMTP-Dienst von STRATO. Dafür verarbeitet STRATO deine E-Mail-Adresse und den Nachrichteninhalt. Bei der Anmeldung mit E-Mail und Passwort verwaltet Supabase Auth das Passwort als Hashwert. Unser App-Backend erhält kein Klartextpasswort. Wir speichern die Zuordnung zwischen deiner Anmeldekennung und deinem App-Konto sowie die für die Sitzung nötigen Daten. Grundlage ist die Bereitstellung deines Kontos nach Art. 6 Abs. 1 lit. b DSGVO.
+Bestätigungs- und Passwort-E-Mails verschickt Supabase Auth über den E-Mail-Dienst **Resend**. Dafür verarbeitet Resend in unserem Auftrag deine E-Mail-Adresse, den Nachrichteninhalt einschließlich des Bestätigungslinks sowie Versand- und Zustelldaten. Bei der Anmeldung mit E-Mail und Passwort verwaltet Supabase Auth das Passwort als Hashwert. Unser App-Backend erhält kein Klartextpasswort. Wir speichern die Zuordnung zwischen deiner Anmeldekennung und deinem App-Konto sowie die für die Sitzung nötigen Daten. Grundlage ist die Bereitstellung deines Kontos nach Art. 6 Abs. 1 lit. b DSGVO.
 
 Wir verkaufen deine Google-Nutzerdaten nicht und nutzen sie weder für Werbung noch zum Training von KI-Modellen. Für Anmeldung, Speicherung und Betrieb verarbeiten die unten genannten Dienstleister die jeweils erforderlichen Daten. Welche Profilangaben andere sehen können, erfährst du im nächsten Abschnitt.
 
@@ -50,9 +50,10 @@ Wir speichern Sitzungsdaten und persönliche Offline-Daten, damit du angemeldet 
 - **Supabase** betreibt Anmeldung und Datenbank in London (Vereinigtes Königreich). Supabase Pte. Ltd. in Singapur und Supabase, Inc. in den USA können für Betrieb und Support beteiligt sein.
 - **Google Cloud Run** betreibt das App-Backend in Belgien. **Google** verarbeitet bei der Google-Anmeldung und bei Kartenanfragen die für die jeweilige Funktion erforderlichen Daten.
 - **Expo** kann bei der Auslieferung von App-Updates IP-Adresse und technische Geräte- und Versionsangaben erhalten.
-- **STRATO** verarbeitet unsere E-Mails. Wenn du uns schreibst, verwenden wir deine Absenderadresse und Nachricht zur Bearbeitung deiner Anfrage. Für Vertragsfragen gilt Art. 6 Abs. 1 lit. b DSGVO, für sonstige Anliegen unser berechtigtes Interesse an der Beantwortung nach Art. 6 Abs. 1 lit. f DSGVO. Erledigte Anfragen löschen wir, sobald keine Aufbewahrungspflichten oder Rechtsansprüche mehr entgegenstehen.
+- **Resend** (Plus Five Five, Inc., USA) versendet Bestätigungs- und Passwort-E-Mails und speichert die dafür nötigen Daten in den USA. Eine Stichprobe der versendeten E-Mails lässt Resend zur Erkennung von Spam und Phishing durch den Unterauftragsverarbeiter TypeSafe AI, Inc. (USA) automatisiert prüfen; dieser speichert die Inhalte nach Angaben von Resend nicht.
+- **STRATO** betreibt unser E-Mail-Postfach. Wenn du uns schreibst, verwenden wir deine Absenderadresse und Nachricht zur Bearbeitung deiner Anfrage. Für Vertragsfragen gilt Art. 6 Abs. 1 lit. b DSGVO, für sonstige Anliegen unser berechtigtes Interesse an der Beantwortung nach Art. 6 Abs. 1 lit. f DSGVO. Erledigte Anfragen löschen wir, sobald keine Aufbewahrungspflichten oder Rechtsansprüche mehr entgegenstehen.
 
-Für das Vereinigte Königreich gilt ein [Angemessenheitsbeschluss der EU-Kommission](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) nach Art. 45 DSGVO. Bei weiteren Übermittlungen, etwa für Support außerhalb Europas, kommen je nach Empfänger ein anwendbarer Angemessenheitsbeschluss oder Standardvertragsklauseln nach Art. 46 DSGVO in Betracht. Einzelheiten findest du in den Vereinbarungen von [Supabase](https://supabase.com/legal/dpa) und [Google Cloud](https://cloud.google.com/terms/data-processing-addendum). Informationen und Kopien der einschlägigen Garantien kannst du bei uns anfordern.
+Für das Vereinigte Königreich gilt ein [Angemessenheitsbeschluss der EU-Kommission](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) nach Art. 45 DSGVO. Bei weiteren Übermittlungen, etwa für Support außerhalb Europas, kommen je nach Empfänger ein anwendbarer Angemessenheitsbeschluss oder Standardvertragsklauseln nach Art. 46 DSGVO in Betracht. Mit Resend gelten für die Übermittlung in die USA EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO); nach eigenen Angaben ist der Anbieter außerdem nach dem EU-US Data Privacy Framework zertifiziert (Art. 45 DSGVO). Einzelheiten findest du in den Vereinbarungen von [Supabase](https://supabase.com/legal/dpa), [Google Cloud](https://cloud.google.com/terms/data-processing-addendum) und [Resend](https://resend.com/legal/dpa). Informationen und Kopien der einschlägigen Garantien kannst du bei uns anfordern.
 
 ## Aufbewahrung, Export und Kontolöschung
 
@@ -60,7 +61,7 @@ Deine Kontoinhalte bleiben gespeichert, bis du sie oder dein Konto löschst. Unt
 
 Wir löschen Profil, Bilder, Stempel, Notizen, Touren und Freundschaften aus der aktiven App-Datenbank. Bis die Löschung bei Supabase Auth erfolgreich ist, bleibt die benötigte Kennung für erneute Löschversuche gespeichert. Zum Schutz vor alten Anmeldetoken werden ein Hash der Nutzerkennung und eine gegebenenfalls vorhandene frühere Kontozuordnung nach Abschluss noch 30 Tage aufbewahrt. Dein Google-Konto bleibt bestehen. Du kannst die [Verbindung bei Google verwalten](https://myaccount.google.com/connections). Das Trennen der Verbindung löscht dein App-Konto nicht.
 
-Zur Betriebssicherheit und Missbrauchsabwehr verarbeiten wir technische Protokolle wie IP-Adressen, Zeitpunkte und Fehlerangaben (Art. 6 Abs. 1 lit. f DSGVO). Für Google Cloud gelten in der Standardkonfiguration 30 Tage für Anwendungsprotokolle und 400 Tage für bestimmte Verwaltungs- und Systemereignisse. Im Supabase-Free-Tarif beträgt die Frist für API- und Datenbankprotokolle einen Tag. Für Sicherheitsereignisse der Anmeldung können andere Fristen gelten. Technische Sicherungskopien werden nach den Löschzyklen der Dienstleister entfernt. Gesetzliche Aufbewahrungspflichten gelten nur für die jeweils betroffenen Unterlagen.
+Zur Betriebssicherheit und Missbrauchsabwehr verarbeiten wir technische Protokolle wie IP-Adressen, Zeitpunkte und Fehlerangaben (Art. 6 Abs. 1 lit. f DSGVO). Für Google Cloud gelten in der Standardkonfiguration 30 Tage für Anwendungsprotokolle und 400 Tage für bestimmte Verwaltungs- und Systemereignisse. Im Supabase-Free-Tarif beträgt die Frist für API- und Datenbankprotokolle einen Tag. Für Sicherheitsereignisse der Anmeldung können andere Fristen gelten. Resend bewahrt E-Mail- und Protokolldaten nach eigenen Angaben 30 Tage auf, unabhängig von der Löschung deines Kontos. Technische Sicherungskopien werden nach den Löschzyklen der Dienstleister entfernt. Gesetzliche Aufbewahrungspflichten gelten nur für die jeweils betroffenen Unterlagen.
 
 ## Deine Rechte
 

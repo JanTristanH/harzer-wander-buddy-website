@@ -5,7 +5,7 @@ permalink: /privacy-policy
 comments: false
 ---
 
-Stand: 18. Dezember 2026
+Stand: 22. Dezember 2026
 
 ## Verantwortlicher und Geltungsbereich
 
@@ -25,7 +25,7 @@ Die Website wird über **GitHub Pages** bereitgestellt. Beim Abruf erhält GitHu
 
 Du bist weder gesetzlich noch vertraglich verpflichtet, uns personenbezogene Daten bereitzustellen. Ohne die technisch notwendigen Zugriffsdaten, insbesondere deine IP-Adresse, kann die Website jedoch nicht an dein Gerät ausgeliefert werden.
 
-Die Domain und unsere E-Mail werden bei **STRATO** betrieben. STRATO hostet nicht das App-Backend. Wenn du uns per E-Mail kontaktierst, verarbeitet der E-Mail-Dienst die zur Zustellung erforderlichen Kommunikationsdaten und Nachrichteninhalte.
+Die Domain und unser E-Mail-Postfach werden bei **STRATO** betrieben. STRATO hostet nicht das App-Backend. Wenn du uns per E-Mail kontaktierst, verarbeitet der E-Mail-Dienst die zur Zustellung erforderlichen Kommunikationsdaten und Nachrichteninhalte.
 
 GitHub verarbeitet Daten auch in den USA. Hinweise zu Empfängern, Verarbeitung, Speicherfristen und veröffentlichten Transferregelungen findest du in der [GitHub-Datenschutzerklärung](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) und in der [Liste der GitHub-Unterauftragsverarbeiter](https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors). Informationen zur E-Mail-Verarbeitung findest du bei [STRATO Datenschutz](https://www.strato.de/datenschutz/).
 
