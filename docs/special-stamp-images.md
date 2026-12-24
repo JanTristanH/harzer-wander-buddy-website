@@ -7,6 +7,7 @@ Die Fotos zeigen den zugehörigen Ort oder die Einrichtung, nicht zwingend den h
 ## Öffentliche Schnittstellen
 
 - Bilder: `https://www.harzer-wander-buddy.de/assets/images/stampboxes/special/<catalogKey>.webp`
+- Vorschauvarianten (256 px breit, beim Pages-Build erzeugt): `https://www.harzer-wander-buddy.de/assets/images/stampboxes/w256/<relativer Pfad inkl. Originalendung>.webp`
 - Zuordnung und Nachweise: `https://www.harzer-wander-buddy.de/data/special-stamp-images.json`
 - Lesbare Nachweise: `https://www.harzer-wander-buddy.de/sonderstempel-bildnachweise/`
 
