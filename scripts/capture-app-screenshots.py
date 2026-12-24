@@ -21,6 +21,8 @@ APP = 'https://app.harzer-wander-buddy.de/app/rnweb'
 CATALOGUE = 'https://www.harzer-wander-buddy.de/preview/overview/app/public-catalogue.json'
 START = 'Parkplatz für 76, 77, 78 Rundweg'
 MAP_STAMP = 80
+SPECIAL_STAMP_ID = '3d5d8450-20a6-5ad2-9f73-181df5a472ec'  # Pastorenstein, close to HWN 80
+OVERVIEW_MAP = 'https://www.harzer-wander-buddy.de/preview/overview/app/map'
 
 
 def main(out):
@@ -54,13 +56,21 @@ def main(out):
         page.wait_for_timeout(9000)  # map tiles
         shot('runde')
 
-        page.goto(f'{APP}/map?stampId={stamp_id}')
-        page.wait_for_timeout(9000)
-        for _ in range(4):
-            page.get_by_text('+', exact=True).last.click()
-            page.wait_for_timeout(1500)
-        page.wait_for_timeout(5000)
-        shot('karte')
+        for name, selected in [('karte', stamp_id), ('sonderstempel', SPECIAL_STAMP_ID)]:
+            page.goto(f'{APP}/map?stampId={selected}')
+            page.wait_for_timeout(9000)
+            for _ in range(4):
+                page.get_by_text('+', exact=True).last.click()
+                page.wait_for_timeout(1500)
+            page.wait_for_timeout(5000)
+            shot(name)
+
+        # Preview image for the map on /overview, without the app's own controls.
+        wide = browser.new_context(viewport={'width': 1080, 'height': 640}, device_scale_factor=1.5, locale='de-DE').new_page()
+        wide.goto(OVERVIEW_MAP)
+        wide.wait_for_timeout(12000)
+        Image.open(io.BytesIO(wide.screenshot())).convert('RGB').crop((100, 200, 1500, 815)).save(
+            out / 'stempelkarte.webp', quality=80, method=6)
         browser.close()
 
 

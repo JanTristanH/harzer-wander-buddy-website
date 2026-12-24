@@ -9,7 +9,7 @@ image: assets/images/app/social.png
 <section class="home-search" aria-labelledby="home-search-title">
     <h1 id="home-search-title">Stempelstellen der Harzer Wandernadel</h1>
     <p>{{ site.description }}</p>
-    <p>Such nach Name, Stempelnummer oder Ort. In der <a href="{{ '/overview' | relative_url }}">Liste aller 222 Stempelstellen</a> kannst du auch nach Nummer stöbern.</p>
+    <p>Such nach Name, Stempelnummer oder Ort. Über <a href="{{ '/overview' | relative_url }}">Karte und Liste aller 222 Stempelstellen</a> kannst du nach Nummer stöbern; außerdem findest du hier die <a href="{{ '/sonderstempel' | relative_url }}">Sonderstempel</a>.</p>
     <form class="home-search-form" onsubmit="return lunr_search(this.elements.q.value);" role="search">
         <label class="sr-only" for="home-search-input">Stempelstelle suchen</label>
         <input id="home-search-input" name="q" type="search" class="form-control" maxlength="255" placeholder="z. B. HWN 46 oder Brocken" required>

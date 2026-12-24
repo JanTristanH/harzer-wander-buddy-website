@@ -3,16 +3,17 @@
 header_cta: "App öffnen"         # small button next to the logo on every page, links to the app, max 14 chars
 
 hero:                  # /app, screenshot: runde.webp
-  title: "Finde deine nächste Stempelrunde im Harz"            # H1, max 45 chars
-  lead: "Wähl deinen Startpunkt und wie lang du laufen willst. Die Web-App schlägt dir passende Rundwege zu Stempelstellen der Harzer Wandernadel vor, inklusive Rückweg."             # 1-2 sentences
+  title: "Harzer Wandernadel: App für Karte und Touren"            # H1, max 45 chars
+  lead: "Wähl deinen Startpunkt und deinen Wandertyp. Die App zeigt alle 222 Stempelstellen auf der Karte und schlägt dir passende Rundwege inklusive Rückweg vor."             # 1-2 sentences
   primary: "Runde im Browser planen"          # button -> live app (planner)
   secondary: "So funktioniert die Planung"        # text link -> #ablauf (the three steps below)
   note: "Direkt im Browser, ohne Installation – zum Planen ohne Konto."             # one short line under the button: browser, no install, no account to plan
+  independent: "Unabhängiges Hobbyprojekt – nicht die offizielle App der Harzer Wandernadel."            # one short line: independent project, not the official Harzer Wandernadel app
   image_alt: "Screenshot der Web-App mit einer vorgeschlagenen Wanderrunde bei Blankenburg: Auf der Karte führt eine grüne Route vom blauen Parkplatz-Symbol über die braunen Stempelstellen 76, 77 und 78 zurück. Darunter steht „Runde bei Barocke Gärten“, 2 Std., 7,0 km, 282 m hoch, 318 m runter, 3 Stempel, Vorschlag 1 von 5."
   caption: "Echter Tourenvorschlag ohne Anmeldung – geplant ab einem Parkplatz bei Blankenburg."          # the real result in the screenshot
 
 steps:
-  title: "In drei Schritten zur fertigen Runde"            # H2
+  title: "Routenplaner: In drei Schritten zum Rundweg"            # H2
   intro: "Für die Tourenautomatik brauchst du kein Konto."            # one sentence, optional ("" to omit)
   items:
     - {image: startpunkt.webp, title: "1. Startpunkt wählen", text: "Nimm deinen aktuellen Standort oder such dir einen Parkplatz im Harz aus. Dort beginnt und endet deine Runde.", alt: "Screenshot des ersten Schritts „Wo startest du?“ in der Tourenautomatik. Zu sehen sind der Button „Meinen Standort verwenden“, das Suchfeld mit der Eingabe „76, 77“ und der ausgewählte Treffer „Parkplatz für 76, 77, 78 Rundweg“."}
@@ -20,7 +21,7 @@ steps:
     - {image: runde.webp, title: "3. Vorschlag prüfen", text: "Du siehst Strecke, Gehzeit, Höhenmeter und Stempelnummern auf der Karte und kannst durch die Vorschläge blättern, wenn am Startpunkt mehrere Runden möglich sind.", alt: "Screenshot des Ergebnisses „Deine nächste Runde“ mit einer grünen Rundroute bei Blankenburg über die Stempelstellen 76, 77 und 78. Unten stehen 2 Std., 7,0 km, 282 m Anstieg, 318 m Abstieg, 3 Stempel sowie „Vorschlag 1 von 5“ und der Button „Speichern“."}
 
 map:                   # screenshot: karte.webp
-  title: "Alle 222 Stempelstellen und Parkplätze auf einer Karte"
+  title: "Karte aller 222 Stempelstellen und Parkplätze"
   text: "Ohne Anmeldung stöberst du in der Liste und auf der Karte aller 222 regulären Stempelkästen. Braune Markierungen stehen für Stempelstellen, blaue für Parkplätze. Tippst du eine Stelle an, siehst du Kurzinfos und den nächsten Parkplatz."
   button: "Karte in der Web-App öffnen"           # -> the app's map
   alt: "Screenshot der interaktiven Karte rund um Blankenburg mit braunen Markierungen für Stempelstellen und blauen P-Symbolen für Parkplätze. Stempelstelle 80 ist ausgewählt; unten zeigt die Infokarte „80 · Burgruine Regenstein“, den 0,4 km entfernten Parkplatz für 80, 81, 82 sowie die Buttons „Anmelden zum Stempeln“ und „Details öffnen“."
@@ -38,6 +39,8 @@ faq:
   title: "Häufige Fragen"
   items:               # 5-6 entries; answer may contain Markdown links
     - {q: "Kostet der Harzer Wanderbuddy etwas?", a: "Die Web-App und das Konto sind kostenlos."}
+    - {q: "Wie plane ich eine Tour mit mehreren Stempeln?", a: "Der Routenplaner in der App schlägt dir fertige Rundwege ab deinem Wunsch-Startpunkt vor. Wähl deinen Standort oder einen Parkplatz und den Wandertyp – zum Beispiel „Stempeljagd“ für bis zu zwei Stunden mit mindestens zwei Stempeln – und blättere durch die vorgeschlagenen Touren mit Strecke, Gehzeit und Höhenmetern."}
+    - {q: "Ist der Harzer Wanderbuddy die offizielle App der Harzer Wandernadel?", a: "Nein. Der Harzer Wanderbuddy ist ein unabhängiges Hobbyprojekt und steht in keiner Verbindung zur Harzer Wandernadel GmbH. Offizielle Informationen und Defektmeldungen veröffentlicht die [Harzer Wandernadel](https://www.harzer-wandernadel.de)."}
     - {q: "Brauche ich ein Konto?", a: "Zum Stöbern und Planen nicht. Liste und Karte aller [222 regulären Stempelstellen](/overview), Parkplätze und die Tourenautomatik funktionieren ohne Anmeldung. Ein kostenloses Konto per E-Mail oder Google brauchst du, wenn du Touren speichern, Besuche und Notizen festhalten, mit Freunden planen, das Abzeichenalbum nutzen oder Entfernungen ab deinem Standort sehen willst."}
     - {q: "Muss ich eine App installieren?", a: "Nein. Der Harzer Wanderbuddy läuft aktuell direkt im Browser unter app.harzer-wander-buddy.de. Im App Store und bei Google Play gibt es derzeit keine App."}
     - {q: "Ersetzt die App das offizielle Stempelheft?", a: "Nein. Dein digitaler Stand ist nur deine persönliche Übersicht. Für die [Leistungsabzeichen](/badges) zählt ausschließlich das offizielle Stempelheft aus Papier, und die Abzeichen vergibt allein die Harzer Wandernadel. Der Harzer Wanderbuddy ist ein unabhängiges Hobbyprojekt und nicht mit der Harzer Wandernadel GmbH verbunden."}
@@ -50,7 +53,7 @@ closing:
   button: "Tourenautomatik starten"           # -> live app (planner)
 
 home:                  # block on the homepage below the stamp search, screenshot runde.webp
-  title: "Stempelrunden direkt im Browser planen"            # H2
+  title: "Touren und Rundwege im Harz planen"            # H2
   text: "Du willst mehrere Stempel auf einer Wanderung verbinden? Wähl in der Web-App deinen Parkplatz und deinen Wandertyp und hol dir passende Rundwege samt Rückweg."             # max 2 sentences
   primary: "Jetzt Runde planen"          # button -> live app (planner)
   secondary: "Mehr zur Web-App"        # link -> /app

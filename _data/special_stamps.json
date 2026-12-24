@@ -1,0 +1,1213 @@
+{
+ "checkedAt": "2026-11-07",
+ "stamps": [
+  {
+   "id": "58178d03-809d-50fa-9e05-0c2fe4256de8",
+   "number": "9900",
+   "name": "Grenzturm Rhoden",
+   "group": "sonderstempel",
+   "grenzweg": true,
+   "status": "map"
+  },
+  {
+   "id": "a827da71-9e06-5a1c-9679-01a4109e62ff",
+   "number": "9901",
+   "name": "Jungborn",
+   "group": "sonderstempel",
+   "grenzweg": true,
+   "status": "map"
+  },
+  {
+   "id": "9a7ffc41-d7cb-5feb-9eae-990a1e44ba66",
+   "number": "9902",
+   "name": "Zweiländereiche",
+   "group": "sonderstempel",
+   "grenzweg": true,
+   "status": "map"
+  },
+  {
+   "id": "a4e32900-e04b-5129-b5c4-87a2306b06f6",
+   "number": "9903",
+   "name": "Dreiländerstein",
+   "group": "sonderstempel",
+   "grenzweg": true,
+   "status": "map"
+  },
+  {
+   "id": "3fbda132-a49c-5b72-bfa0-6c789a57e05c",
+   "number": "9905",
+   "name": "Glasmanufaktur Derenburg Hüttengarten",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "6a9051c0-9e2e-5874-81c3-503ef9dba215",
+   "number": "9906",
+   "name": "Museum für Naturkunde in Magdeburg",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "f7d601c5-a4f7-5e05-83ba-62b78367a436",
+   "number": "9908",
+   "name": "Kleiner Harz Wernigerode",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "7a53697d-b296-532e-9b9a-1135e82e7401",
+   "number": "9909",
+   "name": "Ahornpark Ilfeld",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "85a831d7-baf7-5f30-a8be-ba38aa9f80a8",
+   "number": "9910",
+   "name": "Baumwipfelpfad Harz in Bad Harzburg",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "33c0098e-5897-5bca-9109-968ccd6b8447",
+   "number": "9915",
+   "name": "Seilhängebrücke Titan-RT",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "b8404469-fdc5-5474-bd34-70cce24a3b9b",
+   "number": "9916",
+   "name": "Transall-Sonderstempel Luftfahrtmuseum Wernigerode",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "e2025c0c-e6d0-5ffd-a7f3-7fa069cec0f0",
+   "number": "9918",
+   "name": "Museum im Ritterhaus Osterode",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "287eaa6e-54b8-5cda-b8f9-b2164de0afe3",
+   "number": "9919",
+   "name": "Waldlehrpfad Heimburg",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "e9398ff1-a551-5b82-8a93-431338a982e5",
+   "number": "9921",
+   "name": "Rodelhaus Braunlage",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "a2fcce38-2e4c-511e-8a73-2a95614c94ba",
+   "number": "9922",
+   "name": "Tourist Information Wernigerode",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "88ce7e83-0934-5e2f-bb5f-924708223707",
+   "number": "9923",
+   "name": "Märchenweg Wernigerode",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "a837d7c5-538c-5b01-9d95-29582ecb4117",
+   "number": null,
+   "name": "HSB Harzer Schmalspurbahnen",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "mobile"
+  },
+  {
+   "id": "48ec4431-0937-531a-903f-2339e154150f",
+   "number": null,
+   "name": "Bergkönigin Arbeitsgemeinschaft Rübelandbahn",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "mobile"
+  },
+  {
+   "id": "46153c1c-5629-5cc8-87d6-9b98df15ccd6",
+   "number": "9924",
+   "name": "Pullmann City Harz",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "ef97f554-a288-5639-907d-4a610e773deb",
+   "number": "9926",
+   "name": "Schausägewerk Ehrt",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "e5dd2b26-f514-5667-95c6-ca2cf8d3956a",
+   "number": "9927",
+   "name": "Auerhuhngehege Lonau",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "22859bc2-cc7a-50b4-b352-d486509732f9",
+   "number": "9928",
+   "name": "Hasseröder Ferienpark",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "a520fe31-f207-5581-84d3-8c36f60a6b79",
+   "number": "9932",
+   "name": "Waldcafé Forellenteich",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "b2696e78-308b-5a21-a613-76054b6e23d3",
+   "number": "9935",
+   "name": "Park Hohenrode",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "c3efd47c-1d5e-5b8b-81cc-72b0a7a3a609",
+   "number": "9939",
+   "name": "Bienenpfad Wieda",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "6deda889-a79b-5960-89c3-f42e11d30801",
+   "number": "9941",
+   "name": "Borkenkäferpfad",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "c0713498-d9e0-5c5a-b391-5912471df8d9",
+   "number": "9942",
+   "name": "WaldWandel am Brocken",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "99bf33de-bc80-5c3a-9e65-2f54678e454a",
+   "number": "9943",
+   "name": "WaldWandelWeg",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "defa48bd-0017-5934-92fe-e9c4eb2aae37",
+   "number": "9944",
+   "name": "Brockengarten",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "2ad37cb9-8d3b-55da-b031-70ab2cc30221",
+   "number": "9945",
+   "name": "Löwenzahn-Entdeckerpfad",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "82a882be-a2fb-59a8-b422-dd2fb11837b0",
+   "number": "9946",
+   "name": "HarzWaldHaus",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "b5585c07-7e45-5c8b-931e-9497dfba13b9",
+   "number": null,
+   "name": "Urwaldstieg",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "d89e89b1-1f5d-5224-83e2-8f9ab6678b66",
+   "number": "9947",
+   "name": "Skywalk am Sonnenstein",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "e01258a4-00c0-50aa-9430-4598aaa90bc3",
+   "number": "9948",
+   "name": "BaumSchwebeBahn",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "ece1b5f7-2589-5b96-b24f-70f81ab367f4",
+   "number": "9950",
+   "name": "Harzmuseum Wernigerode",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "67b40c60-2a2f-517c-b07a-62d5eda03cc0",
+   "number": "9951",
+   "name": "Rotes Sofa Benneckenstein",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "7f56d562-fc86-5dd2-90f4-fd168e8a60f8",
+   "number": "9952",
+   "name": "United Kids Foundation",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "9a326f44-be70-579e-86ad-e4e6c94952be",
+   "number": "9953",
+   "name": "Holzkirche Elend",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "17c41cdd-884d-5479-83d8-1f3e02b5ddca",
+   "number": "9954",
+   "name": "Startpunkt Harzer Hexenstieg in Osterode Eselstreiber Denkmal",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "c83e825e-09bb-51fa-a78e-99c91eedd81d",
+   "number": "9955",
+   "name": "10 Jahre Nationales Naturerbe in Blankenburg (Harz)",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "e4aca1e7-79a5-517d-96ff-0e12bc02483d",
+   "number": "9956",
+   "name": "Wald für morgen",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "3d5d8450-20a6-5ad2-9f73-181df5a472ec",
+   "number": "9958",
+   "name": "Pastorenstein",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "4a0df631-5220-5c61-b05b-ff80f0024a8b",
+   "number": "9959",
+   "name": "HARZGERÖDER KUGELsPASS",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "6bd0d3bb-6a70-5ea2-b366-58f58e19ff95",
+   "number": "9960",
+   "name": "Matthias Schmidt Berg",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "fedd9e94-8032-584e-8318-b6370789e42d",
+   "number": null,
+   "name": "„Kalte Stelle“ Unterrißdorf",
+   "group": "lutherweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "d130de2d-67f1-5430-8024-898aa02fd92b",
+   "number": null,
+   "name": "Naturerlebnisstation Möllendorf „Am Brandberg“",
+   "group": "lutherweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "9b752f7c-af9e-50fe-b99c-fcbb1698b6af",
+   "number": null,
+   "name": "Schutzhütte Baumrode",
+   "group": "lutherweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "76a79562-f4a3-5666-8c97-56cbf44dde14",
+   "number": null,
+   "name": "Naturerlebnisstation Wippra „Am Kleebeck“",
+   "group": "lutherweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "f1308619-7e76-5d52-ab54-e6144387f8c2",
+   "number": null,
+   "name": "Naturerlebnisstation Dankerode „Am Heuweg“",
+   "group": "lutherweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "17b0e0f5-cd3f-59a5-b6d9-f136acae9e7a",
+   "number": null,
+   "name": "Feldflur Hayn",
+   "group": "lutherweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "b5b536e8-74fc-5beb-b04b-2b07f6ec3de3",
+   "number": null,
+   "name": "Wolfsmühle Rodishain",
+   "group": "lutherweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "1f5ecf40-cd99-53d0-976a-aec76fe78b58",
+   "number": null,
+   "name": "Badenhäuser Königsstein, Oberhütte",
+   "group": "karstwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "c43d264e-1021-5ae8-b682-bf096a9580bc",
+   "number": null,
+   "name": "Burgruine Lichtenstein, Dorste",
+   "group": "karstwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "3713787a-2635-5a07-a441-c9ab989f7966",
+   "number": null,
+   "name": "Osteroder Feldherrenhügel, Osterode",
+   "group": "karstwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "f754ae68-af5d-575e-a797-8d10280e9243",
+   "number": null,
+   "name": "Dünaer Rötzelkamm, Düna",
+   "group": "karstwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "e2463138-fbbb-5754-803a-4f68358eb3fe",
+   "number": null,
+   "name": "Westersteine, Bartolfelde",
+   "group": "karstwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "8c275bbe-588d-55b4-892c-6f089470b431",
+   "number": null,
+   "name": "Wache auf dem Mühlberg, Niedersachswerfen",
+   "group": "karstwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "9bb5c9ea-617c-543a-a156-2d3cf1bce0b0",
+   "number": null,
+   "name": "Kelle, Appenrode",
+   "group": "karstwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "274aa915-9f47-5a75-a444-2eb4cc490bb8",
+   "number": null,
+   "name": "Salzaspring, Nordhausen",
+   "group": "karstwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "a34e7e68-0008-5789-a62e-625ec06a56d8",
+   "number": null,
+   "name": "Ankenberg, Großleinungen",
+   "group": "karstwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "04d2ee3c-cbed-5117-8e74-1fc3f256bdf0",
+   "number": null,
+   "name": "Pölsfeld",
+   "group": "karstwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "10681a63-1a88-512e-80d3-13586fbd3193",
+   "number": null,
+   "name": "Schloss Quedlinburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "63bec84b-fd17-5c9f-856e-54f1efdace97",
+   "number": null,
+   "name": "Burgruine Hausneindorf",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "a5589b80-653d-5604-8014-6f9a57232ad4",
+   "number": null,
+   "name": "Erichsburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "4345b3f4-d7c6-5b40-877a-716e8e294cfd",
+   "number": null,
+   "name": "Großes Schloss Blankenburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "1cb02e2c-f133-5cc6-ba7f-53f36dee3b1b",
+   "number": null,
+   "name": "Güntersburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "c83f39db-024c-516c-8517-2b0d3b1c785b",
+   "number": null,
+   "name": "Heinrichsburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "c7a4e92e-ba13-5cea-8213-d73bd5269b63",
+   "number": null,
+   "name": "Huysburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "43a36172-29db-594d-a108-22269725ca9b",
+   "number": null,
+   "name": "Kleines Schloss Blankenburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "f2fea218-dd51-5db8-bd78-38d45e71b4f8",
+   "number": null,
+   "name": "Königspfalz Bodfeld",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "9ed3c106-7296-5e18-81d2-7aa825bceab6",
+   "number": null,
+   "name": "Königspfalz Derenburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "c1f38e16-3c4a-500c-80c2-a267a947a228",
+   "number": null,
+   "name": "Roseburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "cd393277-ea01-5183-a2b0-7dcb9f8b2c95",
+   "number": null,
+   "name": "Ruine Domburg im Hakel bei Heteborn",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "7d4cde72-f516-5959-bdbb-f492a886036b",
+   "number": null,
+   "name": "Burg Schlanstedt",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "af3287f1-66e3-53b0-97a6-313a823f5c32",
+   "number": null,
+   "name": "Schloss Ballenstedt",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "3a469374-6175-5706-bf39-76dff5289e6f",
+   "number": null,
+   "name": "Schloss Hessen",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "c3e9a7ab-7e29-5ed9-b55e-21f7f1fa5907",
+   "number": null,
+   "name": "Schloss Wernigerode",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "740b6c72-a046-53f3-bb3c-a7bb7404d743",
+   "number": null,
+   "name": "Schloss zu Harzgerode",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "30af62ce-0f79-5de0-8902-8b3489053d1e",
+   "number": null,
+   "name": "Selkenfelder Schanze",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "b620f315-f306-5fd3-a8a6-7ec3f9ea4655",
+   "number": null,
+   "name": "Seweckenberge (-warte) bei Quedlinburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "e4c83981-8292-5ec3-80f7-d79176cf47f5",
+   "number": null,
+   "name": "St. Wiperti",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "44d396f3-ffb7-57b9-b0d7-039d78443db8",
+   "number": null,
+   "name": "Stapelburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "2ac3b287-ddb6-54c1-aa66-47b1d64de4e2",
+   "number": null,
+   "name": "Stecklenburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "5aa73106-5be3-5eba-85e0-011b0eac23d3",
+   "number": null,
+   "name": "Treseburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "c70136f6-a57e-566f-bc84-55728ab173ad",
+   "number": null,
+   "name": "Westerburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "97db1866-6009-5d48-ba8f-aebcb29bb11e",
+   "number": null,
+   "name": "Winzenburg",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "b79da946-f293-5271-8434-aae780c2c1d5",
+   "number": null,
+   "name": "Wasserburg Zilly",
+   "group": "geschichtsorte",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "4422212a-b431-5493-bb3d-63dd97284276",
+   "number": null,
+   "name": "Schäfers Hof Osterwieck",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "7e3ccd6c-7e60-589b-8a65-4f5041a0656f",
+   "number": null,
+   "name": "Bismarckturm Osterwieck",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "bd39a920-5a95-5e63-a56b-56c2581f152a",
+   "number": null,
+   "name": "Stötterlingenburg Lüttgenrode",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "f60365c6-c2cb-59bb-bfef-5cf9621337b3",
+   "number": null,
+   "name": "Steinbruch Hoppenstedt",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "3f7d671f-2239-5b6b-84eb-b74112d7ecaa",
+   "number": null,
+   "name": "Deersheim",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "5af18553-fadd-5ed9-8457-e2eb204293f3",
+   "number": null,
+   "name": "Windpark Druiberg",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "443f4921-a61f-5b27-b38e-b0800441f685",
+   "number": null,
+   "name": "Heiketalwarte",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "5cf34db8-ce5f-54c5-ba99-13ae868c76c6",
+   "number": null,
+   "name": "Mühle Badersleben",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "93559a4c-1ebb-5b44-9800-81758df94843",
+   "number": null,
+   "name": "Linde Vogelsdorf",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "94ae885c-d9a1-55ab-8398-40849de78942",
+   "number": null,
+   "name": "Heimatmuseum Dedeleben",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "5e986d46-77d7-564c-9ab7-200610dd8703",
+   "number": null,
+   "name": "Quelle Piepenpal Huy-Neinstedt",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "1a334e7a-df9a-51a8-9975-9e151089dadc",
+   "number": null,
+   "name": "Blechbude Wilhelmshall",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "843cfdfe-84ab-593d-a947-3ba9817f1486",
+   "number": null,
+   "name": "Daneilshöhle",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "5da96706-2034-5d80-8f02-82881efb2668",
+   "number": null,
+   "name": "Gletschertöpfe",
+   "group": "huy-fallstein",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "ecf0e94e-b41d-53b2-b9bc-74bc367371f8",
+   "number": null,
+   "name": "Sösetalsperre, Osterode",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "793ef233-79f0-59c0-b641-e980063bded8",
+   "number": null,
+   "name": "Hochwasserschutzbecken Kalte Bode, Königshütte",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "1ed7a501-ea21-5f00-bccf-9295031a5334",
+   "number": null,
+   "name": "Birnbaumteich, Neudorf",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "7376ee48-f68f-5bf9-ac22-b32ddaf1a7ab",
+   "number": null,
+   "name": "Großer Siebersteinsteich, Ballenstedt",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "eb4d9396-02f5-5bc6-8360-037b0cc82585",
+   "number": null,
+   "name": "Speicher Wettelrode, Wettelrode",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "14a76d4b-9544-5603-b2c9-9eb69b833e32",
+   "number": null,
+   "name": "Mühlenteich Güntersberge, Güntersberge",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "171243ef-ab66-525d-b5dd-8bf3c8708ff8",
+   "number": null,
+   "name": "Talsperre Kelbra, Kelbra",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "c30f088e-3296-5e40-bf2e-6f4a5014db08",
+   "number": null,
+   "name": "Fürstenteich, Silberhütte",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "51665af1-f7c9-52d5-ad98-058db696edba",
+   "number": null,
+   "name": "Neuer Teich, Gernrode",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "0d4fa0f5-3381-53a0-933c-715df663380d",
+   "number": null,
+   "name": "Kunstteich Neudorf, Neudorf",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "b6a98e74-00a2-555b-bad1-f5bb134fd830",
+   "number": null,
+   "name": "Frankenteich, Straßberg",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "64812a14-6bea-5175-982a-d4a4be468319",
+   "number": null,
+   "name": "Rappbodetalsperre, Wendefurth",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "e8df5de9-65c6-5823-847a-67014d8158d9",
+   "number": null,
+   "name": "Kunstteich Ballenstedt, Ballenstedt",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "6a13e585-5dcc-5bc2-98de-785735e741b9",
+   "number": null,
+   "name": "Hochwasserrückhaltebecken Wippra, Wippra",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "925635dd-28c5-5db7-9e74-87e34684c1fe",
+   "number": null,
+   "name": "Heiliger Teich, Haferfeld",
+   "group": "talsperren",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "74ea3e3c-9b01-5bdb-b0ef-6cea863c26f3",
+   "number": null,
+   "name": "Kaiser-Otto-Höhenweg „Butterkuppe“, Sangerhausen",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "7b881742-8711-5707-b0f4-f5a794eb8b99",
+   "number": null,
+   "name": "Vogelschutzgebiet, Kelbra",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "f56ebfad-6ffb-50d9-9a8c-d70862b5fcce",
+   "number": null,
+   "name": "Wüstung Hohenrode, Grillenberg",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "ba2cbc23-3632-5e47-8809-359cfecadf44",
+   "number": null,
+   "name": "Längste Bank, Harzungen",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "f4bde626-3b30-5674-aa06-098f913d2bdc",
+   "number": null,
+   "name": "Zum Wanderschuh, Friedrichsbrunn",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "0ed4b148-831c-5d8c-9c75-5cf40f32e850",
+   "number": null,
+   "name": "Harzer-Höhenvieh-Pfad „Station 3″, Tanne",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "1183e191-cf20-5c0c-b477-6e514056fa97",
+   "number": null,
+   "name": "Adonisröschen, Börnecke",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "d621cddc-0936-57c6-991c-34ff677d55f3",
+   "number": null,
+   "name": "Luisenblick, Aschersleben",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "dca6c53b-7262-5cff-92b8-1d038f1cdbcc",
+   "number": null,
+   "name": "Schäderpavillon, Wolfshagen",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "aacf1873-f5c2-562f-89eb-f38538cba6da",
+   "number": null,
+   "name": "Pavillon Gallenberg, Wildemann",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "482ce4b0-14df-52f2-9cc4-028c8fcabdc1",
+   "number": null,
+   "name": "Feenhöhe, Osterode",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "4479b1f2-e505-592b-b7a2-73c8b655c47d",
+   "number": null,
+   "name": "Seelenpfad, Herzberg",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "f17d999f-783e-579c-8bbc-3780bccb4831",
+   "number": null,
+   "name": "Königshütte, Bad Lauterberg",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "690bb756-b5da-5344-9946-4fab5213aac5",
+   "number": null,
+   "name": "Lonauer Wasserfall, Herzberg",
+   "group": "jubilaeum-2026",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "112ad9c8-5227-5715-8e10-23a2c77b2d89",
+   "number": null,
+   "name": "Kloster Burchardi",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "d7d0033c-75a5-5989-b1ab-abd8ed66c3f4",
+   "number": null,
+   "name": "Dom/Schatz, Halberstadt",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "66152e41-655e-54fa-a1df-9dcfc60dce76",
+   "number": null,
+   "name": "Stiftskirche St. Cyriakus, Gernrode",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "0b24edbf-e7f1-5129-b8fa-e30fed9c21e6",
+   "number": null,
+   "name": "Kloster auf dem Münzenberg, Quedlinburg",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "63fff8f2-3f27-51ed-a470-8fe109d91f78",
+   "number": null,
+   "name": "Kloster Wendhusen, Thale",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "bdb42442-db5a-5455-8b8e-a7c1196f9656",
+   "number": null,
+   "name": "Dorfkirche Stecklenberg",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "6be40e1b-7a33-5d42-ad2f-9627d4c005e0",
+   "number": null,
+   "name": "Bergkirche St. Bartholomäus, Blankenburg (Harz)",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "29b71038-ae3e-58e1-9b9c-5362f92a30b5",
+   "number": null,
+   "name": "Kloster Michaelstein, Blankenburg (Harz)",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "13085cad-8617-52ce-97f8-e820faeeb031",
+   "number": null,
+   "name": "Kloster Himmelpforte, Wernigerode",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "bd33cda2-8112-5436-92e8-c49e11482246",
+   "number": null,
+   "name": "St. Johanniskirche, Wernigerode",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "e645fa0c-6287-513e-81a3-f04bacf421b0",
+   "number": null,
+   "name": "St. Laurentius, Darlingerode",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "1c515350-5a37-51e5-a4d5-d6393489e124",
+   "number": null,
+   "name": "Kloster Drübeck",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "daa46bb1-1548-59b2-a31d-1a274de60a24",
+   "number": null,
+   "name": "Kloster Ilsenburg",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "c57135ab-7873-5caa-b526-7dcd89827fe4",
+   "number": null,
+   "name": "Kloster Wöltingerode, Vienenburg",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "dcd76cc6-3c89-5c08-a385-e8f37427d16e",
+   "number": null,
+   "name": "Stiftskirche St. Georg, Grauhof",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "8b25c469-121c-52da-91df-b35ad122c4fe",
+   "number": null,
+   "name": "Neuwerkkirche Goslar",
+   "group": "klosterwanderweg",
+   "grenzweg": false,
+   "status": "map"
+  },
+  {
+   "id": "b8eef7fa-c40b-5a92-bdfb-ff4306c09902",
+   "number": null,
+   "name": "Kartoffelhaus Wernigerode",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "ffacb8c2-a8eb-52d4-9e39-33ad834d6597",
+   "number": null,
+   "name": "Brandberg",
+   "group": "sonderstempel",
+   "grenzweg": false,
+   "status": "unconfirmed"
+  },
+  {
+   "id": "6f819895-3450-5311-be23-7a334c78f38e",
+   "number": null,
+   "name": "Aholzwarte",
+   "group": "weitere",
+   "grenzweg": false,
+   "status": "withdrawn"
+  },
+  {
+   "id": "f96f9cbd-a065-5757-bcdd-819444792a99",
+   "number": null,
+   "name": "Bückeberg",
+   "group": "weitere",
+   "grenzweg": false,
+   "status": "withdrawn"
+  },
+  {
+   "id": "12ed2a3e-c959-5288-9ec7-a8d665f8aacb",
+   "number": null,
+   "name": "Papenberg",
+   "group": "karstwanderweg",
+   "grenzweg": false,
+   "status": "withdrawn"
+  }
+ ]
+}

@@ -4,8 +4,9 @@
 
 ## Stempelstellen und Touren
 
-- [Alle 222 Stempelstellen](https://www.harzer-wander-buddy.de/overview): Tabelle nach Stempelnummer mit Links zu Lage, Anfahrt und Wanderwegen.
-- [Web-App im Überblick](https://www.harzer-wander-buddy.de/app): Vorstellung der Browser-App, Ablauf der Tourenplanung, Funktionsumfang mit und ohne Konto sowie häufige Fragen.
+- [Karte und alle 222 Stempelstellen](https://www.harzer-wander-buddy.de/overview): Interaktive Karte aller 222 regulären Stempelstellen und Tabelle nach Stempelnummer mit Links zu Lage, Anfahrt und Wegbeschreibungen.
+- [Sonderstempel als Liste und Karte](https://www.harzer-wander-buddy.de/sonderstempel): Übersicht von 151 Sonderstempeln nach Heft und Thema (Stand 07.11.2026) mit direkten Kartenlinks zu 124 bestätigten Standorten in der App.
+- [App für die Harzer Wandernadel](https://www.harzer-wander-buddy.de/app): Vorstellung der kostenlosen Browser-App mit Karte, Routenplaner für Rundwege, Funktionsumfang mit und ohne Konto sowie häufigen Fragen.
 - [Web-App direkt öffnen](https://app.harzer-wander-buddy.de): Läuft direkt im Browser (aktuell nicht im App Store oder bei Google Play). Ohne Konto: Liste und Karte aller 222 regulären Stempelstellen und Parkplätze sowie Rundweg-Vorschläge nach Startpunkt und Wandertyp. Mit kostenlosem Konto (E-Mail oder Google): Touren speichern, Besuche und Notizen festhalten, mit Freunden und Gruppen planen, Abzeichenalbum und Entfernungen ab dem eigenen Standort. Ersetzt nicht das offizielle Stempelheft aus Papier.
 - [Interaktive Karte und Liste](https://www.harzer-wander-buddy.de/preview/overview/): Web-Vorschau des Harzer Wanderbuddys.
 - [Leistungsabzeichen](https://www.harzer-wander-buddy.de/badges): Benötigte Stempel und Schutzgebühren.
