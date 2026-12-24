@@ -39,7 +39,7 @@ assert.match(redirect, /http-equiv="refresh" content="0; url={{ site.app_url }}"
 for (const file of ['_pages/tally-form.md', 'assets/js/external-form.js', 'scripts/check-external-form.cjs']) {
   assert.ok(!fs.existsSync(path.join(root, file)), file + ' must be removed');
 }
-for (const file of ['_config.yml', '_data/navigation.yml', '_layouts/default.html', '_layouts/share.html', '_pages/app.html', '_pages/privacy-policy.md', 'assets/js/share-page.js', 'llms.txt']) {
+for (const file of ['_config.yml', '_data/navigation.yml', '_data/app_landing.yml', '_layouts/default.html', '_layouts/share.html', '_pages/app.html', '_pages/privacy-policy.md', 'assets/js/share-page.js', 'llms.txt']) {
   assert.ok(!/tally\.so|Warteliste|app-waitlist/.test(read(file)), file + ' must not advertise the former waitlist');
 }
 const contact = read('_pages/contact.md');

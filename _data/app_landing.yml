@@ -5,11 +5,11 @@ header_cta: "App öffnen"         # small button next to the logo on every page,
 hero:                  # /app, screenshot: runde.webp
   title: "Finde deine nächste Stempelrunde im Harz"            # H1, max 45 chars
   lead: "Wähl deinen Startpunkt und wie lang du laufen willst. Die Web-App schlägt dir passende Rundwege zu Stempelstellen der Harzer Wandernadel vor, inklusive Rückweg."             # 1-2 sentences
-  primary: "Web-App im Browser öffnen"          # button -> live app
+  primary: "Runde im Browser planen"          # button -> live app (planner)
   secondary: "So funktioniert die Planung"        # text link -> #ablauf (the three steps below)
-  note: "Läuft direkt im Browser, ohne Installation und zum Planen ohne Konto."             # one short line under the button: browser, no install, no account to plan
+  note: "Direkt im Browser, ohne Installation – zum Planen ohne Konto."             # one short line under the button: browser, no install, no account to plan
   image_alt: "Screenshot der Web-App mit einer vorgeschlagenen Wanderrunde bei Blankenburg: Auf der Karte führt eine grüne Route vom blauen Parkplatz-Symbol über die braunen Stempelstellen 76, 77 und 78 zurück. Darunter steht „Runde bei Barocke Gärten“, 2 Std., 7,0 km, 282 m hoch, 318 m runter, 3 Stempel, Vorschlag 1 von 5."
-  caption: "Echtes Ergebnis ohne Anmeldung: „Runde bei Barocke Gärten“ bei Blankenburg mit 3 Stempeln (HWN 76, 77 und 78), 7,0 km, 2 Stunden Gehzeit, 282 m hoch und 318 m runter (Vorschlag 1 von 5)."          # the real result in the screenshot
+  caption: "Echter Tourenvorschlag ohne Anmeldung – geplant ab einem Parkplatz bei Blankenburg."          # the real result in the screenshot
 
 steps:
   title: "In drei Schritten zur fertigen Runde"            # H2
@@ -37,7 +37,7 @@ account:               # what a free account adds
 faq:
   title: "Häufige Fragen"
   items:               # 5-6 entries; answer may contain Markdown links
-    - {q: "Kostet der Harzer Wanderbuddy etwas?", a: "Die Web-App und das Konto sind kostenlos. Falls später einmal bezahlte Zusatzfunktionen dazukommen, bleibt vorher klar erkennbar, was frei nutzbar ist."}
+    - {q: "Kostet der Harzer Wanderbuddy etwas?", a: "Die Web-App und das Konto sind kostenlos."}
     - {q: "Brauche ich ein Konto?", a: "Zum Stöbern und Planen nicht. Liste und Karte aller [222 regulären Stempelstellen](/overview), Parkplätze und die Tourenautomatik funktionieren ohne Anmeldung. Ein kostenloses Konto per E-Mail oder Google brauchst du, wenn du Touren speichern, Besuche und Notizen festhalten, mit Freunden planen, das Abzeichenalbum nutzen oder Entfernungen ab deinem Standort sehen willst."}
     - {q: "Muss ich eine App installieren?", a: "Nein. Der Harzer Wanderbuddy läuft aktuell direkt im Browser unter app.harzer-wander-buddy.de. Im App Store und bei Google Play gibt es derzeit keine App."}
     - {q: "Ersetzt die App das offizielle Stempelheft?", a: "Nein. Dein digitaler Stand ist nur deine persönliche Übersicht. Für die [Leistungsabzeichen](/badges) zählt ausschließlich das offizielle Stempelheft aus Papier, und die Abzeichen vergibt allein die Harzer Wandernadel. Der Harzer Wanderbuddy ist ein unabhängiges Hobbyprojekt und nicht mit der Harzer Wandernadel GmbH verbunden."}
@@ -47,12 +47,12 @@ faq:
 closing:
   title: "Bereit für die nächste Runde?"
   text: "Öffne die Tourenautomatik im Browser, wähl deinen Startpunkt und schau dir an, welche Stempel heute zusammenpassen."
-  button: "Zur Web-App"           # -> live app
+  button: "Tourenautomatik starten"           # -> live app (planner)
 
 home:                  # block on the homepage below the stamp search, screenshot runde.webp
   title: "Stempelrunden direkt im Browser planen"            # H2
   text: "Du willst mehrere Stempel auf einer Wanderung verbinden? Wähl in der Web-App deinen Parkplatz und deinen Wandertyp und hol dir passende Rundwege samt Rückweg."             # max 2 sentences
-  primary: "Web-App starten"          # button -> live app
+  primary: "Jetzt Runde planen"          # button -> live app (planner)
   secondary: "Mehr zur Web-App"        # link -> /app
   image_alt: "Vorschau der Web-App mit der „Runde bei Barocke Gärten“ bei Blankenburg: grüne Rundroute über die Stempelstellen 76, 77 und 78 mit 7,0 km Strecke und 2 Stunden Gehzeit."
 
@@ -61,7 +61,7 @@ stamp:                 # box on all 222 stamp articles; %n = stamp number
   text: "In der Web-App findest du diese Stempelstelle samt Parkplätzen und Nachbarstempeln direkt auf der Karte. Von dort kannst du dir auch gleich eine Rundtour für den Tag vorschlagen lassen."             # max 2 sentences, must be true for every stamp
   button: "HWN %n in der App öffnen"           # -> opens the app's map with exactly this stamp selected
   secondary: "Was die Web-App kann"        # link -> /app
-  title_generic: "Stempelstelle in der Web-App planen"    # fallback without a number: button opens the app itself
+  title_generic: "Stempelstelle in der Web-App ansehen"    # fallback without a number: button opens the app itself
   button_generic: "Web-App öffnen"
 
 social:                # 1200x630 link preview image, sits beside a screenshot
