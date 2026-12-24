@@ -1,0 +1,12 @@
+{% assign copy = site.data.app_landing.home %}
+<section class="app-home" aria-labelledby="app-home-title">
+  <div>
+    <h2 id="app-home-title">{{ copy.title }}</h2>
+    <p>{{ copy.text }}</p>
+    <p class="app-actions">
+      <a class="app-btn" href="{{ site.app_plan_url }}">{{ copy.primary }}</a>
+      <a class="app-textlink" href="{{ '/app' | relative_url }}">{{ copy.secondary }}</a>
+    </p>
+  </div>
+  <img class="app-shot" src="{{ '/assets/images/app/runde.webp' | relative_url }}" width="780" height="1688" alt="{{ copy.image_alt | escape }}">
+</section>

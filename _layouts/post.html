@@ -7,6 +7,10 @@ post_class: post-template
 <div class="entry-header">
     <!-- Post Title -->
     <h1 class="posttitle">{{ page.title }}</h1>
+    {% if page.categories contains 'Stempelstelle' %}
+    {% include stamp-app-link.html %}
+    <p class="app-stamp-top"><a class="app-textlink" href="{{ stamp_app_url }}">{{ stamp_app_label }}</a></p>
+    {% endif %}
 </div>
 
 <!-- Featured Image -->
@@ -23,6 +27,7 @@ post_class: post-template
 {% endif %}
 
 {% if page.categories contains 'Stempelstelle' %}
+{% include stamp-app-cta.html %}
 <p><a href="{{ '/overview' | relative_url }}">Alle 222 Stempelstellen der Harzer Wandernadel</a></p>
 {% endif %}
 

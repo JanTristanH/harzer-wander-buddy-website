@@ -1,0 +1,72 @@
+# Public copy for /app, the homepage, the stamp articles and the shared header.
+# Structure lives in the templates; every visible word lives here.
+header_cta: "App öffnen"         # small button next to the logo on every page, links to the app, max 14 chars
+
+hero:                  # /app, screenshot: runde.webp
+  title: "Harzer Wandernadel: App für Karte und Touren"            # H1, max 45 chars
+  lead: "Wähl deinen Startpunkt und deinen Wandertyp. Die App zeigt alle 222 Stempelstellen auf der Karte und schlägt dir passende Rundwege inklusive Rückweg vor."             # 1-2 sentences
+  primary: "Runde im Browser planen"          # button -> live app (planner)
+  secondary: "So funktioniert die Planung"        # text link -> #ablauf (the three steps below)
+  note: "Direkt im Browser, ohne Installation – zum Planen ohne Konto."             # one short line under the button: browser, no install, no account to plan
+  independent: "Unabhängiges Hobbyprojekt – nicht die offizielle App der Harzer Wandernadel."            # one short line: independent project, not the official Harzer Wandernadel app
+  image_alt: "Screenshot der Web-App mit einer vorgeschlagenen Wanderrunde bei Blankenburg: Auf der Karte führt eine grüne Route vom blauen Parkplatz-Symbol über die braunen Stempelstellen 76, 77 und 78 zurück. Darunter steht „Runde bei Barocke Gärten“, 2 Std., 7,0 km, 282 m hoch, 318 m runter, 3 Stempel, Vorschlag 1 von 5."
+  caption: "Echter Tourenvorschlag ohne Anmeldung – geplant ab einem Parkplatz bei Blankenburg."          # the real result in the screenshot
+
+steps:
+  title: "Routenplaner: In drei Schritten zum Rundweg"            # H2
+  intro: "Für die Tourenautomatik brauchst du kein Konto."            # one sentence, optional ("" to omit)
+  items:
+    - {image: startpunkt.webp, title: "1. Startpunkt wählen", text: "Nimm deinen aktuellen Standort oder such dir einen Parkplatz im Harz aus. Dort beginnt und endet deine Runde.", alt: "Screenshot des ersten Schritts „Wo startest du?“ in der Tourenautomatik. Zu sehen sind der Button „Meinen Standort verwenden“, das Suchfeld mit der Eingabe „76, 77“ und der ausgewählte Treffer „Parkplatz für 76, 77, 78 Rundweg“."}
+    - {image: wandertyp.webp, title: "2. Wandertyp festlegen", text: "Entscheide dich zwischen Kurzer Auszeit, Stempeljagd (bis zu 2 Stunden mit mindestens 2 Stempeln) oder Langer Runde.", alt: "Screenshot des zweiten Schritts „Wie willst du heute wandern?“ mit den drei Optionen Kurze Auszeit, Stempeljagd und Lange Runde. Ausgewählt ist Stempeljagd mit dem Hinweis „Bis zu 2 Std. Wanderzeit, mind. 2 Stempelstellen“ und dem Button „Touren finden“."}
+    - {image: runde.webp, title: "3. Vorschlag prüfen", text: "Du siehst Strecke, Gehzeit, Höhenmeter und Stempelnummern auf der Karte und kannst durch die Vorschläge blättern, wenn am Startpunkt mehrere Runden möglich sind.", alt: "Screenshot des Ergebnisses „Deine nächste Runde“ mit einer grünen Rundroute bei Blankenburg über die Stempelstellen 76, 77 und 78. Unten stehen 2 Std., 7,0 km, 282 m Anstieg, 318 m Abstieg, 3 Stempel sowie „Vorschlag 1 von 5“ und der Button „Speichern“."}
+
+map:                   # screenshot: karte.webp
+  title: "Karte aller 222 Stempelstellen und Parkplätze"
+  text: "Ohne Anmeldung stöberst du in der Liste und auf der Karte aller 222 regulären Stempelkästen. Braune Markierungen stehen für Stempelstellen, blaue für Parkplätze. Tippst du eine Stelle an, siehst du Kurzinfos und den nächsten Parkplatz."
+  button: "Karte in der Web-App öffnen"           # -> the app's map
+  alt: "Screenshot der interaktiven Karte rund um Blankenburg mit braunen Markierungen für Stempelstellen und blauen P-Symbolen für Parkplätze. Stempelstelle 80 ist ausgewählt; unten zeigt die Infokarte „80 · Burgruine Regenstein“, den 0,4 km entfernten Parkplatz für 80, 81, 82 sowie die Buttons „Anmelden zum Stempeln“ und „Details öffnen“."
+
+account:               # what a free account adds
+  title: "Was ein kostenloses Konto zusätzlich kann"
+  intro: "Meldest du dich per E-Mail oder Google an, speichert die Web-App deinen Sammelfortschritt und zeigt Entfernungen ab deinem Standort."
+  items:
+    - {image: besuch.webp, title: "Besuche und Notizen festhalten", text: "Hake besuchte Stempelstellen mit Datum ab, schreib eigene Notizen dazu und speichere geplante Runden für später. Hinweise zu Sperrungen und Defekten stehen direkt an der Stelle.", alt: "Screenshot der Detailansicht für Stempel 1 „Eckertalsperre - Staumauer“ mit Foto der Staumauer, dem Status „Besucht“, dem eingetragenen Besuch am 1. Oktober 2026 und dem Abschnitt „Sperrungen & Defekte“ samt Hinweis, dass fehlende Meldungen keine Garantie für freie Wege sind."}
+    - {image: gruppe.webp, title: "Gemeinsam mit Freunden planen", text: "Vergleiche deinen Stempelstand mit Freunden und plane Runden für eure Gruppe, zum Beispiel gezielt zu Stempeln, die allen noch fehlen.", alt: "Screenshot der Tourenautomatik im Schritt „Für wen planst du?“. Ausgewählt ist „Mit Gruppe“ für die Wandergruppe „Du“ und „Tom“ (Gruppe 2) mit der Option „Fehlt allen“ für Stempel, die für alle in der Gruppe neu sind."}
+    - {image: abzeichen.webp, title: "Abzeichenalbum im Blick behalten", text: "Das Abzeichenalbum zählt deine unterschiedlichen Stempel und zeigt dir, wie viele noch bis zum nächsten Leistungsabzeichen fehlen.", alt: "Screenshot des Abzeichenalbums im Profil mit „3 von 12 freigeschaltet“. Als nächstes Ziel steht dort „Gold“ mit 16 von 24 benötigten regulären Stempelstellen und grünem Fortschrittsbalken; darunter sind die Medaillen für Bronze und Silber zu sehen."}
+  caption: "Diese drei Screenshots stammen aus der iPhone-Testversion und zeigen erfundene Beispieldaten."          # these three show demo data from the iPhone version
+
+faq:
+  title: "Häufige Fragen"
+  items:               # 5-6 entries; answer may contain Markdown links
+    - {q: "Kostet der Harzer Wanderbuddy etwas?", a: "Die Web-App und das Konto sind kostenlos."}
+    - {q: "Wie plane ich eine Tour mit mehreren Stempeln?", a: "Der Routenplaner in der App schlägt dir fertige Rundwege ab deinem Wunsch-Startpunkt vor. Wähl deinen Standort oder einen Parkplatz und den Wandertyp – zum Beispiel „Stempeljagd“ für bis zu zwei Stunden mit mindestens zwei Stempeln – und blättere durch die vorgeschlagenen Touren mit Strecke, Gehzeit und Höhenmetern."}
+    - {q: "Ist der Harzer Wanderbuddy die offizielle App der Harzer Wandernadel?", a: "Nein. Der Harzer Wanderbuddy ist ein unabhängiges Hobbyprojekt und steht in keiner Verbindung zur Harzer Wandernadel GmbH. Offizielle Informationen und Defektmeldungen veröffentlicht die [Harzer Wandernadel](https://www.harzer-wandernadel.de)."}
+    - {q: "Brauche ich ein Konto?", a: "Zum Stöbern und Planen nicht. Liste und Karte aller [222 regulären Stempelstellen](/overview), Parkplätze und die Tourenautomatik funktionieren ohne Anmeldung. Ein kostenloses Konto per E-Mail oder Google brauchst du, wenn du Touren speichern, Besuche und Notizen festhalten, mit Freunden planen, das Abzeichenalbum nutzen oder Entfernungen ab deinem Standort sehen willst."}
+    - {q: "Muss ich eine App installieren?", a: "Nein. Der Harzer Wanderbuddy läuft aktuell direkt im Browser unter app.harzer-wander-buddy.de. Im App Store und bei Google Play gibt es derzeit keine App."}
+    - {q: "Ersetzt die App das offizielle Stempelheft?", a: "Nein. Dein digitaler Stand ist nur deine persönliche Übersicht. Für die [Leistungsabzeichen](/badges) zählt ausschließlich das offizielle Stempelheft aus Papier, und die Abzeichen vergibt allein die Harzer Wandernadel. Der Harzer Wanderbuddy ist ein unabhängiges Hobbyprojekt und nicht mit der Harzer Wandernadel GmbH verbunden."}
+    - {q: "Wie verlässlich sind die Tourenvorschläge?", a: "Die angegebene Gehzeit gilt nur fürs Laufen, ohne Anfahrt und Pausen. Nicht an jedem Startpunkt gibt es mehrere Vorschläge. Gemeldete Sperrungen oder Defekte in der App sind keine Garantie dafür, dass Wege frei oder Stempelkästen intakt sind."}
+    - {q: "Was passiert mit meinen Daten und wo kann ich Fragen stellen?", a: "Alle Infos zu Konto, Standort und Datenverarbeitung stehen in der [Datenschutzerklärung der App](/policies/privacy-policy). Bei Fragen oder Fehlern erreichst du uns über die [Kontaktseite](/contact)."}
+
+closing:
+  title: "Bereit für die nächste Runde?"
+  text: "Öffne die Tourenautomatik im Browser, wähl deinen Startpunkt und schau dir an, welche Stempel heute zusammenpassen."
+  button: "Tourenautomatik starten"           # -> live app (planner)
+
+home:                  # block on the homepage below the stamp search, screenshot runde.webp
+  title: "Touren und Rundwege im Harz planen"            # H2
+  text: "Du willst mehrere Stempel auf einer Wanderung verbinden? Wähl in der Web-App deinen Parkplatz und deinen Wandertyp und hol dir passende Rundwege samt Rückweg."             # max 2 sentences
+  primary: "Jetzt Runde planen"          # button -> live app (planner)
+  secondary: "Mehr zur Web-App"        # link -> /app
+  image_alt: "Vorschau der Web-App mit der „Runde bei Barocke Gärten“ bei Blankenburg: grüne Rundroute über die Stempelstellen 76, 77 und 78 mit 7,0 km Strecke und 2 Stunden Gehzeit."
+
+stamp:                 # box on all 222 stamp articles; %n = stamp number
+  title: "HWN %n auf der Karte ansehen"            # e.g. mentions HWN %n
+  text: "In der Web-App findest du diese Stempelstelle samt Parkplätzen und Nachbarstempeln direkt auf der Karte. Von dort kannst du dir auch gleich eine Rundtour für den Tag vorschlagen lassen."             # max 2 sentences, must be true for every stamp
+  button: "HWN %n in der App öffnen"           # -> opens the app's map with exactly this stamp selected
+  secondary: "Was die Web-App kann"        # link -> /app
+  title_generic: "Stempelstelle in der Web-App ansehen"    # fallback without a number: button opens the app itself
+  button_generic: "Web-App öffnen"
+
+social:                # 1200x630 link preview image, sits beside a screenshot
+  headline: "Stempelrunden im Harz planen"         # max 40 chars
+  subline: "Alle 222 Stempelstellen und Rundwege direkt im Browser"          # max 60 chars

@@ -1,12 +1,14 @@
 ---
 layout: page
-title: 'Harzer Wandernadel: Alle 222 Stempelstellen'
+title: 'Harzer Wandernadel: Karte und alle 222 Stempelstellen'
 permalink: /overview
 comments: false
-description: 'Die 222 Stempelstellen der Harzer Wandernadel nach Nummer sortiert. Zu jeder Station findest du eine Wegbeschreibung, Anfahrt und weitere Stempel in der Nähe.'
+description: 'Karte und Liste aller 222 Stempelstellen der Harzer Wandernadel. Zu jeder Station findest du Lage, Anfahrt, Wegbeschreibung und Stempel in der Nähe.'
 ---
 
-In der Tabelle findest du alle 222 Stempelstellen der Harzer Wandernadel (HWN), nach Nummer sortiert. Klick auf einen Namen, um die Lage des Kastens und mögliche Zustiege nachzulesen. In der [interaktiven Karte](/preview/overview/) siehst du, welche Stempelstellen nah beieinanderliegen.
+Hier findest du alle 222 regulären Stempelstellen der Harzer Wandernadel – oben als interaktive Karte zum Laden, darunter als vollständige Tabelle nach Nummer mit Anfahrt und Wegbeschreibung zu jeder Station. Zusätzliche Themen- und Aktionsstempel stehen bei den [Sonderstempeln](/sonderstempel).
+
+{% include stamp-map.html %}
 
 [Zur Tabelle springen](#alle-222-hwn-stempelstellen-als-ubersichtstabelle)
 
@@ -253,6 +255,10 @@ In der Tabelle findest du alle 222 Stempelstellen der Harzer Wandernadel (HWN), 
 
 ## Häufige Fragen zur Harzer Wandernadel
 {: #faq-zur-harzer-wandernadel }
+
+### Gibt es eine Karte aller Stempelstellen der Harzer Wandernadel?
+
+Ja. Direkt oben auf dieser Seite kannst du die interaktive Karte mit allen 222 regulären Stempelstellen laden. Auch in der [App](/app) findest du die Karte samt Parkplätzen und Tourenvorschlägen. Eine Karte zum Ausdrucken als PDF bieten wir nicht an.
 
 ### Wie finde ich eine Stempelnummer?
 

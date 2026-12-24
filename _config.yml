@@ -12,6 +12,9 @@ include: ["_pages", ".well-known"]
 permalink: /:title/
 email: info@harzer-wander-buddy.de
 app_url: 'https://app.harzer-wander-buddy.de'
+# Guests plan their first round here without an account. The app root only opens
+# it on the first visit and shows the stamp list afterwards.
+app_plan_url: 'https://app.harzer-wander-buddy.de/app/rnweb/onboarding'
 app_privacy_url: 'https://www.harzer-wander-buddy.de/policies/privacy-policy'
 # Enable once the separate account deletion endpoint is live.
 app_account_deletion_url: ''

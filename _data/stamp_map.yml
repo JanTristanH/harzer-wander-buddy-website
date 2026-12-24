@@ -1,0 +1,6 @@
+# Public copy for the map on /overview (_includes/stamp-map.html).
+button: "Karte laden"      # loads the interactive map in place
+note: "Kartendaten werden erst nach dem Klick von OpenFreeMap oder OpenStreetMap geladen; dabei wird deine IP-Adresse übertragen ([Datenschutz](/privacy-policy))."        # one sentence: map tiles are loaded from OpenFreeMap/OpenStreetMap only after the click; Markdown link to /privacy-policy
+fullscreen: "Karte im Vollbild öffnen"  # link to /preview/overview/
+frame_title: "Interaktive Karte aller 222 Stempelstellen der Harzer Wandernadel" # accessible name of the map
+alt: "Vorschaubild einer Harz-Karte zwischen Osterode am Harz, Halberstadt, Nordhausen und Sangerhausen mit braunen nummerierten Markierungen für die 222 regulären Stempelstellen der Harzer Wandernadel."         # preview image
