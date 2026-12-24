@@ -71,6 +71,8 @@ jobs:
         run: bundle exec jekyll build --destination _site
       - name: Validate published special stamp image manifest
         run: python3 scripts/check-special-stamp-images.py --site _site
+      - name: Generate and verify 256px WebP stampbox variants
+        run: node scripts/generate-stampbox-variants.mjs --site _site
       - name: Build the actual Expo app with static data
         run: node scripts/build-static-website.mjs "$RUNNER_TEMP/expo-website"
         working-directory: .app-source
