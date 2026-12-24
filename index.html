@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Harzer Wandernadel – Stempelstellen und Wandertipps
-image: assets/images/BuddyWithMapNoBG.webp
+image: assets/images/app/social.png
 ---
 
 <!-- Posts Index
@@ -16,6 +16,8 @@ image: assets/images/BuddyWithMapNoBG.webp
         <button class="btn btn-primary" type="submit">Suchen</button>
     </form>
 </section>
+
+{% if paginator.page == 1 %}{% include app-home.html %}{% endif %}
 
 <div class="blog-grid-container">
     {% for post in paginator.posts %}

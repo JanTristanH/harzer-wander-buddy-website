@@ -57,6 +57,9 @@ def check(site):
         assert re.fullmatch(rf"/stempelstelle-{stamp['number']:03d}-.+/", link['href'])
         detail = Document(output_file(site, link['href']).read_text())
         assert urlsplit(detail.find('link', rel='canonical')[0]['href']).path == link['href']
+        app_links = [a['href'] for a in detail.find('a') if 'stampId=' in (a.get('href') or '')]
+        assert app_links == [f"https://app.harzer-wander-buddy.de/app/rnweb/map?stampId={stamp['id']}"] * 2, \
+            f"Article must open its own stamp in the app: {link['href']}"
         output_file(site, stamp['heroImageUrl'])
     entry = Document(output_file(site, frame['src']).read_text())
     scripts = [s['src'] for s in entry.find('script') if s.get('src')]

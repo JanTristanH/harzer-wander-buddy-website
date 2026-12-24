@@ -2,6 +2,8 @@
   url: /
 - label: Alle 222 Stempelstellen
   url: /overview
+- label: Web-App
+  url: /app
 - label: App öffnen
   url: https://app.harzer-wander-buddy.de
 - label: Leistungsabzeichen

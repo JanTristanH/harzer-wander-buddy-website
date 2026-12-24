@@ -1,17 +1,19 @@
 # Harzer Wanderbuddy
 
-> Deutschsprachiges Hobbyprojekt zur Harzer Wandernadel (HWN) mit 222 Stempelstellen, Wegbeschreibungen und Infos zu den Leistungsabzeichen.
+> Deutschsprachiges, unabhängiges Hobbyprojekt zur Harzer Wandernadel (HWN) mit 222 regulären Stempelstellen, Wegbeschreibungen, Infos zu den Leistungsabzeichen und einer Web-App zur Tourenplanung.
 
 ## Stempelstellen und Touren
 
 - [Alle 222 Stempelstellen](https://www.harzer-wander-buddy.de/overview): Tabelle nach Stempelnummer mit Links zu Lage, Anfahrt und Wanderwegen.
+- [Web-App im Überblick](https://www.harzer-wander-buddy.de/app): Vorstellung der Browser-App, Ablauf der Tourenplanung, Funktionsumfang mit und ohne Konto sowie häufige Fragen.
+- [Web-App direkt öffnen](https://app.harzer-wander-buddy.de): Läuft direkt im Browser (aktuell nicht im App Store oder bei Google Play). Ohne Konto: Liste und Karte aller 222 regulären Stempelstellen und Parkplätze sowie Rundweg-Vorschläge nach Startpunkt und Wandertyp. Mit kostenlosem Konto (E-Mail oder Google): Touren speichern, Besuche und Notizen festhalten, mit Freunden und Gruppen planen, Abzeichenalbum und Entfernungen ab dem eigenen Standort. Ersetzt nicht das offizielle Stempelheft aus Papier.
 - [Interaktive Karte und Liste](https://www.harzer-wander-buddy.de/preview/overview/): Web-Vorschau des Harzer Wanderbuddys.
 - [Leistungsabzeichen](https://www.harzer-wander-buddy.de/badges): Benötigte Stempel und Schutzgebühren.
-- [Web-App](https://app.harzer-wander-buddy.de): Tourenvorschläge, Karte und Sammelfortschritt.
 
 ## Weitere Informationen
 
 - [Über das Projekt](https://www.harzer-wander-buddy.de/about)
 - [Kontakt](https://www.harzer-wander-buddy.de/contact)
+- [Datenschutzerklärung der App](https://www.harzer-wander-buddy.de/policies/privacy-policy)
 - [Bildnachweise für Sonderstempel](https://www.harzer-wander-buddy.de/sonderstempel-bildnachweise/)
 - [Sitemap](https://www.harzer-wander-buddy.de/sitemap.xml)

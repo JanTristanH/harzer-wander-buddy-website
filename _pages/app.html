@@ -1,0 +1,92 @@
+---
+layout: default
+title: 'Harzer Wanderbuddy: Stempelrunden im Harz planen'
+description: 'Plane Rundwege zu den 222 Stempelstellen der Harzer Wandernadel direkt im Browser. Mit Karte, Parkplätzen und optionalem Konto für Besuche und Abzeichen.'
+permalink: /app
+comments: false
+image: assets/images/app/social.png
+---
+{% assign copy = site.data.app_landing %}
+<div class="app-landing">
+
+<section class="app-hero" aria-labelledby="app-title">
+  <div class="app-hero-text">
+    <h1 id="app-title">{{ copy.hero.title }}</h1>
+    <p class="app-lead">{{ copy.hero.lead }}</p>
+    <p class="app-actions">
+      <a class="app-btn" href="{{ site.app_plan_url }}">{{ copy.hero.primary }}</a>
+      <a class="app-textlink" href="#ablauf">{{ copy.hero.secondary }}</a>
+    </p>
+    <p class="app-note">{{ copy.hero.note }}</p>
+  </div>
+  <figure class="app-hero-shot">
+    <img class="app-phone" src="{{ '/assets/images/app/runde.webp' | relative_url }}" width="780" height="1688" fetchpriority="high" alt="{{ copy.hero.image_alt | escape }}">
+    <figcaption>{{ copy.hero.caption }}</figcaption>
+  </figure>
+</section>
+
+<section class="app-section" id="ablauf" aria-labelledby="ablauf-title">
+  <h2 id="ablauf-title">{{ copy.steps.title }}</h2>
+  {% if copy.steps.intro != "" %}<p class="app-intro">{{ copy.steps.intro }}</p>{% endif %}
+  <ol class="app-cards app-steps">
+    {% for item in copy.steps.items %}<li>{% include app-card.html item=item height=1688 %}</li>{% endfor %}
+  </ol>
+</section>
+
+<section class="app-section app-split" aria-labelledby="karte-title">
+  <div>
+    <h2 id="karte-title">{{ copy.map.title }}</h2>
+    <p>{{ copy.map.text }}</p>
+    <p class="app-actions"><a class="app-btn app-btn-quiet" href="{{ site.app_url }}/app/rnweb/map">{{ copy.map.button }}</a></p>
+  </div>
+  <img class="app-phone" src="{{ '/assets/images/app/karte.webp' | relative_url }}" width="780" height="1688" loading="lazy" alt="{{ copy.map.alt | escape }}">
+</section>
+
+<section class="app-section" aria-labelledby="konto-title">
+  <h2 id="konto-title">{{ copy.account.title }}</h2>
+  <p class="app-intro">{{ copy.account.intro }}</p>
+  <ul class="app-cards">
+    {% for item in copy.account.items %}<li>{% include app-card.html item=item height=1504 %}</li>{% endfor %}
+  </ul>
+  <p class="app-note">{{ copy.account.caption }}</p>
+</section>
+
+<section class="app-section app-faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">{{ copy.faq.title }}</h2>
+  {% for item in copy.faq.items %}
+  <details>
+    <summary>{{ item.q }}</summary>
+    {{ item.a | markdownify }}
+  </details>
+  {% endfor %}
+</section>
+
+<section class="app-section app-closing" aria-labelledby="start-title">
+  <img src="{{ '/assets/images/app/buddy.webp' | relative_url }}" width="640" height="480" loading="lazy" alt="">
+  <div>
+    <h2 id="start-title">{{ copy.closing.title }}</h2>
+    <p>{{ copy.closing.text }}</p>
+    <p class="app-actions"><a class="app-btn" href="{{ site.app_plan_url }}">{{ copy.closing.button }}</a></p>
+  </div>
+</section>
+
+<p class="app-legal">
+  <a href="{{ site.app_privacy_url }}">Datenschutzerklärung der App</a> · <a href="/policies/terms-of-service">Nutzungsbedingungen für die App</a> · <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
+  Kartendaten © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a>. Fotos in den Screenshots: <a href="https://commons.wikimedia.org/wiki/File:Burgruine_Regenstein.jpg">Burgruine Regenstein</a> von Thomas Binder, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Eckertalsperre_dam,_2009.jpg">Eckertalsperre</a> von KuNiii, gemeinfrei.
+</p>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Harzer Wanderbuddy",
+  "url": {{ site.app_url | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "applicationCategory": "TravelApplication",
+  "operatingSystem": "Web",
+  "browserRequirements": "JavaScript",
+  "inLanguage": "de",
+  "screenshot": {{ '/assets/images/app/runde.webp' | absolute_url | jsonify }}
+}
+</script>
