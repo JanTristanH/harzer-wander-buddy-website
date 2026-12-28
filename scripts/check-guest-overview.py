@@ -71,6 +71,9 @@ def check(site):
         assert Document(page.read_text()).find('meta', name='robots')[0]['content'] == 'noindex,follow'
     urls = [n.text for n in ET.parse(site / 'sitemap.xml').findall('.//{*}loc')]
     assert not any('/preview/' in u for u in urls)
+    for url in urls:
+        robots = Document(output_file(site, url).read_text()).find('meta', name='robots')
+        assert not any('noindex' in m.get('content', '') for m in robots), f'noindex page in sitemap: {url}'
     assert any(urlsplit(u).path == '/overview' for u in urls)
     overview = Document(output_file(site, '/overview').read_text())
     assert not any('noindex' in m.get('content', '') for m in overview.find('meta', name='robots'))

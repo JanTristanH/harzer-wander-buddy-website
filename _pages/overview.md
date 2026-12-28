@@ -25,6 +25,12 @@ Hier findest du alle 222 regulären Stempelstellen der Harzer Wandernadel – ob
 - [Mandolinenhütte (HWN 142)](/stempelstelle-142-mandolinenhuette/) oberhalb der Innerstetalsperre
 - [Altenauer Herzweg Mühlenberg (HWN 149)](/stempelstelle-149-altenauer-herzweg-muehlenberg/) mit ALTENAU-Schriftzug und Herzweg-Station
 
+## Ratgeber für deine Stempeltour
+
+- [Harzer Wandernadel für Anfänger](/harzer-wandernadel-anfaenger/): Wanderpass, erste Tour und der Weg zur Bronze-Nadel
+- [Harzer Wandernadel in zwei Stunden](/harzer-wandernadel-zwei-stunden/): eine kurze Stempeltour planen
+- [Harzer Wandernadel mit Kindern](/harzer-wandernadel-mit-kindern/): Bisongehege und Einhornhöhle
+
 ## Alle 222 Stempelstellen nach Nummer
 {: #alle-222-hwn-stempelstellen-als-ubersichtstabelle }
 

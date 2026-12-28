@@ -11,6 +11,12 @@
 - [Interaktive Karte und Liste](https://www.harzer-wander-buddy.de/preview/overview/): Web-Vorschau des Harzer Wanderbuddys.
 - [Leistungsabzeichen](https://www.harzer-wander-buddy.de/badges): Benötigte Stempel und Schutzgebühren.
 
+## Ratgeber
+
+- [Harzer Wandernadel für Anfänger](https://www.harzer-wander-buddy.de/harzer-wandernadel-anfaenger/): Wanderpass, erste Tour und acht Stempel bis zur Bronze-Nadel.
+- [Harzer Wandernadel in zwei Stunden](https://www.harzer-wander-buddy.de/harzer-wandernadel-zwei-stunden/): Kurze Stempeltour mit Rückweg und Pausen planen.
+- [Harzer Wandernadel mit Kindern](https://www.harzer-wander-buddy.de/harzer-wandernadel-mit-kindern/): Bisongehege (HWN 86) und Einhornhöhle (HWN 101).
+
 ## Weitere Informationen
 
 - [Über das Projekt](https://www.harzer-wander-buddy.de/about)
