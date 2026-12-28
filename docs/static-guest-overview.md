@@ -27,14 +27,6 @@ fest. Regulär wird `main` verwendet, damit öffentliche Website und freigegeben
 Webapp denselben UI-Stand verwenden. Jeder Build löst den aktuellen Commit
 auf und verwendet genau diesen Commit für UI und CAP-Daten.
 
-Für die erste Einführung verweist `bootstrapPullRequest: 90` auf den
-App-PR mit dem neuen Buildprofil. Solange er offen ist, wird sein Head geprüft.
-Nach dem Merge nach `develop` wird vorübergehend dessen Merge-Commit verwendet,
-bis dieser über Gitflow auch in `main` angekommen ist. Danach folgt die
-Website automatisch wieder `main`. Ein ohne Merge geschlossener Bootstrap-PR
-bricht den Build ab; es gibt keinen stillen Rückfall auf einen inkompatiblen
-Stand. Nach dem ersten Release kann das Bootstrap-Feld entfernt werden.
-
 Die CI läuft bei Website-Änderungen, manuell und planmäßig alle 12 Stunden
 (00:23 und 12:23 UTC). Der Zeitplan wird nach dem Merge auf `main` aktiv. Bei
 geplanten Läufen vergleicht sie App-Commit, Website-Commit und UTC-Datum mit

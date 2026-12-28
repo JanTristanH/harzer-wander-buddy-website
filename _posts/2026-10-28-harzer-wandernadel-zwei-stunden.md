@@ -5,7 +5,7 @@ author: buddy
 categories: [ Ratgeber ]
 permalink: /harzer-wandernadel-zwei-stunden/
 description: "Nur zwei Stunden Zeit? So planst du eine kurze HWN-Stempeltour mit passendem Startpunkt, realistischem Rückweg und ausreichend Pausen."
-last_modified_at: 2026-10-28
+last_modified_at: 2026-12-28
 comments: false
 ---
 
@@ -49,7 +49,9 @@ Passt die Tour knapp in dein Zeitfenster, wähle ein näher gelegenes Ziel. Eine
 
 #### Wie hilft dir Harzer Wanderbuddy?
 
-Nutze unsere [Stempelübersicht]({{ '/overview' | relative_url }}) und die verlinkten Ortsbeiträge, um mögliche Ziele und Startpunkte einzugrenzen. Informationen zum Harzer Wanderbuddy und zur zeitbasierten Tourenplanung findest du auf unserer [App-Informationsseite]({{ '/app-waitlist' | relative_url }}). Beachte dort den jeweils aktuellen Verfügbarkeitsstand.
+In der kostenlosen Web-App gibst du Startpunkt und Wandertyp an und bekommst Vorschläge für Rundwege. Ein Konto brauchst du dafür nicht. Was die App kann, steht auf der [App-Seite]({{ '/app' | relative_url }}). Prüfe den Vorschlag vor dem Start trotzdem auf Sperrungen und rechne deine Pausen dazu.
+
+Möchtest du lieber selbst planen, findest du mögliche Ziele und Startpunkte in der [Stempelübersicht]({{ '/overview' | relative_url }}) und den verlinkten Ortsbeiträgen.
 
 #### Weiterführende Informationen
 

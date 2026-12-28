@@ -15,7 +15,7 @@ HWN 99 steht dauerhaft an der **lebensgroßen Harzer Holzdampflok auf dem Galgen
 
 Für die Planung gelten die korrigierten Zielkoordinaten **51.557190, 10.825630**. Sie bezeichnen den Stempelkasten an der Holzlok, nicht einen Parkplatz. Wer Navigation und Wegweiser abgleicht, erkennt die neue Lage südlich von Neustadt am Südharzer Dampflok Steig.
 
-#### Wahrzeichen des Dampflok Steigs
+## Wahrzeichen des Dampflok Steigs
 
 Der Südharzer Dampflok Steig ist knapp 42 Kilometer lang und überwindet auf seiner Gesamtroute nach Angaben der Harzer Wandernadel gut 2.000 Höhenmeter. Er verbindet Landschaft und Bahngeschichte im Naturpark Südharz. Die Etappe von Neustadt Richtung Nordhausen verläuft stärker durch offene Flächen als andere Abschnitte und führt an der großen Holzlok sowie einer mehr als 600 Jahre alten Eiche vorbei.
 
@@ -23,13 +23,13 @@ Die Skulptur dient als unmissverständlicher Rast- und Orientierungspunkt. Von i
 
 Die Dampflok ist eine moderne Holzskulptur und kein historisches Schienenfahrzeug. Sie steht bewusst als Wegzeichen für den Themenweg. Holz arbeitet unter Sonne und Niederschlag; Absperrungen oder Reparaturen am Objekt werden respektiert, und zum Fotografieren wird nicht auf empfindliche Bauteile geklettert.
 
-#### Zustieg aus Neustadt
+## Zustieg aus Neustadt
 
 Von Neustadt folgt man den **roten Wegzeichen mit weißer Dampflok** bergauf zum Galgenberg. Als Start eignen sich reguläre Parkmöglichkeiten oder die Tourist-Information im Ort. Der Zugang verläuft über Wanderwege und offene Fluren. Feldzufahrten werden nicht zu Parkplätzen umfunktioniert.
 
 Nach Regen können Gras- und Erdwege weich sein; im Hochsommer sind Sonnenschutz und ausreichend Wasser entscheidend. Bei Gewitter meidet man die offene Höhe. Eine Offline-Karte verhindert, dass veraltete Standortdaten der früheren HWN 99 die Route überschreiben.
 
-#### Längere Touren und Versorgung
+## Längere Touren und Versorgung
 
 Wer dem Dampflok Steig weiter folgt, kann eine ausgedehnte Streckentour Richtung Nordhausen planen. Dafür müssen Rückfahrt und Kondition zur Gesamtlänge passen. Näher liegt die Kombination mit der Ruine Hohnstein; auch Ebersburg und Glockensteine sind mögliche Ziele einer deutlich größeren Südharzrunde.
 
@@ -37,25 +37,20 @@ Die Markierung des Fernwegs unterstützt die Orientierung, ersetzt aber keine Et
 
 Direkt an der Holzlok gibt es keine verlässlich geöffnete Einkehr oder Wasserstelle. Neustadt ist der beste Ort für Versorgung vor dem Anstieg. Der Stempel ist frei zugänglich, dennoch wird vor dem Start die aktuelle Defektseite geprüft: Sie ist die maßgebliche Quelle für weitere Standort- oder Wegänderungen.
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Ruine Hohnstein“ (HWN 98)**](/stempelstelle-098-ruine-hohnstein/)
 - [**„Ebersburg“ (HWN 100)**](/stempelstelle-100-ebersburg/)
 - [**„Glockensteine“ (HWN 198)**](/stempelstelle-198-glockensteine/)
 - [**„Neustädter Talsperre“ (HWN 218)**](/stempelstelle-218-neustaedter-talsperre/)
 
-#### Anfahrt zur Stempelstelle
+## Anfahrt zur Stempelstelle
 
-Die Zielkoordinaten führen zum Stempelkasten, nicht automatisch zu einem legalen Parkplatz. Über diesen [📍 Google-Maps-Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.557190%2C%2010.825630) lässt sich HWN 99 öffnen.
+[HWN 99 in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.557190%2C%2010.825630). Wähle für die Anfahrt einen ausgewiesenen Parkplatz.
 
-<div class="android-only">
-  Auf einem Smartphone kann auch der
-  <a href="geo:51.557190,10.825630">🗺️ Geo-Link</a>
-  in einer Karten-App geöffnet werden.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.557190,10.825630">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Quellen und weiterführende Informationen
+## Quellen und weiterführende Informationen
 
 - [Harzer Wandernadel: offizielle Seite zum neuen Standort HWN 99](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-99-harzer-holzdampflok/)
 - [Harzer Wandernadel: dauerhafte Verlegung von HWN 99](https://www.harzer-wandernadel.de/defektmeldungen/)

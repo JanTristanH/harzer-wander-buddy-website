@@ -15,7 +15,7 @@ Der **Goedeckenplatz (HWN 153)** ist eine Waldwegkreuzung unterhalb der Koboldst
 
 _Zuletzt geprüft: 30. Juli 2026. HWN 153 wird auf der aktuell geöffneten Defektseite der Harzer Wandernadel nicht als defekt geführt._
 
-#### HWN 153 kurz und knapp
+## HWN 153 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -26,45 +26,40 @@ _Zuletzt geprüft: 30. Juli 2026. HWN 153 wird auf der aktuell geöffneten Defek
 | Große Runde | etwa 20 km über HWN 150 und HWN 152 |
 | Koordinaten | 51.688389, 10.472040 |
 
-#### Kurzer Zustieg vom Sieberberg
+## Kurzer Zustieg vom Sieberberg
 
 Die Harzer Wandernadel empfiehlt den **Parkplatz Sieberberg** an der Verbindung zwischen Silberhütte und Sieber. Von dort sind es ungefähr 2,5 Kilometer bis zum Goedeckenplatz. Der Weg verläuft im Bergwald und ist für eine Hin-und-zurück-Tour überschaubar, überwindet aber dennoch Höhenmeter.
 
 Alternativen führen aus Bad Lauterberg über das Luttertal, aus Sieber über den Gropenbornskopf oder aus Sankt Andreasberg über Silberhütte und Sieberberg. Diese Varianten unterscheiden sich deutlich in Länge und Steigung. Nutze aktuelle markierte Wege und speichere die Route offline.
 
-#### Übergang zum Großen Knollen
+## Übergang zum Großen Knollen
 
 Direkt beim Stempelkasten beginnt die Verbindung über den Rücken der **Aschentalshalbe** und den Sieberpass zum Großen Knollen. Die Aschentalshalbe erreicht etwa 685 Meter. Der offizielle Text beschreibt einen langen Abschnitt durch Fichtenwald, aber auch offene Ausblicke vom Rücken. Nach dem Abstieg zum Sieberpass steigt der Weg erneut bis zum 687 Meter hohen Gipfel an.
 
 Eine komplette Runde führt über **Großer Knollen (HWN 150)**, **Knollenkreuz (HWN 152)** und das Tal der Krummen Lutter zurück zum Sieberberg. Die Harzer Wandernadel nennt dafür ungefähr 20 Kilometer. Das ist eine Tagestour: Höhenmeter, Pausen und mögliche Schlechtwetterreserve gehören in die Zeitplanung.
 
-#### Landschaft und Schutz
+## Landschaft und Schutz
 
 Südlich von Sankt Andreasberg schließen sich Bergwiesen und das Siebertal an. Das Naturschutzgebiet Siebertal umfasst naturnahe Bachabschnitte, Wiesen und Wälder. Bleibe auf den Wegen, störe keine Tiere und betrete Wiesen nicht quer. Forstarbeiten oder Schutzmaßnahmen können lokal zu Umleitungen führen.
 
 Der Stempelplatz besitzt keine verlässliche Bewirtung. Wasser, Essen und wetterfeste Kleidung musst du selbst mitbringen. Auf der langen Knollenrunde ist die Baude am Gipfel eine mögliche, aber nicht garantierte Einkehr; ihre Öffnungszeiten prüfst du separat.
 
-#### Wetter und Orientierung
+## Wetter und Orientierung
 
 Nach Regen sind Waldwege weich und Wurzeln rutschig. Im Winter können Schnee, Eis und früher Sonnenuntergang aus der großen Runde eine riskante Unternehmung machen. Kehre bei aufziehendem Gewitter oder Sturm rechtzeitig um. Der Goedeckenplatz eignet sich auch als kürzeres Ziel, wenn die Bedingungen den Gipfelweg nicht zulassen.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.688389%2C%2010.472040) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.688389%2C%2010.472040).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.688389,10.472040">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.688389,10.472040">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Großer Knollen“ (HWN 150)**](/stempelstelle-150-grosser-knollen/)
 - [**„Knollenkreuz“ (HWN 152)**](/stempelstelle-152-knollenkreuz/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 153 / Goedeckenplatz](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-153-goedeckenplatz-2/)
 - [Stadt Herzberg: Wandern rund um Sieber und Großen Knollen](https://www.herzberg.de/portal/seiten/wirtschaftsstandort-herzberg-am-harz-900000073-25580.html)

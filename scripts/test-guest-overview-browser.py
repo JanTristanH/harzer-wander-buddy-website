@@ -49,6 +49,8 @@ def run(site, executable, screenshots):
                 if parts.hostname == 'tiles.openfreemap.org':
                     return route.fulfill(content_type='application/json', body=json.dumps({
                         'version': 8, 'sources': {}, 'layers': [{'id': 'background', 'type': 'background', 'paint': {'background-color': '#e6e7dd'}}]}))
+                if parts.hostname == 'tile.openstreetmap.org':
+                    return route.abort()
                 route.continue_()
 
             context.route('**/*', network)
@@ -59,7 +61,9 @@ def run(site, executable, screenshots):
             app = page.frame_locator('.app-frame')
             search = app.get_by_placeholder('Suche nach Nummer oder Ort')
             expect(search).to_be_visible(timeout=30000)
-            expect(app.get_by_text('222 gesamt', exact=True)).to_be_visible()
+            # Die App zeigt Gästen keine Gesamtzahl mehr im Kopf (früher "222 gesamt");
+            # die Anzahl der Stempelstellen prüft unten der No-JavaScript-Fallback.
+            expect(app.get_by_text('Harz entdecken', exact=True)).to_be_visible()
             expect(app.get_by_text('Stempelstellen', exact=True)).to_be_visible()
             def check_shell():
                 # Neither wheel gestures nor programmatic scrolling may reveal
@@ -92,7 +96,7 @@ def run(site, executable, screenshots):
             app.get_by_text('Karte', exact=True).click()
             expect(app.locator('.leaflet-container')).to_be_visible(timeout=30000)
             expect(app.locator('.leaflet-marker-icon').first).to_be_visible(timeout=30000)
-            expect(app.get_by_placeholder('Suche Stempel oder Parkplatz')).to_be_visible()
+            expect(app.get_by_placeholder('Stempel oder Parkplatz suchen')).to_be_visible()
             check_shell()
             if screenshots:
                 page.screenshot(path=str(screenshots / 'mobile-map.png'))
@@ -100,16 +104,28 @@ def run(site, executable, screenshots):
             check_shell()
             if screenshots:
                 page.screenshot(path=str(screenshots / 'desktop-map.png'))
-            app.get_by_text('Liste', exact=True).click()
+            app.get_by_role('tab', name='Stempel', exact=True).click()
             expect(search).to_be_visible()
             # Canonical detail navigation must leave the frame for the article.
             search.fill('Brockenhaus')
             app.get_by_text(re.compile(r'9.*Brockenhaus')).click()
             page.wait_for_url('**/stempelstelle-009-brockenhaus/')
             page.goto(url)
-            app.get_by_text('Dein Fortschritt', exact=True).click()
+            app.get_by_text('Dein digitaler Stempelpass', exact=True).click()
             # Catch the navigation before a real authenticated server is contacted.
             page.wait_for_url('https://app.harzer-wander-buddy.de/app/rnweb/login', wait_until='commit')
+            assert not forbidden, forbidden
+            # /overview loads the same map in place, and only after a click.
+            before = len(requests)
+            page.goto(origin + '/overview')
+            expect(page.locator('[data-map-src]')).to_be_visible()
+            page.wait_for_timeout(1000)
+            assert not any('/preview/overview/app/' in u or 'openfreemap' in u or 'openstreetmap' in u for u in requests[before:])
+            page.locator('[data-map-src]').click()
+            embedded = page.frame_locator('.stamp-map iframe')
+            expect(embedded.locator('.leaflet-marker-icon').first).to_be_visible(timeout=30000)
+            if screenshots:
+                page.screenshot(path=str(screenshots / 'overview-map.png'))
             assert not forbidden, forbidden
             assert sum('public-catalogue.json' in target for target in requests) >= 1
             assert not errors, errors

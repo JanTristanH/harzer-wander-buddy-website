@@ -13,7 +13,7 @@ imageSource: '📷 [Steinerne Renne2](https://commons.wikimedia.org/wiki/File:St
 
 Die **Steinerne Renne** ist ein etwa **2,5 Kilometer langer**, als Naturdenkmal ausgewiesener Talabschnitt der Holtemme südwestlich von Hasserode. Zwischen Granitblöcken bilden sich Stromschnellen und kleine Wasserfälle. Oberhalb der Schlucht steht auf rund **520 Metern Höhe** das Gasthaus Steinerne Renne; der Stempelkasten **HWN 28** befindet sich im Eingangsbereich.
 
-#### Drei Wege mit unterschiedlichem Anspruch
+## Drei Wege mit unterschiedlichem Anspruch
 
 Wernigerode Tourismus beschreibt ab dem **Floßplatz** beziehungsweise dem Bereich Bahnhof Steinerne Renne mehrere Varianten:
 
@@ -23,38 +23,33 @@ Wernigerode Tourismus beschreibt ab dem **Floßplatz** beziehungsweise dem Berei
 
 Die Werte beziehen sich auf die dort beschriebenen Wegabschnitte. Dein gesamter Hin- und Rückweg wird je nach Parkplatz, Haltestelle und Rundweg länger.
 
-#### Anreise ohne Auto
+## Anreise ohne Auto
 
 Der Bahnhof **Steinerne Renne** liegt an der Harzquerbahn und macht die Tour gut mit einem Bahnausflug kombinierbar. Fahrpläne wechseln saisonal und einzelne Züge halten nicht zwingend gleich häufig; prüfe Hin- und Rückfahrt direkt bei der HSB. Alternativ erschließen Wernigeröder Stadtbusse den Floßplatz.
 
 Mit dem Auto nutzt du nur ausgewiesene Parkmöglichkeiten im unteren Talbereich. Das Gasthaus selbst ist kein allgemeines Pkw-Ausflugsziel.
 
-#### Einkehr und Öffnungszeiten
+## Einkehr und Öffnungszeiten
 
 Der Betreiber nennt für 2026 **Mittwoch bis Sonntag von 10 bis 16 Uhr** sowie Montag und Dienstag als Ruhetage. Diese Zeiten können sich durch Saison, Betriebsferien oder Wetter ändern. Prüfe sie am Tourtag auf der Betreiberseite. Der Stempelbesuch sollte nie von einer unangekündigten Bewirtung abhängig geplant werden; nimm Wasser und einen Snack mit.
 
-#### Kombinationen für eine längere Runde
+## Kombinationen für eine längere Runde
 
 Oberhalb der Renne kannst du zur [**Mönchsbuche (HWN 26)**](/stempelstelle-026-moenchsbuche/) oder zum [**Ottofelsen (HWN 27)**](/stempelstelle-027-ottofelsen/) weitergehen. Der Ottofelsen besitzt steile Eisenleitern; seine Besteigung ist bei Nässe und Eis nicht ratsam. Wer beide Stempel ergänzt, plant eine deutlich längere Tour und prüft den aktuellen Wegzustand.
 
-#### Standort
+## Standort
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.80494%2C%2010.69977) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.80494%2C%2010.69977).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.80494,10.69977">🗺️ Link</a> 
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.80494,10.69977">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Ottofelsen“ (HWN 27)**](/stempelstelle-027-ottofelsen/)
 - [**„Mönchsbuche“ (HWN 26)**](/stempelstelle-026-moenchsbuche/)
 - [**„Plessenburg“ (HWN 7)**](/stempelstelle-007-gasthaus-plessenburg/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 28 / Gasthaus Steinerne Renne](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-28-gasthaus-steinerne-renne/)
 - [Wernigerode Tourismus: drei Wegvarianten zur Steinernen Renne](https://www.wernigerode-tourismus.de/zeitzubleiben-in-wernigerode-und-schierke/wandern-in-wernigerode/All/offset%3A8/)

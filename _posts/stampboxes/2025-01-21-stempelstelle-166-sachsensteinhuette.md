@@ -13,17 +13,17 @@ imageSource: '📷 [Sachsensteinhütte](https://commons.wikimedia.org/wiki/File:
 
 Die Sachsensteinhütte (Stempelstelle 166) liegt auf dem markanten Gipsmassiv des Sachsensteins zwischen Neuhof und Bad Sachsa. Von hier bietet sich ein beeindruckender Blick auf Bad Sachsa und das umliegende Karstgebiet. 
 
-#### Historische Bedeutung des Sachsensteins
+## Historische Bedeutung des Sachsensteins
 
 Der Sachsenstein war Schauplatz von Auseinandersetzungen zwischen Franken und Sachsen im 6. Jahrhundert. Die siegreichen Sachsen errichteten hier eine Wallburg. Im Jahr 1065 ließ König Heinrich IV. eine Burg errichten, die jedoch 1074 zerstört wurde. Reste dieser Anlagen sind noch vorhanden. 
 
-#### Wanderwege zur Sachsensteinhütte
+## Wanderwege zur Sachsensteinhütte
 
 - **Startpunkt Neuhof**: Gut ausgeschilderter Weg führt zum Sachsenstein und weiter zum historischen Gipsbrennofen (Stempelstelle 192). 
 
 - **Rundweg ab Branderode**: Wanderung zur Burgruine Sachsenstein und zur Sachsensteinhütte. 
 
-#### Tourenplanung und Wegcharakter
+## Tourenplanung und Wegcharakter
 
 Der Stempelkasten steht an der Schutzhütte auf dem Sachsenstein, laut GPS-Verzeichnis auf etwa **325 Metern Höhe**. Für die übersichtlichste Tour empfiehlt sich Neuhof: Von dort führen markierte Wege durch die offene Südharzer Karstlandschaft zum Höhenzug. Wer mehr als einen kurzen Hin-und-Rückweg gehen möchte, verbindet HWN 166 mit dem Kranichteich-Lehrpfad und dem [historischen Gipsbrennofen HWN 192](/stempelstelle-192-historischer-gipsbrennofen/). Damit entsteht eine abwechslungsreiche Runde aus Teichen, Wiesen, Gipskarst und Burggeschichte.
 
@@ -31,30 +31,25 @@ Die letzten Abschnitte sind Wald- und Naturwege. Wurzeln, loses Gestein und nach
 
 Die Tour funktioniert vom Frühjahr bis in den Herbst besonders gut. Im Winter oder nach längerem Regen können Karstboden, Laub und schattige Passagen rutschig sein. Auch kurzfristige Forstarbeiten oder Naturschutzmaßnahmen sind möglich; Hinweise und Absperrungen vor Ort haben Vorrang. Für Familien ist der Zugang ab Neuhof geeignet, wenn Kinder auf den schmaleren Abschnitten sicher laufen und an den Klippen beaufsichtigt werden.
 
-#### Was sich sinnvoll verbinden lässt
+## Was sich sinnvoll verbinden lässt
 
 HWN 166 und HWN 192 liegen beide am Karstwanderweg und passen deshalb inhaltlich wie logistisch zusammen. Für eine längere Tour kann außerdem das Kloster Walkenried einbezogen werden; dessen Kulturgeschichte erklärt, warum Teichwirtschaft, Landwirtschaft und Rohstoffnutzung die Umgebung über Jahrhunderte geprägt haben. Die Öffnungszeiten von Museen und Gastronomie sollten unabhängig von der Wanderung aktuell geprüft werden.
 
-#### Vor dem Start
+## Vor dem Start
 
 Der Navigationslink führt direkt zum Stempelkasten und nicht zu einem Parkplatz. Wer mit dem Auto kommt, wählt eine ausgewiesene Fläche in Neuhof und folgt von dort der örtlichen Wanderbeschilderung. Straßenränder, landwirtschaftliche Zufahrten und Rettungswege bleiben frei. Für die kombinierte Runde empfiehlt sich eine Karte, auf der Sachsenstein, Kranichteiche und Gipsbrennofen gemeinsam sichtbar sind. So lässt sich der Rückweg auch dann sicher finden, wenn an einer Kreuzung ein Wegweiser fehlt. Nach der Tour können verschmutzte Schuhe am Karstboden normal sein; ein zweites Paar fürs Auto ist praktisch.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.580730%2C%2010.583852) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.580730%2C%2010.583852).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.580730,10.583852">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.580730,10.583852">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Historischer Gipsbrennofen“ (HWN 192)**](/stempelstelle-192-historischer-gipsbrennofen/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 166](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-166-sachsensteinhuette/)
 - [Harzer Wandernadel: Karstwanderweg mit Koordinaten](https://www.harzer-wandernadel.de/stempelstellen/karstwanderweg/)

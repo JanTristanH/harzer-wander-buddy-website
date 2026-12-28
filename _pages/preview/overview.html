@@ -1,7 +1,7 @@
 ---
 layout: static-app-shell
 title: 'Harzer Wandernadel: Stempelstellen als Karte und Liste – Vorschau'
-description: 'Entdecke die 222 Stempelstellen der Harzer Wandernadel als Karte und Liste, mit Suche und Links zu den ausführlichen Stempelstellen-Seiten.'
+description: 'Karte und Liste der 222 Stempelstellen der Harzer Wandernadel mit Suche und Links zu den Wegbeschreibungen.'
 permalink: /preview/overview/
 robots: noindex,follow
 sitemap: false
@@ -9,8 +9,8 @@ comments: false
 ---
 
 <h1>Alle Stempelstellen der Harzer Wandernadel</h1>
-<p>Für die interaktive Karte und Liste aktiviere bitte JavaScript. Hier findest du alle 222 Stempelstellen mit ausführlichen Wanderinfos unter ihren bisherigen Adressen.</p>
-<p>Vorschau · <a href="{{ '/overview' | relative_url }}">Zur bisherigen Übersicht</a></p>
+<p>Für die interaktive Karte und Liste brauchst du JavaScript. Die Wegbeschreibungen zu allen 222 Stempelstellen kannst du auch hier öffnen.</p>
+<p><a href="{{ '/overview' | relative_url }}">Zur Stempelstellentabelle</a></p>
 <ol>
 {% for stamp in site.data.guest_stamps.stamps %}
   {% assign padded_number = stamp.number | prepend: '000' | slice: -3, 3 %}

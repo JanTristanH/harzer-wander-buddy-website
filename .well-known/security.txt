@@ -1,0 +1,4 @@
+Contact: mailto:info@harzer-wander-buddy.de
+Expires: 2027-12-18T00:00:00.000Z
+Preferred-Languages: de, en
+Canonical: https://www.harzer-wander-buddy.de/.well-known/security.txt
