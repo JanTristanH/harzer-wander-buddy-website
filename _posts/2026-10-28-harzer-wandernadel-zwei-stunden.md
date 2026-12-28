@@ -6,6 +6,10 @@ categories: [ Ratgeber ]
 permalink: /harzer-wandernadel-zwei-stunden/
 description: "Nur zwei Stunden Zeit? So planst du eine kurze HWN-Stempeltour mit passendem Startpunkt, realistischem Rückweg und ausreichend Pausen."
 last_modified_at: 2026-12-28
+image: assets/images/stampboxes/78-barocke-gaerten.jpg
+image_alt: "Barocker Schlossgarten in Blankenburg mit Blumenbeet, Treppe und alter Stadtmauer"
+imageshadow: true
+imageSource: '📷 [Blankenburg (Harz), Schlossgarten, Blick zur Stadtmauer](https://commons.wikimedia.org/wiki/File:Blankenburg_(Harz),_Schlossgarten,_Blick_zur_Stadtmauer.jpg) von <a href="//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1" class="new" title="User:Dguendel (page does not exist)">Dguendel</a> unter Lizenz [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)'
 comments: false
 ---
 
