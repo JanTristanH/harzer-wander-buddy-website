@@ -13,18 +13,18 @@ imageSource: '📷 [HWN214 Reesbergdoline](https://commons.wikimedia.org/wiki/Fi
 
 Die Reesbergdoline liegt zwischen der NaturErlebnisHöhle Heimkehle bei Uftrungen und dem 325 Meter hohen Reesberg im Alten Stolberg. Mit rund 22 Metern Tiefe ist sie ein eindrucksvoller Einblick in den aktiven Gipskarst. Der Stempelweg verbindet oberirdische Lösungsformen mit einem der bekanntesten Höhlensysteme des Südharzes.
 
-#### Karsthöhle Heimkehle
+## Karsthöhle Heimkehle
 
 An der Grenze zwischen wasserstauendem Sandstein und löslichem Zechsteingips tritt Quellwasser aus. Es ist noch nicht mit Gips gesättigt und kann deshalb besonders viel Gestein lösen. Im Frühjahr begleitet häufig Bärlauch den Weg; im trockenen Sommer versiegen manche Quellen. Eine Färbeuntersuchung zeigte eine unterirdische Verbindung zum Heimensee in der Höhle, wobei das Wasser für die kurze Strecke überraschend lange benötigte.
 
 Die Heimkehle wurde bereits im Mittelalter erwähnt und liegt im Grenzraum von Sachsen-Anhalt und Thüringen. Nach umfassender Neugestaltung öffnete sie 2025 als NaturErlebnisHöhle wieder. Sie wird nur im Rahmen einer Führung betreten.
 
-#### Wanderwege zur Reesbergdoline
+## Wanderwege zur Reesbergdoline
 
 - **Parkplatz Heimkehle:** Vom offiziellen Besucherparkplatz folgt man dem Karstwanderweg zur Doline. So lässt sich die Wanderung mit Informationszentrum oder gebuchter Höhlenführung verbinden.
 - **Alter Stolberg:** Längere Runden führen durch den intensiv verkarsteten Laubwald. Wege und Sperrungen werden aktuell geprüft, da Erdfälle und Forstarbeiten Umleitungen nötig machen können.
 
-#### Doline und Höhle sicher besuchen
+## Doline und Höhle sicher besuchen
 
 Am Rand der Reesbergdoline besteht Absturzgefahr. Man bleibt hinter Geländern und auf markierten Wegen. Ein Einstieg in die Senke, das Werfen von Steinen oder das Graben an Quellaustritten beschädigt den Naturraum und kann andere gefährden. Bärlauch und andere Pflanzen werden im Schutzgebiet nicht gesammelt.
 
@@ -38,24 +38,19 @@ Am Übergang von Sandstein zu Gips verändert sich auch die Vegetation. Feuchte 
 
 Die Verbindung zur Heimkehle macht deutlich, dass oberirdische Entfernung wenig über unterirdische Fließzeit aussagt. Wasser bewegt sich durch ein verzweigtes System aus Klüften, Hohlräumen und engen Lösungswegen. Genau diese Unsichtbarkeit ist ein Grund, an Dolinenrändern besonders vorsichtig zu bleiben.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.497780%2C10.947773) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.497780%2C10.947773).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.497780,10.947773">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.497780,10.947773">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Glockensteine“ (HWN 198)**](/stempelstelle-198-glockensteine/)
 - [**„Schöne Aussicht Hainrode“ (HWN 210)**](/stempelstelle-210-schoene-aussicht-hainrode/)
 - [**„Queste“ (HWN 212)**](/stempelstelle-212-an-der-queste/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 214](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-214-reesbergdoline/)
 - [Gemeinde Südharz: NaturErlebnisHöhle Heimkehle](https://gemeinde-suedharz.de/schauhoehle-heimkehle/)

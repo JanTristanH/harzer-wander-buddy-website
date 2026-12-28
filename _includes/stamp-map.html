@@ -1,0 +1,21 @@
+{% assign copy = site.data.stamp_map %}
+<div class="stamp-map" id="stamp-map">
+  <img src="{{ '/assets/images/app/stempelkarte.webp' | relative_url }}" width="1400" height="615" alt="{{ copy.alt | escape }}">
+  <a class="app-btn" href="{{ '/preview/overview/' | relative_url }}" data-map-src="{{ '/preview/overview/app/map' | relative_url }}" data-map-title="{{ copy.frame_title | escape }}">{{ copy.button }}</a>
+</div>
+<div class="stamp-map-note">{{ copy.note | markdownify }}<a href="{{ '/preview/overview/' | relative_url }}">{{ copy.fullscreen }}</a> · Karte © <a href="https://openfreemap.org">OpenFreeMap</a>, <a href="https://www.openmaptiles.org/">OpenMapTiles</a>, <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a></div>
+<script>
+/* Map services are contacted only after the click. Without JavaScript the link opens the full map page. */
+document.querySelector('[data-map-src]').addEventListener('click', function (event) {
+  if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+  event.preventDefault();
+  var frame = document.createElement('iframe');
+  frame.src = this.dataset.mapSrc;
+  frame.title = this.dataset.mapTitle;
+  frame.allow = "geolocation 'self'";
+  var box = document.getElementById('stamp-map');
+  box.classList.add('is-open');
+  box.replaceChildren(frame);
+  frame.focus();
+});
+</script>

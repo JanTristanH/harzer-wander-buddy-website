@@ -15,7 +15,7 @@ Das **Große Wehr (HWN 146)** liegt zwischen Stieglitzeck und Sperberhaier Dammh
 
 **Wichtiger Wegehinweis, geprüft am 30. Juli 2026:** Die offizielle HWN-Seite bezeichnet den steilen Weg von Stieglitzeck über Hammersteinklippe und Sösebachtal wegen umgestürzter Bäume derzeit als **nicht begehbar**. Nutze diese vermeintliche Abkürzung nicht. Der Grabenweg ab Sperberhaier Dammhaus ist der empfohlene Ausgangspunkt; prüfe die Meldung unmittelbar vor der Tour erneut.
 
-#### HWN 146 kurz und knapp
+## HWN 146 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -26,41 +26,36 @@ Das **Große Wehr (HWN 146)** liegt zwischen Stieglitzeck und Sperberhaier Dammh
 | Thema | UNESCO-Welterbe Oberharzer Wasserwirtschaft |
 | Koordinaten | 51.762596, 10.445732 |
 
-#### Ein Graben mit ungewöhnlichem Gefälle
+## Ein Graben mit ungewöhnlichem Gefälle
 
 Der Morgenbrodtstaler Graben wurde bereits 1715 erschlossen. Mit dem Bau des Sperberhaier Damms von 1732 bis 1734 ließ sich sein Wasser für die Clausthaler Gruben Dorothea und Caroline nutzen. Der Damm ist ein monumentales Aquädukt: Er überbrückt eine Geländesenke, damit Wasser auf hohem Niveau weiterfließen konnte.
 
 Ursprünglich sollte der Damm etwa acht bis zehn Meter höher werden. Weil er niedriger ausgeführt wurde, lag der ältere Graben eigentlich zu hoch. In der Nähe des Dammhauses musste man deshalb auf ungefähr 130 Metern ein für Wassergräben ungewöhnlich starkes Gefälle von rund 11,5 Prozent schaffen. Diese technische Anpassung macht den Abschnitt besonders interessant.
 
-#### Zustieg vom Sperberhaier Dammhaus
+## Zustieg vom Sperberhaier Dammhaus
 
 Am **Sperberhaier Dammhaus** beginnt der gut nachvollziehbare Weg entlang des Grabens zum Großen Wehr. Das historische Gebäude entstand zusammen mit dem Damm. Zunächst diente es den Bergarbeitern als Umkleide- und Gebetshaus, später als Dienstwohnung des Grabenwärters und schließlich als Ausflugsgaststätte.
 
 Ob und wann Gastronomie geöffnet ist, prüfst du separat auf der Betreiberseite; nimm immer eigenes Wasser mit. Grabenwege wirken eben, haben aber offene Wasserkanten, schmale Passagen und bei Nässe rutschige Wurzeln. Kinder und Hunde gehören dort eng begleitet. Die wasserwirtschaftlichen Anlagen dürfen nicht betreten oder verändert werden.
 
-#### Keine Abkürzung durch gesperrtes Gelände
+## Keine Abkürzung durch gesperrtes Gelände
 
 Der Weg ab Stieglitzeck wäre kürzer, ist aber steil und unwegsam. Der aktuelle offizielle Hinweis nennt umgestürzte Bäume und fehlende Begehbarkeit. Eine digitale Karte kann diese Sperre übersehen. Drehe bei einer Absperrung um und suche keine Umgehung quer durch den Wald. Auch nach Aufhebung bleibt der Pfad anspruchsvoller als der Grabenweg.
 
 Für eine längere Tour passen **Schmidts-Denkmal (HWN 145)** oder der **Eleonorenblick (HWN 147)** in der Region. Die Kombination verlangt jedoch eine geplante Rundroute und ausreichend Zeit; am Großen Wehr selbst ist eine ruhige Wasserwanderung die bessere Erwartung als eine Gipfeltour.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.762596%2C%2010.445732) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.762596%2C%2010.445732).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.762596,10.445732">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.762596,10.445732">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Schmidts-Denkmal“ (HWN 145)**](/stempelstelle-145-schmidts-denkmal/)
 - [**„Eleonorenblick“ (HWN 147)**](/stempelstelle-147-eleonorenblick/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 146 / Großes Wehr](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-146-grosses-wehr/)
 - [UNESCO-Welterbe im Harz: Oberharzer Wasserwirtschaft über Tage](https://www.welterbeimharz.de/unterwegs-im-welterbe/fuehrungen/oberharzer-wasserwirtschaft-ueber-tage-1)

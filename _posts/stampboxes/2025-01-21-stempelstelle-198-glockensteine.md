@@ -13,20 +13,20 @@ imageSource: '📷 [Glockensteine Steigerthal](https://commons.wikimedia.org/wik
 
 Die Glockensteine liegen rund einen Kilometer südwestlich von Steigerthal an einer Wegkreuzung im Alten Stolberg. Drei aufgerichtete Sandsteine bilden die kleine Gruppe; nur der mittlere ist vollständig erhalten. Der Ort liegt am Karstwanderweg und lässt sich mit Dolinen, Quellhorizonten und dem Helmetalblick zu einer abwechslungsreichen Runde verbinden.
 
-#### Historische Bedeutung
+## Historische Bedeutung
 
 Im Spätmittelalter und in der frühen Neuzeit wurden Steinkreuze häufig an Orten eines gewaltsamen oder ungesühnten Todes gesetzt. An den Glockensteinen sind Werkzeug- und Glockendarstellungen zu erkennen. Eine örtliche Sage erzählt von einem eifersüchtigen Glockengießer und einem tödlichen Streit. Sie erklärt den Namen anschaulich, ist aber keine gesicherte Chronik. Die verwitterten Zeichen sollten vor Ort betrachtet und nicht mit Kreide, Wasser oder Abreibematerial „sichtbarer“ gemacht werden.
 
 Geologisch ist die Umgebung ebenso bemerkenswert. Im Haselhai lagert wasserstauender Buntsandstein über löslichem Gips. Quellwasser verschwindet unterirdisch, während fortschreitende Lösung Dolinen und zu länglichen Senken verbundene Uvalas entstehen lässt. Solche Formen können sich verändern; das Verlassen der Wege an Senkenrändern ist deshalb weder naturverträglich noch sicher.
 
-#### Wanderwege zu den Glockensteinen
+## Wanderwege zu den Glockensteinen
 
 - **Karstrunde ab Steigerthal:** Der offizielle Tourenvorschlag des Karstwanderwegs startet am Sportplatz südlich des Schellenbergs. Die etwa fünf Kilometer lange Runde überwindet rund 90 Höhenmeter und ist mit ungefähr drei Stunden bewusst großzügig angesetzt, damit Zeit für die Karstphänomene bleibt.
 
 - **Direkter Weg:** Vom Ort folgt man dem mit blauem Kreuz markierten „Schwarzen Weg“. Der Stempelbesuch wird deutlich kürzer, zeigt aber weniger von der Karstlandschaft.
 - **Helmetalblick:** Der Aussichtspunkt lässt sich als Abstecher ergänzen. Bei klarer Sicht öffnet sich der Blick über die Goldene Aue in Richtung Nordhausen und Südharz.
 
-#### Unterwegs im Karst
+## Unterwegs im Karst
 
 Die Runde verläuft über Feld-, Wald- und Wiesenwege. Nach längerem Regen können lehmige Stellen rutschig sein; bei Sommerhitze fehlt auf den offenen Abschnitten Schatten. Wasser, Sonnenschutz und eine Offlinekarte gehören deshalb zur Ausrüstung. Am Stempelpunkt gibt es keine Bewirtschaftung.
 
@@ -38,18 +38,13 @@ Für dieselbe Wanderrunde eignen sich weitere Stationen des Karstwanderwegs oder
 
 Am mittleren Stein sind neben der Glocke werkzeugartige Zeichen überliefert, die als Gerbermesser oder Klinge gedeutet werden. Solche Lesarten bleiben Interpretationen verwitterter Reliefs. Seitliches Morgen- oder Abendlicht macht die Konturen oft besser sichtbar als direktes Mittagslicht – ganz ohne Berühren oder Nachzeichnen.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.517693%2C10.858056) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.517693%2C10.858056).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.517693,10.858056">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.517693,10.858056">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 198](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-198-glockensteine/)
 - [Karstwanderweg: Rundtour Steigerthal–Haselhai–Glockensteine](https://www.karstwanderweg.de/gps/ndh7.htm)

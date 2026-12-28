@@ -1,0 +1,12 @@
+{% include stamp-app-link.html %}
+<aside class="app-stamp" aria-labelledby="app-stamp-title">
+  <img src="{{ '/assets/images/app/buddy.webp' | relative_url }}" width="640" height="480" loading="lazy" alt="">
+  <div>
+    <h2 id="app-stamp-title">{{ stamp_app_title }}</h2>
+    <p>{{ stamp_copy.text | replace: '%n', stamp_number }}</p>
+    <p class="app-actions">
+      <a class="app-btn" href="{{ stamp_app_url }}">{{ stamp_app_label }}</a>
+      <a class="app-textlink" href="{{ '/app' | relative_url }}">{{ stamp_copy.secondary }}</a>
+    </p>
+  </div>
+</aside>

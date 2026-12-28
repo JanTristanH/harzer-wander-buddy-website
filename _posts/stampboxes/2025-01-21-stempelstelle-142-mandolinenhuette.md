@@ -15,7 +15,7 @@ Die **Mandolinenhütte (HWN 142)** steht oberhalb des Ochsentals zwischen Lauten
 
 _Zuletzt geprüft: 30. Juli 2026. HWN 142 wird auf der aktuell geöffneten Defektseite der Harzer Wandernadel nicht als defekt geführt._
 
-#### HWN 142 kurz und knapp
+## HWN 142 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -26,45 +26,40 @@ _Zuletzt geprüft: 30. Juli 2026. HWN 142 wird auf der aktuell geöffneten Defek
 | Vorsicht | steiler Trailabschnitt bei Nässe meiden |
 | Koordinaten | 51.895035, 10.279036 |
 
-#### Steinway Trail und Klaviermotiv
+## Steinway Trail und Klaviermotiv
 
 Die Mandolinenhütte liegt am **Steinway Trail**, der Wolfshagen und Seesen verbindet. Der Weg erinnert an die Familie Steinweg, aus der später die weltbekannten Klavierbauer Steinway & Sons hervorgingen. Das angedeutete Klavier am Aussichtspunkt greift diese Verbindung auf, ohne dass die Hütte selbst ein Museum wäre.
 
 Die offizielle Trailseite warnt für die etwa 400 Meter lange, steile Passage unterhalb der Mandolinenhütte: Bei Nässe und für wenig erfahrene Wandernde ist sie nicht geeignet. Nutze dann die Alternative durch das Ochsental. Diese Empfehlung ist wichtiger als eine auf der Karte scheinbar kürzere Linie.
 
-#### Kurzer Zustieg aus Lautenthal
+## Kurzer Zustieg aus Lautenthal
 
 Ein sinnvoller Ausgangspunkt ist die **Sparrenbergsiedlung** am Ortsrand von Lautenthal. An der Bushaltestelle beginnt der Ochsentalweg. Nach ungefähr 1,5 Kilometern erreichst du den Aussichtspunkt. Der Weg gewinnt Höhe, ist aber als kurze Hin-und-zurück-Tour gut planbar. Parke rücksichtsvoll und halte Zufahrten sowie Haltestellen frei.
 
 Für eine längere Runde kannst du den Steinway Trail nutzen oder den **Prinzenteich** als alternativen Ausgangspunkt wählen. Nach Regen sind schmale Pfade und Wurzeln rutschig; im Winter können Schneebruch und Eis die Bedingungen deutlich verändern. Am Ziel gibt es keine Gastronomie, daher gehören Getränk und Snack in den Rucksack.
 
-#### Die Innerstetalsperre im Blick
+## Die Innerstetalsperre im Blick
 
-Die Innerstetalsperre wurde von 1963 bis 1966 errichtet. Der Damm ist rund 750 Meter lang, der Speicherraum umfasst nach Angaben der Harzwasserwerke etwa 19,27 Millionen Kubikmeter. Die Anlage ist Teil des wasserwirtschaftlichen Netzes im Nordharz. Von der Mandolinenhütte siehst du also nicht nur einen See, sondern ein technisches Bauwerk für Hochwasserschutz, Wasserregulierung und weitere Aufgaben.
+Die Innerstetalsperre wurde von 1963 bis 1966 errichtet. Der Damm ist rund 750 Meter lang, der Speicherraum umfasst nach Angaben der Harzwasserwerke etwa 19,27 Millionen Kubikmeter. Die Anlage ist Teil des wasserwirtschaftlichen Netzes im Nordharz. Von der Mandolinenhütte blickst du auf einen Stausee, der unter anderem dem Hochwasserschutz und der Wasserregulierung dient.
 
 Je nach Vegetation, Wetter und Wasserstand verändert sich die Aussicht. Nebel kann den See vollständig verdecken; klare Tage am Morgen oder späten Nachmittag liefern oft den besten Kontrast.
 
-#### Stempel kombinieren
+## Stempel kombinieren
 
 Im Raum Lautenthal passen **Tränkebachhütte (HWN 104)** und **Schöne Aussicht Bielstein (HWN 106)** zu einer größeren Runde. Prüfe die tatsächlichen Wegverbindungen statt nur Luftlinien zu vergleichen. Wer mit Kindern unterwegs ist, bleibt besser bei der kurzen Ochsental-Variante und entscheidet vor Ort, ob zusätzliche Kilometer noch sinnvoll sind.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.895035%2C%2010.279036) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.895035%2C%2010.279036).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.895035,10.279036">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.895035,10.279036">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Tränkebachhütte“ (HWN 104)**](/stempelstelle-104-traenkebachhuette/)
 - [**„Schöne Aussicht Bielstein“ (HWN 106)**](/stempelstelle-106-schoene-aussicht-bielstein/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 142 / Mandolinenhütte](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-142-mandolinenhuette/)
 - [Steinway Trail: Wegbeschreibung und Sicherheitshinweis](https://steinway-trail.de/der-steinway-trail/)

@@ -1,0 +1,56 @@
+---
+layout: default
+title: 'Harzer Wandernadel: Sonderstempel als Liste und Karte'
+description: 'Liste und Karte zu 151 Sonderstempeln der Harzer Wandernadel: dauerhafte Stellen, Jubiläumsheft 2026, Themenhefte und direkte Kartenlinks zur App.'
+permalink: /sonderstempel
+comments: false
+image: assets/images/app/social.png
+---
+{% assign copy = site.data.special_stamp_page %}
+{% assign data = site.data.special_stamps %}
+<div class="app-landing special-page">
+<h1>{{ page.title }}</h1>
+<div class="app-lead">{{ copy.intro | markdownify }}</div>
+
+<section class="app-split" aria-labelledby="sonder-karte">
+  <div>
+    <h2 id="sonder-karte">{{ copy.map_title }}</h2>
+    <p>{{ copy.map_text }}</p>
+    <p class="app-actions"><a class="app-btn" href="{{ site.app_url }}/app/rnweb/map">{{ copy.map_button }}</a></p>
+  </div>
+  <img class="app-phone" src="{{ '/assets/images/app/sonderstempel.webp' | relative_url }}" width="780" height="1688" alt="{{ copy.map_alt | escape }}">
+</section>
+
+<section class="app-section" aria-labelledby="sonder-liste">
+  <h2 id="sonder-liste">{{ copy.list_title }}</h2>
+  <p>{{ copy.list_note }}</p>
+  <ul class="special-jump">
+    {% for group in copy.groups %}<li><a href="#{{ group.key }}">{{ group.title }}</a></li>{% endfor %}
+  </ul>
+  {% for group in copy.groups %}
+  {% assign stamps = data.stamps | where: 'group', group.key %}
+  <h3 id="{{ group.key }}">{{ group.title }} <span class="special-count">({{ stamps.size }})</span></h3>
+  <p>{{ group.text }}</p>
+  <ul class="special-list">
+    {% for stamp in stamps %}
+    <li class="special-stamp">
+      <span>{% if stamp.number %}<b>{{ stamp.number }}</b> {% endif %}{{ stamp.name | escape }}{% if stamp.grenzweg %} <em>{{ copy.grenzweg }}</em>{% endif %}</span>
+      {% if stamp.status == 'map' %}<a href="{{ site.app_url }}/app/rnweb/map?stampId={{ stamp.id }}" aria-label="{{ stamp.name | escape }}: {{ copy.map_link }}">{{ copy.map_link }}</a>{% else %}<small>{{ copy.status[stamp.status] }}</small>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</section>
+
+<section class="app-section app-faq" aria-labelledby="sonder-faq">
+  <h2 id="sonder-faq">{{ copy.faq_title }}</h2>
+  {% for item in copy.faq %}
+  <details>
+    <summary>{{ item.q }}</summary>
+    {{ item.a | markdownify }}
+  </details>
+  {% endfor %}
+</section>
+
+<p class="app-legal">Stand der Liste: {{ data.checkedAt | date: "%d.%m.%Y" }}. Quelle: <a href="https://www.harzer-wandernadel.de/stempelstellen/sonderstempel/">Harzer Wandernadel</a>. Kartendaten © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a>.</p>
+</div>

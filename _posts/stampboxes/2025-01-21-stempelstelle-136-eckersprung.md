@@ -17,7 +17,7 @@ Der heutige Goetheweg folgt ungefähr der Route von Johann Wolfgang Goethes erst
 
 _Zuletzt geprüft: 30. Juli 2026. HWN 136 wird auf der aktuell geöffneten Defektseite der Harzer Wandernadel nicht als defekt geführt. Aktuelle Sperrungen und Umleitungen des Nationalparks haben immer Vorrang._
 
-#### HWN 136 kurz und knapp
+## HWN 136 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,42 +28,37 @@ _Zuletzt geprüft: 30. Juli 2026. HWN 136 wird auf der aktuell geöffneten Defek
 | Wegcharakter | moderat ansteigend, hochharztypisch wetteranfällig |
 | Koordinaten | 51.787724, 10.586417 |
 
-#### Von Torfhaus zum Eckersprung
+## Von Torfhaus zum Eckersprung
 
 Vom **Nationalpark-Besucherzentrum TorfHaus** folgst du der Ausschilderung des Goethewegs Richtung Brocken. In den Sommermonaten führt die offizielle Route abschnittsweise auf Bohlen über das Große Torfhausmoor. Anschließend begleitet ein historischer Graben den Weg, bevor du nach ungefähr vier Kilometern den Eckersprung erreichst.
 
 Die Strecke steigt vergleichsweise moderat an, ist aber keine wetterunabhängige Spazierstrecke. Nebel, Wind, Starkregen, Schnee und Eis treten in dieser Höhenlage auch dann auf, wenn es im Harzvorland freundlich ist. Nimm eine zusätzliche Kleidungsschicht, Wasser und eine Offlinekarte mit. Bohlen können nass und glatt sein; verlasse sie nicht.
 
-#### Weiter zum Brocken oder als Runde zurück
+## Weiter zum Brocken oder als Runde zurück
 
 Der Eckersprung ist ein Zwischenziel auf dem Goetheweg. Die vollständige Strecke von Torfhaus zum Brocken beträgt laut Nationalpark rund **neun Kilometer je Richtung** und überwindet etwa 360 Höhenmeter. Wer weitergeht, braucht also deutlich mehr Kondition, Zeit und Wettersicherheit als für HWN 136 allein. Einkehr ist erst wieder am Brocken beziehungsweise nach der Rückkehr in Torfhaus verlässlich planbar.
 
 Als Rundvariante nennt die Harzer Wandernadel den Weg über [**Dreieckiger Pfahl (HWN 168)**](/stempelstelle-168-dreieckiger-pfahl/), Hopfensäcke und Abbegraben zurück nach Torfhaus. Prüfe vorab die aktuelle Wegelage. Im Nationalpark können Schutzmaßnahmen, Bauarbeiten, Moorwasser oder Windwurf einzelne Abschnitte verändern.
 
-#### Eckerquelle und Grenzlandschaft
+## Eckerquelle und Grenzlandschaft
 
 Die Ecker sammelt unterhalb des Brockens Wasser aus mehreren Moorbächen, fließt zur Eckertalsperre und später durch das tief eingeschnittene Eckertal. Im Unterlauf folgt die Landesgrenze zwischen Niedersachsen und Sachsen-Anhalt über weite Strecken dem Fluss. Während der deutschen Teilung lag hier die Grenze zwischen Bundesrepublik und DDR.
 
 Bleibe auf den markierten Wegen: Moore reagieren empfindlich auf Trittbelastung, und in den Kernzonen des Nationalparks braucht die Natur ungestörte Flächen. Die Schutzhütte am Stempel ist ein Rastplatz, keine bewirtschaftete Einkehr. Bei Sturm oder Gewitter ist sie kein Grund, die Tour fortzusetzen.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.787724%2C%2010.586417) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.787724%2C%2010.586417).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.787724,10.586417">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.787724,10.586417">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Brockenhaus“ (HWN 9)**](/stempelstelle-009-brockenhaus/)
 - [**„Eckerloch“ (HWN 11)**](/stempelstelle-011-eckerloch/)
 - [**„Dreieckiger Pfahl“ (HWN 168)**](/stempelstelle-168-dreieckiger-pfahl/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 136 / Eckersprung](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-136-eckersprung/)
 - [Nationalpark Harz: Goetheweg von Torfhaus zum Brocken](https://www.nationalpark-harz.de/de/downloads/Auf-dem-Goetheweg-zum-Brocken)

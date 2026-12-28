@@ -1,10 +1,13 @@
 - label: Start
   url: /
-- label: HWN Stempelstellen Übersicht
+- label: Karte & Stempelstellen
   url: /overview
-- label: Harzer Wandernadel App
-  url: /app-waitlist
-  badge: NEU
+- label: Sonderstempel
+  url: /sonderstempel
+- label: Web-App
+  url: /app
+- label: App öffnen
+  url: https://app.harzer-wander-buddy.de
 - label: Leistungsabzeichen
   url: /badges
 - label: Über uns
