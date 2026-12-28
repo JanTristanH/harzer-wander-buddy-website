@@ -5,7 +5,11 @@ author: buddy
 categories: [ Ratgeber ]
 permalink: /harzer-wandernadel-anfaenger/
 description: "So startest du mit der Harzer Wandernadel: Wanderpass besorgen, erste Stempeltour planen und acht unterschiedliche Stempel für Bronze sammeln."
-last_modified_at: 2026-10-28
+last_modified_at: 2026-12-28
+image: assets/images/stampboxes/142-mandolinenhuette.jpg
+image_alt: "Holzbank und Tisch zwischen zwei Birken an der Mandolinenhütte mit Blick auf bewaldete Berge"
+imageshadow: true
+imageSource: '📷 [Aussichtspunkt Mandolinenhütte](https://commons.wikimedia.org/wiki/File:Aussichtspunkt_Mandolinenh%C3%BCtte.jpg) von <a href="//commons.wikimedia.org/wiki/User:B.Thomas95" title="User:B.Thomas95">Thomas Binder</a> unter Lizenz [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)'
 comments: false
 ---
 
