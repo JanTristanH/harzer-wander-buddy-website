@@ -5,7 +5,11 @@ author: buddy
 categories: [ Ratgeber ]
 permalink: /harzer-wandernadel-mit-kindern/
 description: "Stempel sammeln mit Kindern: Entdecke das Bisongehege und die Einhornhöhle mit Tipps zu Wegwahl, Pausen und Ausflugsplanung."
-last_modified_at: 2026-10-28
+last_modified_at: 2026-12-28
+image: assets/images/stampboxes/86-bisongehege.jpg
+image_alt: "Bisonherde mit Jungtier im Gehege bei Stangerode"
+imageshadow: true
+imageSource: '📷 [Bisongehege](https://commons.wikimedia.org/wiki/File:Bisongehege.jpg) von <a href="//commons.wikimedia.org/wiki/User:B.Thomas95" title="User:B.Thomas95">Thomas Binder</a> unter Lizenz [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)'
 comments: false
 ---
 
