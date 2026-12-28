@@ -59,7 +59,7 @@ Für die Broschen des Harzer Steigers und des Wanderkaisers wählen Dr. Elke Ste
 ---
 
 ## Themennadeln
-Für die Themennadeln brauchst du das jeweilige Begleitheft.
+Für die Themennadeln brauchst du das jeweilige Begleitheft. Sonderstempel nach Heft und Thema findest du in der [Übersicht der Sonderstempel](/sonderstempel).
 
 ### Wandernadel Harzer Grenzweg
 - **22 Stempel + 3 Sonderstempel**

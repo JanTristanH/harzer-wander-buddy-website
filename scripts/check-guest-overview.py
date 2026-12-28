@@ -57,6 +57,9 @@ def check(site):
         assert re.fullmatch(rf"/stempelstelle-{stamp['number']:03d}-.+/", link['href'])
         detail = Document(output_file(site, link['href']).read_text())
         assert urlsplit(detail.find('link', rel='canonical')[0]['href']).path == link['href']
+        app_links = [a['href'] for a in detail.find('a') if 'stampId=' in (a.get('href') or '')]
+        assert app_links == [f"https://app.harzer-wander-buddy.de/app/rnweb/map?stampId={stamp['id']}"] * 2, \
+            f"Article must open its own stamp in the app: {link['href']}"
         output_file(site, stamp['heroImageUrl'])
     entry = Document(output_file(site, frame['src']).read_text())
     scripts = [s['src'] for s in entry.find('script') if s.get('src')]
@@ -71,6 +74,16 @@ def check(site):
     assert any(urlsplit(u).path == '/overview' for u in urls)
     overview = Document(output_file(site, '/overview').read_text())
     assert not any('noindex' in m.get('content', '') for m in overview.find('meta', name='robots'))
+    embed = [a for a in overview.find('a') if a.get('data-map-src')]
+    assert [a['data-map-src'] for a in embed] == [frame['src'] + 'map'], 'The overview must offer the map in place'
+    assert not overview.find('iframe'), 'The map may contact tile services only after a click'
+    assert any(urlsplit(u).path == '/sonderstempel' for u in urls)
+    special = Document(output_file(site, '/sonderstempel').read_text())
+    manifest = json.loads((site / 'data/special-stamp-images.json').read_text())
+    assert len(special.find('li', **{'class': 'special-stamp'})) == len(manifest['stamps'])
+    special_ids = [a['href'].split('stampId=')[1] for a in special.find('a') if 'stampId=' in (a.get('href') or '')]
+    assert special_ids and len(set(special_ids)) == len(special_ids)
+    assert set(special_ids) <= {s['ID'] for s in manifest['stamps']}
     assert (site / '.well-known/security.txt').is_file(), 'security.txt must be published'
     legal = [a['href'] for a in preview.find('a') if a.get('class') == 'legal-bar-link']
     assert legal == ['/impressum', '/privacy-policy'], 'Legal links must stay visible next to the app'

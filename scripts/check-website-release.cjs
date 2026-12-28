@@ -9,13 +9,14 @@ const config = read('_config.yml');
 assert.match(config, /legal_vat_id: 'DE462683424'/);
 assert.match(config, /app_url: 'https:\/\/app\.harzer-wander-buddy\.de'/);
 assert.equal((config.match(/^exclude:/gm) || []).length, 1, 'Use one effective exclusion list');
+assert.ok(config.includes("app_plan_url: '" + appUrl + "/app/rnweb/onboarding'"));
 const navigation = read('_data/navigation.yml');
 assert.ok(navigation.includes(appUrl));
 const layout = read('_layouts/default.html');
 assert.ok(layout.includes("item.url contains '://'"), 'External menu links must not receive the site base URL');
 assert.ok(layout.includes('href="{{ site.app_url }}">App öffnen'));
-const page = read('_pages/app.md');
-assert.ok(page.includes('href="{{ site.app_url }}">App jetzt öffnen'));
+const page = read('_pages/app.html');
+assert.ok(page.includes('class="app-btn" href="{{ site.app_plan_url }}">'), 'The app page must lead to the live app');
 const privacy = read('_pages/app-privacy-policy.md');
 assert.ok(privacy.includes('permalink: /policies/privacy-policy\n'));
 assert.ok(config.includes("app_privacy_url: 'https://www.harzer-wander-buddy.de/policies/privacy-policy'"));
@@ -28,7 +29,7 @@ const terms = read('_pages/terms-of-service.md');
 const termsPath = '/policies/terms-of-service';
 assert.ok(terms.includes('permalink: ' + termsPath + '\n'));
 assert.ok(layout.includes('href="' + termsPath + '"'));
-assert.ok(page.includes('](' + termsPath + ')'));
+assert.ok(page.includes('href="' + termsPath + '"'));
 assert.match(terms, /Supabase Auth/);
 assert.match(terms, /Google/);
 assert.doesNotMatch(terms, /Auth0/i);
@@ -38,7 +39,7 @@ assert.match(redirect, /http-equiv="refresh" content="0; url={{ site.app_url }}"
 for (const file of ['_pages/tally-form.md', 'assets/js/external-form.js', 'scripts/check-external-form.cjs']) {
   assert.ok(!fs.existsSync(path.join(root, file)), file + ' must be removed');
 }
-for (const file of ['_config.yml', '_data/navigation.yml', '_layouts/default.html', '_layouts/share.html', '_pages/app.md', '_pages/privacy-policy.md', 'assets/js/share-page.js', 'llms.txt']) {
+for (const file of ['_config.yml', '_data/navigation.yml', '_data/app_landing.yml', '_layouts/default.html', '_layouts/share.html', '_pages/app.html', '_pages/privacy-policy.md', 'assets/js/share-page.js', 'llms.txt']) {
   assert.ok(!/tally\.so|Warteliste|app-waitlist/.test(read(file)), file + ' must not advertise the former waitlist');
 }
 const contact = read('_pages/contact.md');

@@ -41,14 +41,14 @@ Die Inhalte werden aufbewahrt, solange sie zur Bearbeitung deiner Anfrage erford
 
 ## Interaktive Kartenvorschau
 
-Die [Stempelübersicht](/preview/overview/) bettet eine Vorschau der Harzer-Wanderbuddy-Web-App ein. Die Vorschau lädt die Stempelstellen als statische Datei von dieser Website und stellt keine Verbindung zum App-Backend her; es gibt dort keine Anmeldung.
+Die [Stempelübersicht](/preview/overview/) bettet eine Vorschau der Harzer-Wanderbuddy-Web-App ein. Dieselbe Vorschau ist auch auf der Seite [Karte und alle 222 Stempelstellen](/overview) eingebunden und wird dort erst nach einem Klick auf den Kartenknopf geladen. Die Vorschau lädt die Stempelstellen als statische Datei von dieser Website und stellt keine Verbindung zum App-Backend her; es gibt dort keine Anmeldung.
 
 Wenn du die Karte öffnest, lädt dein Browser je nach Kartenstil Kartendaten direkt von einem dieser Dienste:
 
 - **OpenFreeMap** (`tiles.openfreemap.org`): Laut [Datenschutzhinweisen von OpenFreeMap](https://openfreemap.org/privacy/) betreibt die Hyperknot Software Kft. (Ungarn) den Dienst; die Kartenserver stehen bei der Hetzner Online GmbH in Deutschland und Finnland, ausgeliefert wird über Cloudflare als Auftragsverarbeiter.
 - **OpenStreetMap-Kartenkacheln** (`tile.openstreetmap.org`) der OpenStreetMap Foundation (OSMF) mit Sitz im Vereinigten Königreich. Diese Rasterkarte verwendet die Vorschau insbesondere auf Touch-Geräten und kleinen Bildschirmen; du kannst sie auch selbst als Kartenstil wählen. Die OSMF liefert die Kacheln über ein Content-Delivery-Netzwerk aus. Hinweise findest du in der [Datenschutzerklärung der OSMF](https://osmfoundation.org/wiki/Privacy_Policy).
 
-Dabei erhält der jeweilige Dienst deine IP-Adresse, technische Browserdaten und den angeforderten Kartenausschnitt. Unser berechtigtes Interesse ist die Darstellung der Stempelstellen auf einer interaktiven Karte (Art. 6 Abs. 1 lit. f DSGVO). Alternativ kannst du die [Tabelle der Stempelstellen](/overview) verwenden.
+Dabei erhält der jeweilige Dienst deine IP-Adresse, technische Browserdaten und den angeforderten Kartenausschnitt. Unser berechtigtes Interesse ist die Darstellung der Stempelstellen auf einer interaktiven Karte (Art. 6 Abs. 1 lit. f DSGVO). Alternativ kannst du die [Tabelle der Stempelstellen](/overview#alle-222-hwn-stempelstellen-als-ubersichtstabelle) verwenden, ohne die Karte zu laden.
 
 **Speicher im Browser:** Die Vorschau speichert Daten im lokalen Speicher deines Browsers (`localStorage`), insbesondere einen Zwischenspeicher der geladenen öffentlichen Stempelstellen-Daten (bis zu 14 Tage) und gegebenenfalls Einstellungen der App. Diese Daten bleiben auf deinem Gerät und werden nicht an uns übermittelt. Du kannst sie jederzeit über die Website-Daten deines Browsers löschen. Rechtsgrundlage für den Zugriff auf dein Endgerät ist § 25 Abs. 2 Nr. 2 TDDDG.
 

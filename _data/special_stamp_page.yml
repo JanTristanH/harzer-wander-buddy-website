@@ -1,0 +1,30 @@
+# Public copy for /sonderstempel. Totals and date repeat _data/special_stamps.json; see docs/app-landing.md.
+intro: "Neben den [222 regulären Stempelstellen](/overview) gibt es im Harz zahlreiche Sonderstempel – etwa dauerhafte Kästen, das Jubiläumsheft 2026 und verschiedene Themenhefte. Diese Liste umfasst 151 Einträge (Stand 07.11.2026) ohne Anspruch auf Vollständigkeit und verlinkt bestätigte Standorte direkt auf die Karte der App. Sonderstempel zählen nicht zu den regulären [Leistungsabzeichen](/badges)."          # 2-3 sentences, may contain Markdown links
+map_title: "Sonderstempel auf der Karte finden"      # H2 next to the app screenshot
+map_text: "Für 124 Sonderstempel ist ein Standort bestätigt – ein Klick in der Liste öffnet genau diesen Kasten auf der Karte der App, auch ohne Konto. Auf der Karte erkennst du Sonderstempel am Stern im Marker: Stellen mit 99xx-Nummer zeigen ihre Nummer, Stellen ohne eigene Nummer tragen ein „S“."
+map_button: "Karte in der App öffnen"     # -> app map
+map_alt: "Screenshot der App-Karte rund um Blankenburg und Langenstein mit braunen Markierungen für reguläre Stempelstellen, blauen P-Symbolen für Parkplätze und braunen Sondermarkern mit Stern, darunter ein „S“-Marker und der ausgewählte Sonderstempel 9958. Unten zeigt die Infokarte „9958 · Pastoren…“ mit dem Hinweis „Sonderstempel der Harzer Wandernadel“, einem 1,5 km entfernten Parkplatz sowie den Buttons „Anmelden zum Stempeln“ und „Details öffnen“."        # screenshot sonderstempel.webp
+list_title: "Liste aller Sonderstempel nach Heft und Thema"     # H2 above the list
+list_note: "Über „Auf Karte“ öffnest du einen der 124 bestätigten Standorte direkt in der App. Bei Einträgen ohne Link fehlt ein bestätigter Standort, der Stempel fährt im Zug mit oder ist entfallen. Die Stellen 9900 bis 9903 gehören zum Harzer Grenzweg und sind entsprechend markiert."      # how to read the list
+map_link: "Auf Karte"       # short link text per stamp, opens that stamp on the app's map
+status:                # shown instead of the map link
+  mobile: "Im Zug (kein fester Ort)"
+  unconfirmed: "Standort unbestätigt"
+  withdrawn: "Entfallen"
+grenzweg: "Harzer Grenzweg"       # short tag for the four stamps of the Harzer Grenzweg
+groups:                # H3 and one sentence each; order = page order
+  - {key: sonderstempel, title: "Dauerhafte Sonderstempel", text: "Dauerhafte Sonderstempel im Harz, überwiegend mit 99xx-Nummer – darunter fünf Stempel aus dem Jubiläumsheft 2026 sowie die Stellen 9900 bis 9903, die zum Harzer Grenzweg gehören."}
+  - {key: jubilaeum-2026, title: "Jubiläumsheft 2026", text: "Neue Stempelorte aus dem Jubiläumsheft zu 20 Jahren Harzer Wandernadel, die laut Harzer Wandernadel nur bis Ende März 2027 stehen – fünf weitere Heft-Stempel findest du oben bei den dauerhaften Sonderstempeln."}
+  - {key: geschichtsorte, title: "Burgen, Schlösser und Geschichtsorte", text: "Sonderstempel an Harzer Geschichtsorten, Burgen und Schlössern."}
+  - {key: huy-fallstein, title: "Themenheft Huy-Fallstein", text: "Stellen aus dem Themenheft Huy-Fallstein mit insgesamt 20 Stempeln – fünf weitere stehen unter Burgen, Schlösser und Geschichtsorte und der Grenzturm Rhoden (9900) bei den dauerhaften Sonderstempeln."}
+  - {key: klosterwanderweg, title: "Harzer Klosterwanderweg", text: "Sonderstempel entlang des Harzer Klosterwanderwegs."}
+  - {key: talsperren, title: "Talsperren im Harz", text: "Sonderstempel aus dem Begleitheft „Talsperren im Harz“, das zusätzlich reguläre Stempelstellen der Harzer Wandernadel enthält."}
+  - {key: karstwanderweg, title: "Karstwanderweg", text: "Sonderstempel am Karstwanderweg; das zugehörige Begleitheft umfasst außerdem reguläre Stempelstellen."}
+  - {key: lutherweg, title: "Lutherweg", text: "Sonderstempel entlang des Lutherwegs; auch hier gehören zusätzlich reguläre Stempelstellen zum Begleitheft."}
+  - {key: weitere, title: "Weitere Sonderstempel", text: "Zwei inzwischen entfallene Sonderstempel (Aholzwarte und Bückeberg), zur Einordnung mit aufgeführt."}
+faq_title: "Häufige Fragen zu Sonderstempeln"
+faq:                   # 3-4 entries, answers may contain Markdown links
+  - {q: "Zählen Sonderstempel für die regulären Leistungsabzeichen?", a: "Nein. Sonderstempel zählen weder zu den 222 regulären Stempelstellen noch zu den regulären [Leistungsabzeichen](/badges). Auch in der App zählt dein regulärer Fortschritt nur die Nummern 1 bis 222."}
+  - {q: "Wie bekomme ich Begleithefte, Themennadeln und das Jubiläumsabzeichen?", a: "Für Themennadeln wie den Harzer Grenzweg oder das Themenheft Huy-Fallstein – und ebenso für das Jubiläumsabzeichen zum Jubiläumsheft 2026 – brauchst du das jeweilige Begleitheft. Die Hefte und Abzeichen gibt es nicht beim Harzer Wanderbuddy, sondern je nach Heft in Tourist-Informationen, im Servicebüro oder im Online-Shop der Harzer Wandernadel."}
+  - {q: "Warum haben manche Sonderstempel keinen Kartenlink?", a: "Bei 22 Einträgen liegt uns kein bestätigter Kartenstandort vor – das bedeutet nicht automatisch, dass der Stempel fehlt. Die beiden Stempel der HSB Harzer Schmalspurbahnen und der Bergkönigin/Rübelandbahn fahren im Zug mit und haben keinen festen Ort; drei weitere Stempel sind entfallen."}
+  - {q: "Wo finde ich aktuelle Defektmeldungen und Fotos zu den Orten?", a: "Hinweise zu beschädigten oder fehlenden Stempelkästen veröffentlicht die Harzer Wandernadel in ihren [Defektmeldungen](https://www.harzer-wandernadel.de/defektmeldungen/). Angaben zu verwendeten Ortsfotos findest du in den [Bildnachweisen für Sonderstempel](/sonderstempel-bildnachweise/)."}

@@ -1,0 +1,3 @@
+<h3>{{ include.item.title }}</h3>
+<p>{{ include.item.text }}</p>
+<img class="app-shot" src="{{ '/assets/images/app/' | append: include.item.image | relative_url }}" width="780" height="{{ include.height }}" loading="lazy" alt="{{ include.item.alt | escape }}">
