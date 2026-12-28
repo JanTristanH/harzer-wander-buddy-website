@@ -15,17 +15,17 @@ Die Wippertalsperre liegt zwischen Wippra, Königerode und Dankerode und staut a
 
 Die Anlage entstand 1951/52 als Vorsperre für eine größere, später nicht gebaute Haupttalsperre. Sie stellte Brauchwasser für den Kupferschieferbergbau bereit. Der See ist etwa 2,2 Kilometer lang und an der breitesten Stelle rund 190 Meter breit. Heute gehören Wasserregulierung und Wasserkraft zu den Aufgaben. Ein später errichtetes Hochwasserrückhaltebecken im Raum Wippra ist eine eigene Anlage und darf nicht mit dem historischen Stausee verwechselt werden.
 
-#### Harzer Naturistenstieg
+## Harzer Naturistenstieg
 
 In der weiteren Umgebung befindet sich der Harzer Naturistenstieg. Er ist eine freiwillige Themenroute, nicht der einzige Zugang zur Talsperre. Auf gemeinsam genutzten Wegen gelten dieselben Regeln zu Rücksicht, Schutzgebiet und öffentlichem Verhalten wie überall.
 
-#### Wanderwege zur Wippertalsperre
+## Wanderwege zur Wippertalsperre
 
 - **Startpunkt Wippra:** Über Eckardtstraße oder Wald- und Gesteinslehrpfad „Knüppeldamm“ entsteht ein längerer Zustieg. Hin- und Rückweg kommen zum See-Rundweg hinzu.
 - **Startpunkt Königerode:** Über Forsthaus Schiefergraben und freigegebene Waldparkplätze wird die westliche Seeseite erreicht.
 - **Runde am See:** Die 5,8 Kilometer eignen sich als eigene Halbtagestour. Uferbuchten verlängern die Gehzeit, auch wenn die Luftlinie kurz wirkt.
 
-#### Sicherheit und Versorgung
+## Sicherheit und Versorgung
 
 Die Wippertalsperre ist ein technisches Gewässer. Betriebsflächen, Wehr, Kraftwerksbereiche und gesperrte Böschungen werden nicht betreten. Baden, Bootfahren und Angeln sind nur mit ausdrücklicher aktueller Erlaubnis zulässig. Im Winter bleibt man grundsätzlich vom Eis.
 
@@ -39,18 +39,13 @@ Die Staumauer besitzt ein kleines Wasserkraftwerk. Das macht die Anlage bis heut
 
 Auf der 5,8-Kilometer-Runde wechseln Nahblicke auf Buchten mit längeren Waldpassagen ohne Seesicht. Wer ständig am Wasser entlanglaufen möchte, könnte den Weg sonst falsch einschätzen. Eine Pause am Stempel wird so geplant, dass genug Zeit für die übrigen Uferabschnitte bleibt. Bei tiefem Sonnenstand kann die Westseite früh schattig und im Winter länger glatt sein.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.569565%2C11.192655) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.569565%2C11.192655).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.569565,11.192655">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.569565,11.192655">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 219](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-219-wippertalsperre/)
 - [Talsperrenbetrieb Sachsen-Anhalt: Betreiberinformationen](https://www.talsperrenbetrieb-lsa.de/)

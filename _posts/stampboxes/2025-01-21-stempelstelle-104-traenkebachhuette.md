@@ -15,7 +15,7 @@ Die **Tränkebachhütte** steht auf rund 560 Metern westlich von Lautenthal. HWN
 
 Die Hütte wird vom Harzklub betreut und dient als Unterstand, nicht als bewirtschaftete Gaststätte. Abfall wird wieder mitgenommen, Feuer nur an ausdrücklich freigegebenen Stellen gemacht und die Einrichtung für nachfolgende Wanderer sauber hinterlassen.
 
-#### Warum hier Steinway eine Rolle spielt
+## Warum hier Steinway eine Rolle spielt
 
 Der Steinway Trail erinnert an Heinrich Engelhard Steinweg, der 1797 in Wolfshagen geboren wurde. Er lebte ab 1825 in Seesen und baute dort Instrumente, bevor er 1850 mit seiner Familie nach New York auswanderte. 1853 gründete die Familie Steinway & Sons. Der Wanderweg verbindet biografische Orte zwischen Wolfshagen und Seesen und macht aus der Hütte einen Punkt einer internationalen Handwerks- und Musikgeschichte.
 
@@ -23,13 +23,13 @@ Die Tränkebachhütte steht damit nicht zufällig auf einer beliebigen Forststra
 
 Der Themenweg ist keine kurze Rundschleife nur um die Hütte. Seine gesamte Linie verbindet mehrere Orte und verlangt eigene Etappenplanung. HWN 104 kann dagegen auch auf einer kürzeren Waldtour erreicht werden. Beide Erlebnisse werden nicht vermischt, damit Distanz und Rückweg realistisch bleiben.
 
-#### Zwei sinnvolle Starts
+## Zwei sinnvolle Starts
 
 Die Harzer Wandernadel nennt den **Sternplatz** an der Straße Lautenthal–Seesen als Ausgangspunkt. Von dort lässt sich HWN 104 mit Luchsstein und Lageswarte zu einer Runde verbinden. Eine weitere Möglichkeit beginnt am Neckelnberg an derselben Straßenverbindung und führt über Waldwege zur Hütte.
 
 Beide Varianten verlaufen überwiegend auf Forstwegen, können nach Regen aber tiefe Fahrspuren und Schlamm aufweisen. Die Höhenlage bringt im Winter Schnee und Eis. Eine aktuelle Karte hilft, da der Steinway Trail weitere Abzweige und längere Streckenvarianten bietet.
 
-#### Kombinationen und praktische Planung
+## Kombinationen und praktische Planung
 
 Für Stempelsammler ist die Dreierkombination mit **HWN 102 und 103** besonders stimmig. Wer in Seesen startet, erhält eine wesentlich längere Tageswanderung; Harzinfo nennt für eine geführte Runde über Luchsstein und Tränkebach etwa 17 Kilometer. Das ist nicht mit dem kürzeren Zustieg vom Straßenparkplatz gleichzusetzen.
 
@@ -39,23 +39,18 @@ Die Hütte liegt nahe einer Quellregion. Ufer und feuchte Böden sind empfindlic
 
 Für eine musikalische Themenwanderung lohnt sich vorab ein Blick auf die offizielle Streckenführung des Steinway Trails. Die Information am Weg ergänzt dann die Hütte um die Stationen in Seesen und Wolfshagen. Wer dagegen Stempel sammelt, bleibt auf der kompakteren Waldschleife und spart genügend Zeit für Luchsstein und Lageswarte.
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Luchsstein“ (HWN 103)**](/stempelstelle-103-luchsstein/)
 - [**„Lageswarte“ (HWN 102)**](/stempelstelle-102-lageswarte/)
 
-#### Anfahrt zur Stempelstelle
+## Anfahrt zur Stempelstelle
 
-Die Zielkoordinaten führen zum Stempelkasten, nicht automatisch zu einem legalen Parkplatz. Über diesen [📍 Google-Maps-Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.88490%2C%2010.23857) lässt sich HWN 104 öffnen.
+[HWN 104 in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.88490%2C%2010.23857). Wähle für die Anfahrt einen ausgewiesenen Parkplatz.
 
-<div class="android-only">
-  Auf einem Smartphone kann auch der
-  <a href="geo:51.88490,10.23857">🗺️ Geo-Link</a>
-  in einer Karten-App geöffnet werden.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.88490,10.23857">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Quellen und weiterführende Informationen
+## Quellen und weiterführende Informationen
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 104](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-104-traenkebachhuette/)
 - [Steinway Trail: offizielle Informationen zum Themenweg](https://www.steinway-trail.de/)

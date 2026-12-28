@@ -15,7 +15,7 @@ Das **Braunseck (HWN 138)** ist eine Waldwegkreuzung zwischen Buntenbock und Rie
 
 _Zuletzt geprüft: 30. Juli 2026. HWN 138 wird auf der aktuell geöffneten Defektseite der Harzer Wandernadel nicht als defekt geführt._
 
-#### HWN 138 kurz und knapp
+## HWN 138 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -26,41 +26,36 @@ _Zuletzt geprüft: 30. Juli 2026. HWN 138 wird auf der aktuell geöffneten Defek
 | Gute Kombination | HWN 137 und HWN 139 |
 | Koordinaten | 51.766777, 10.355222 |
 
-#### Warum heißt der Ort „Bahnhof“?
+## Warum heißt der Ort „Bahnhof“?
 
 Zu Beginn des 20. Jahrhunderts sollte eine rund 20 Kilometer lange Bahn von Clausthal-Ost über Buntenbock, Lerbach und Freiheit nach Osterode entstehen. Anfang 1914 war die Strecke vermessen; erste Schneisen waren bereits in den Wald geschlagen. Der große Höhenunterschied machte das Vorhaben technisch aufwendig: Geplant waren drei Tunnel mit etwa 150, 300 und 550 Metern Länge, neun Talbrücken von bis zu 150 Metern Länge und 30 Metern Höhe sowie elf Über- und Unterführungen.
 
 Buntenbock, Lerbach und Freiheit sollten eigene Bahnhöfe erhalten. Der Erste Weltkrieg beendete das Projekt, bevor Gleise verlegt wurden. Am Braunseck erinnert deshalb keine Ruine an die Bahn. Der überlieferte Ortsname und Spuren im Gelände erzählen von einer Planung, die das Leben der Oberharzer Bergstädte grundlegend hätte verändern können.
 
-#### Zustieg ab Buntenbock
+## Zustieg ab Buntenbock
 
 Der nachvollziehbarste Start ist der Wanderparkplatz **„An der Trift“** in Buntenbock. Folge von dort der Markierung des Harzer Försterstiegs Richtung Lerbach. Der Fernwanderweg verbindet Goslar mit Riefensbeek-Kamschlacken und berührt Granetalsperre, Innerstetalsperre sowie Sösetalsperre. Auf diesem Abschnitt dominieren breite Waldwege; einzelne Abschnitte können nach Forstarbeiten, Regen oder Schneeschmelze deutlich rauer sein.
 
 Die Hütte eignet sich für eine windgeschützte Pause, ersetzt aber keine Einkehr. Packe Getränke und Proviant ein. Mobilfunkempfang ist im Wald nicht garantiert, deshalb lohnt sich eine offline gespeicherte Karte. Im Winter können festgefahrener Schnee und Eis die unspektakulär wirkenden Steigungen schwieriger machen als im Sommer.
 
-#### Sinnvolle Stempelrunde
+## Sinnvolle Stempelrunde
 
 Vom Braunseck kannst du weiter zur **Kuckholzklippe (HWN 139)** wandern. Dort wartet ein Aussichtsturm, während Braunseck eher Geschichte und Waldatmosphäre bietet. Wer am Großen Sumpfteich startet, kann zuvor den **Bärenbrucher Teich (HWN 137)** in eine längere Runde einbauen. Beachte dabei, dass HWN 137 derzeit als defekt gemeldet ist.
 
 Für die reine Stempeltour ist Braunseck schnell erklärt; reizvoll wird das Ziel durch den Kontext. Wenn du die Linie im Gelände betrachtest und dir Tunnel, Brücken und einen Bahnhof vorstellst, wird aus einer stillen Kreuzung ein kleines Denkmal für die gescheiterte Oberharzbahn.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.766777%2C%2010.355222) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.766777%2C%2010.355222).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.766777,10.355222">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.766777,10.355222">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Bärenbrucher Teich“ (HWN 137)**](/stempelstelle-137-baerenbrucher-teich/)
 - [**„Kuckholzklippe“ (HWN 139)**](/stempelstelle-139-kuckholzklippe/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 138 / Braunseck](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-138-braunseck/)
 - [Stadt Osterode: Harzer Försterstieg](https://www.osterode.de/portal/seiten/harzer-foersterstieg-912000088-21351.html)

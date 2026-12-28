@@ -17,7 +17,7 @@ Am Fuß des Treppensteins wurden Reste einer mittelalterlichen Befestigung entde
 
 _Zuletzt geprüft: 30. Juli 2026. Gefahrenbaumfällungen und Straßenarbeiten führen im Okertal immer wieder zu Sperrungen. Aktuelle Absperrungen und Hinweise der Landesforsten haben Vorrang._
 
-#### HWN 117 kurz und knapp
+## HWN 117 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,7 +28,7 @@ _Zuletzt geprüft: 30. Juli 2026. Gefahrenbaumfällungen und Straßenarbeiten f�
 | Kinderwagen | nicht geeignet |
 | Koordinaten | 51.871834, 10.481389 |
 
-#### Rundweg 3 ab Romkerhall
+## Rundweg 3 ab Romkerhall
 
 Goslar Marketing beschreibt eine **5,58 Kilometer lange Runde** mit rund 213 Höhenmetern. Start ist am Parkplatz beim Wasserwerk nahe Romkerhall. Die Route führt am Wasserfall vorbei auf dem Bergmannschen Weg zum Treppenstein, anschließend zu den Kästeklippen und [**HWN 118 Kästehaus**](/stempelstelle-118-kaestehaus/). Über Hexenküche, Mausefalle und Feigenbaumklippe geht es zurück.
 
@@ -36,34 +36,29 @@ Die veröffentlichte Gehzeit von zwei Stunden ist reine Bewegungszeit. Mit Felsa
 
 Am Treppenstein lohnt sich die klare Trennung von Stempelziel und Aussicht: Der Kasten liegt unten am Weg, während die namensgebenden Steinstufen auf den Fels führen. So können weniger trittsichere Mitglieder einer Gruppe sicher an der Klippe warten, ohne dass die gemeinsame Runde oder der HWN-Abdruck entfallen muss.
 
-#### Anreise und alternative Kombination
+## Anreise und alternative Kombination
 
 Parke nur auf der ausgewiesenen Fläche; entlang der B498 gibt es keine sicheren improvisierten Stellplätze. Die veröffentlichte ÖPNV-Variante führt mit dem Bus bis **Waldhaus Okertal** und anschließend rund vier Kilometer zu Fuß nach Romkerhall. Linien und Takt können sich ändern, daher Fahrplan und Rückfahrt vorab prüfen.
 
 Wer alle vier Okertal-Stempel verbinden möchte, ergänzt [**Verlobungsinsel HWN 116**](/stempelstelle-116-verlobungsinsel-in-der-oker/) und [**Hallesche Hütte HWN 119**](/stempelstelle-119-hallesche-huette-an-den-ahrendsberger-klippen/). Daraus wird eine deutlich anspruchsvollere Tour mit steilen Auf- und Abstiegen. Die Vier-Stempel-Runde eignet sich nicht als spontane Verlängerung ohne Karte, Wasser und Zeitreserve.
 
-#### Sicherheit an den Klippen
+## Sicherheit an den Klippen
 
 Granit ist bei Nässe und Eis sehr glatt. Halte Kinder an den Felsrändern eng bei dir und verzichte bei Gewitter, Sturm oder schlechter Sicht auf exponierte Klippen. Kletterrouten gehören nur mit Erfahrung und vollständiger Ausrüstung begangen; der Wanderweg ist kein Klettersteig.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.871834%2C%2010.481389) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.871834%2C%2010.481389).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.871834,10.481389">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.871834,10.481389">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Kästehaus“ (HWN 118)**](/stempelstelle-118-kaestehaus/)
 - [**„Verlobungsinsel“ (HWN 116)**](/stempelstelle-116-verlobungsinsel-in-der-oker/)
 - [**„Hallesche Hütte“ (HWN 119)**](/stempelstelle-119-hallesche-huette-an-den-ahrendsberger-klippen/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 117 / Treppenstein](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-117-treppenstein/)
 - [Goslar Marketing: Rundwanderweg 3 mit Treppenstein und Kästeklippen](https://www.harzinfo.de/erlebnisse/tour/rundwanderweg-3-im-okertal)

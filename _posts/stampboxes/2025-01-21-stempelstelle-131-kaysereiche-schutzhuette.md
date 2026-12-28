@@ -17,7 +17,7 @@ Die namensgebende Eiche ist nicht mehr der ursprüngliche Baum. Nach mehreren Pf
 
 _Zuletzt geprüft: 30. Juli 2026. Die kurzen Zugänge sind auf den offiziellen Seiten nicht mit verlässlichen Kilometerwerten hinterlegt; für die Navigation zählt deshalb die aktuelle Beschilderung._
 
-#### HWN 131 kurz und knapp
+## HWN 131 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,13 +28,13 @@ _Zuletzt geprüft: 30. Juli 2026. Die kurzen Zugänge sind auf den offiziellen S
 | Schwierigkeit | auf dem direkten Forstweg leicht bis mittel |
 | Koordinaten | 51.79208, 10.27573 |
 
-#### Direkter Weg ab Taternplatz
+## Direkter Weg ab Taternplatz
 
 Die Harzer Wandernadel empfiehlt den **Parkplatz Taternplatz an der B242 oberhalb von Bad Grund**. Von dort folgst du dem Forstweg über den Gewitterplatz zur Kaysereiche. Der direkte Zugang ist die passende Variante, wenn du eine ruhige Waldwanderung ohne technische Schwierigkeiten suchst.
 
 Auch auf breiten Forstwegen können Nässe, Schnee, Eis oder frische Fahrspuren das Gehen erschweren. Festes Schuhwerk ist daher sinnvoll. Die Strecke wird nicht ausdrücklich als barrierefrei beschrieben; bei Kinderwagen, Rollator oder Rollstuhl solltest du den aktuellen Wegezustand vor Ort prüfen und keine durchgängige Eignung voraussetzen.
 
-#### Runde über die Hahnebalzer Teiche
+## Runde über die Hahnebalzer Teiche
 
 Eine veröffentlichte Rundtour verbindet **Taternplatz, Gewitterplatz, Kaysereiche, Oberen und Unteren Hahnebalzer Teich sowie Kreuzbacher Teich**. Der aufgezeichnete Vorschlag nennt **10,2 km**, rund **200 Höhenmeter** und etwa zwei Stunden reine Gehzeit. Für Pausen und die teils rustikaleren Abschnitte sind 2,5 bis 3,5 Stunden realistischer.
 
@@ -42,34 +42,29 @@ Am Unteren Hahnebalzer Teich verläuft der Track teilweise über Damm, Trampelpf
 
 Die Runde bietet mit [**Oberer Hahnebalzer Teich (HWN 141)**](/stempelstelle-141-oberer-hahnebalzer-teich/) einen zweiten Stempel.
 
-#### Längere Verbindung auf dem Harzer Försterstieg
+## Längere Verbindung auf dem Harzer Försterstieg
 
 HWN 131 liegt außerdem im Wegenetz des **Harzer Försterstiegs**. Vom Taternplatz kannst du über Gewitterplatz und Kaysereiche zur Lasfelder Tränke, zum Prinzenteich und weiter zur [**Kuckholzklippe (HWN 139)**](/stempelstelle-139-kuckholzklippe/) wandern. Das ist eine längere Streckentour und kein kurzer Zusatz zur Stempelrunde. Plane Rückweg oder Abholung vorab.
 
-#### Parken, Familien und praktische Hinweise
+## Parken, Familien und praktische Hinweise
 
 Am Taternplatz beginnt die klarste ausgeschilderte Variante. Beim Ein- und Ausfahren sowie beim Queren der B242 ist wegen des schnellen Straßenverkehrs Vorsicht nötig. Eine verlässlich dichte ÖPNV-Anbindung direkt am Ausgangspunkt geht aus den Tourenquellen nicht hervor; prüfe dafür den aktuellen VSN-Fahrplan, bevor du ohne Auto planst.
 
 Für wandernde Kinder ist der direkte Forstweg grundsätzlich überschaubar. Die Schutzhütte eignet sich als wettergeschützte Pause, ersetzt aber keine bewirtschaftete Einkehr. Nimm Getränke und Proviant mit. Nach Sturm oder Forstarbeiten können Wege kurzfristig gesperrt sein; Absperrungen niemals umgehen.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.79208%2C%2010.27573) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.79208%2C%2010.27573).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.79208,10.27573">🗺️ Link</a> 
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.79208,10.27573">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Oberer Hahnebalzer Teich“ (HWN 141)**](/stempelstelle-141-oberer-hahnebalzer-teich/)
 - [**„Kuckholzklippe“ (HWN 139)**](/stempelstelle-139-kuckholzklippe/)
 - [**„Eselsplatz“ (HWN 140)**](/stempelstelle-140-eselsplatz/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 131](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-131-kaysereiche-schutzhuette/)
 - [Rundtour ab Taternplatz über Kaysereiche und Hahnebalzer Teiche](https://www.outdooractive.com/de/route/wanderung/harz/rundtour-vom-taternplatz/253766912/)

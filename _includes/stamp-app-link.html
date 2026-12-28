@@ -1,0 +1,17 @@
+{%- comment -%}
+Sets stamp_number, stamp_app_url and stamp_app_label for the current article.
+guest_stamps.json is generated in CI from the released app, so its IDs always
+match the live app. Without it (local builds) the link opens the app itself.
+{%- endcomment -%}
+{%- assign stamp_copy = site.data.app_landing.stamp -%}
+{%- assign stamp_number = page.slug | split: '-' | slice: 1, 1 | first | plus: 0 -%}
+{%- assign stamp_record = site.data.guest_stamps.stamps | where: 'number', stamp_number | first -%}
+{%- if stamp_record -%}
+  {%- assign stamp_app_url = site.app_url | append: '/app/rnweb/map?stampId=' | append: stamp_record.id -%}
+  {%- assign stamp_app_label = stamp_copy.button | replace: '%n', stamp_number -%}
+  {%- assign stamp_app_title = stamp_copy.title | replace: '%n', stamp_number -%}
+{%- else -%}
+  {%- assign stamp_app_url = site.app_url -%}
+  {%- assign stamp_app_label = stamp_copy.button_generic -%}
+  {%- assign stamp_app_title = stamp_copy.title_generic -%}
+{%- endif -%}

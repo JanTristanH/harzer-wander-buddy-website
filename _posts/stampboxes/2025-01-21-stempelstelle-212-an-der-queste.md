@@ -13,19 +13,19 @@ imageSource: '📷 [Questenberg2008](https://commons.wikimedia.org/wiki/File:Que
 
 Die Stempelstelle 212 liegt an der Queste auf einem Bergrücken südwestlich des Dorfes Questenberg, etwa 100 Höhenmeter über dem Tal der Nasse. Der mit Kranz und Querholz geschmückte Stamm ist weithin sichtbar und gehört zu den ungewöhnlichsten Kulturzeichen des Südharzes. Vom Kamm blickt man auf Dorf, Burgruine und die engen Karsttäler.
 
-#### Die Queste
+## Die Queste
 
 Jedes Jahr zu Pfingsten wird das Questenfest gefeiert. Der Kranz wird erneuert, am Abend abgenommen und am Pfingstmontag wieder aufgerichtet. Oft werden „heidnische Wurzeln“ vermutet; ein lückenloser Nachweis bis in vorchristliche Zeit existiert jedoch nicht. Verlässlich ist die lebendige örtliche Tradition, nicht jede spätere Deutung.
 
 Questenberg wird im 13. Jahrhundert im Zusammenhang mit Burgleuten fassbar. Die Burgruine liegt auf der gegenüberliegenden Talseite. Queste, Burg und der Durchbruch der Nasse erklären, warum der Ort trotz geringer Größe historisch und landschaftlich auffällt.
 
-#### Wanderwege zur Queste
+## Wanderwege zur Queste
 
 Ein guter Startpunkt ist der öffentliche Bereich nahe dem Gasthaus „Zur Queste“. Von dort folgt man dem Questensymbol steil bergauf. Die oft „Gletschertöpfe“ genannten Hohlformen am Weg entstanden nicht durch einen Gletscher, sondern gehören zum alten Fluss- und Karstrelief der Nasse.
 
 Der Aufstieg enthält Treppen, Fels und bei Nässe rutschige Abschnitte. Feste Schuhe und freie Hände sind wichtiger als die kurze Distanz. Ob das Gasthaus geöffnet ist, wird vorab geprüft; Wasser wird unabhängig von einer Einkehr mitgenommen.
 
-#### Queste, Fest und Karst respektvoll erleben
+## Queste, Fest und Karst respektvoll erleben
 
 Während des Pfingstfests gelten Verkehrsregelungen, Veranstaltungszeiten und örtliche Hinweise. Wer Ruhe sucht, wählt einen anderen Termin. Außerhalb des Fests bleibt die Queste ein Kulturdenkmal: Kranz, Stamm und Befestigungen werden nicht erklettert oder verändert.
 
@@ -39,24 +39,19 @@ Vom Questenkamm ist die Topografie des Ortes gut zu lesen: Die Nasse durchschnei
 
 Das Questenfest bindet viele Einwohner ehrenamtlich ein. Besuchende respektieren Zeremonien, Auf- und Abbauzeiten sowie abgesperrte Bereiche. Außerhalb von Pfingsten bleibt der Brauch über Informationstafeln und das weithin sichtbare Symbol verständlich. Der Kranz wird nicht als bloße Fotodekoration behandelt, sondern als Teil einer lebendigen lokalen Tradition.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.493279%2C11.117194) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.493279%2C11.117194).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.493279,11.117194">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.493279,11.117194">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Schöne Aussicht Hainrode“ (HWN 210)**](/stempelstelle-210-schoene-aussicht-hainrode/)
 - [**„Bauerngraben“ (HWN 213)**](/stempelstelle-213-bauerngraben/)
 - [**„Reesbergdoline“ (HWN 214)**](/stempelstelle-214-reesbergdoline/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 212](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-212-an-der-queste/)
 - [Biosphärenreservat Karstlandschaft Südharz: Besuchen und Erleben](https://www.biosphaerenreservat-karstlandschaft-suedharz.de/besuchen-erleben/)

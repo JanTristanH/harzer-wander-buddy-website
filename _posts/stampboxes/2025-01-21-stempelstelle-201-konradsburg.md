@@ -15,20 +15,20 @@ Die Konradsburg liegt etwa drei Kilometer südlich von Ermsleben auf einem rund 
 
 Nach 1120 verließen die Herren von der Konradsburg den Bergsporn und errichteten im Selketal die Burg Falkenstein. Ab 1142 begegnet die Familie unter dem neuen Namen. Auf der verlassenen Stammburg entstand ein Benediktinerkloster, das über Jahrhunderte geistliches und wirtschaftliches Zentrum am östlichen Harzrand war. Nach den Umbrüchen des Bauernkriegs wurde das Kloster im 16. Jahrhundert aufgegeben.
 
-#### Historische Bedeutung
+## Historische Bedeutung
 
 Ab 1712 wurde die Konradsburg landwirtschaftlich genutzt. Im ehemaligen Kreuzgang steht ein zweigeschossiges Brunnenhaus mit einem mehr als 45 Meter tiefen Brunnen. Ein rekonstruiertes Eselstretrad veranschaulicht, wie Wasser aus großer Tiefe gehoben wurde. Die gedrungene Krypta unter dem Chor gehört zu den eindrucksvollsten erhaltenen Räumen.
 
 In den 1970er-Jahren war die Bausubstanz stark gefährdet. Eine Bürgerbewegung begann 1982 mit Sicherungsarbeiten; aus ihr entstand 1990 der Förderkreis Konradsburg. Das ehrenamtliche Engagement erklärt, warum Öffnung, Führungen, Café und Veranstaltungen nicht wie ein jederzeit verfügbares Großmuseum behandelt werden sollten.
 
-#### Wanderwege zur Konradsburg
+## Wanderwege zur Konradsburg
 
 - **Siedlung Burgrund**: Von hier führt ein beschilderter Wanderweg hinauf zur Burg.
 - **Holländermühle bei Endorf**: Beschilderte Feldwege leiten von der Mühle zur Burg.
 
 Beide Varianten verlaufen überwiegend über offene Feld- und Wirtschaftswege. Bei Sonne fehlen lange Schattenpassagen, bei Nässe können die Wege schmierig werden. Aus Ermsleben ist die Strecke länger, lässt sich aber gut als Rundtour gestalten. Forst- und Landwirtschaftsverkehr hat Vorrang; Zufahrten zur Burg bleiben frei.
 
-#### Besichtigung, Einkehr und Kombinationen
+## Besichtigung, Einkehr und Kombinationen
 
 Die offizielle Internetseite nennt für Kirche, Krypta, Brunnenhaus und Außenanlagen saisonale Besuchszeiten. Allerdings weichen zwei Unterseiten bei den Sommerzeiten voneinander ab. Deshalb werden aktuelle Öffnung und Veranstaltungen unmittelbar vor der Tour geprüft. Führungen sind nach Vereinbarung möglich.
 
@@ -38,23 +38,18 @@ Für Familien bietet die Konradsburg viele anschauliche Elemente, doch Brunnen, 
 
 Eine längere kulturgeschichtliche Route verbindet HWN 201 gedanklich mit der [**Burg Falkenstein (HWN 200)**](/stempelstelle-200-burg-falkenstein/): Hier lag der ältere Familiensitz, dort der spätere. Zu Fuß ist das jedoch eine ausgedehnte Unternehmung. Für eine kompakte Runde passen Holländermühle, Friedrichshohenberg und Ermsleben besser zusammen.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.714001%2C11.348000) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.714001%2C11.348000).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.714001,11.348000">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.714001,11.348000">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Burg Falkenstein“ (HWN 200)**](/stempelstelle-200-burg-falkenstein/)
 - [**„Mausoleum“ (HWN 207)**](/stempelstelle-207-mausoleum/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 201](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-201-konradsburg/)
 - [Förderkreis Konradsburg: Anlage und aktuelle Besuchszeiten](https://www.konradsburg.com/)
