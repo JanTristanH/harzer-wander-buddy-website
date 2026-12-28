@@ -15,13 +15,13 @@ Die **Schöne Aussicht am Bielstein** liegt auf etwa 495 Metern westlich oberhal
 
 Die Hütte ist nicht bewirtschaftet. Sie bietet Schutz bei einem kurzen Schauer, aber keine sichere Zuflucht bei Gewitter oder Sturm. Eigener Abfall wird wieder mitgenommen, und Feuer ist nur dort erlaubt, wo es ausdrücklich ausgewiesen ist.
 
-#### Aufstieg aus Lautenthal
+## Aufstieg aus Lautenthal
 
 Als geeigneten Start nennt die Harzer Wandernadel den Bereich an der Grundschule in Lautenthal. Von dort führt die Route über den **Bielsteinweg**, durch das Bischofstal und am alten Wasserhaus vorbei zur Bielsteinslaube. Der Weg gewinnt stetig Höhe und verbindet Ortsrand, Bergbaufolgelandschaft und Wald.
 
 Parkmöglichkeiten an einer Schule sind begrenzt und können werktags benötigt werden. Besser werden reguläre öffentliche Stellflächen im Ort genutzt. Lautenthal ist außerdem mit dem Bus erreichbar; der aktuelle Fahrplan bestimmt bei einer Streckentour die Rückkehr.
 
-#### Landschaft und Bergbauumfeld
+## Landschaft und Bergbauumfeld
 
 Lautenthal wurde durch den Erzbergbau geprägt. Am Kranichberg und entlang alter Gräben sind zahlreiche Spuren von Schächten, Wasserführung und Transport erhalten. Auch wenn HWN 106 selbst kein technisches Denkmal ist, führt der Weg durch diese Kulturlandschaft. Alte Wasserbauwerke, Mundlöcher und Halden werden nur von freigegebenen Wegen betrachtet.
 
@@ -29,7 +29,7 @@ Der Bielsteinweg besteht überwiegend aus Wald- und Forstwegen, ergänzt um nat�
 
 Das alte Wasserhaus am Weg ist ein Orientierungspunkt aus der lokalen Wasser- und Bergbaugeschichte. Gebäude und technische Anlagen werden nur von außen beziehungsweise entsprechend der Beschilderung betrachtet. Private Zufahrten rund um Lautenthal sind nicht Teil des Wanderwegs, auch wenn digitale Karten eine Verbindung anzeigen.
 
-#### Runde statt bloßem Hinweg
+## Runde statt bloßem Hinweg
 
 Für eine längere Tour lässt sich der Bielstein mit dem **Maaßener Gaipel (HWN 107)** verbinden. Dort werden Bergbaugeschichte und Aussicht noch unmittelbarer. Auch eine Verbindung Richtung Mandolinenhütte oder Luchsstein ist möglich, wird aber zu einer ausgedehnten Waldtour mit zusätzlichen Höhenmetern.
 
@@ -37,24 +37,19 @@ Direkt an HWN 106 gibt es keine Versorgung. Wasser und Proviant gehören mit. Fa
 
 Wer denselben Weg zurückgeht, erkennt Abzweige aus anderer Perspektive oft schlechter. Ein Foto des letzten Wegweisers oder ein gespeicherter Track hilft, ohne neue Markierungen anzubringen. Am frühen Nachmittag bleibt genug Reserve für einen langsamen Abstieg.
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Maaßener Gaipel“ (HWN 107)**](/stempelstelle-107-maassener-gaipel/)
 - [**„Mandolinenhütte“ (HWN 142)**](/stempelstelle-142-mandolinenhuette/)
 - [**„Luchsstein“ (HWN 103)**](/stempelstelle-103-luchsstein/)
 
-#### Anfahrt zur Stempelstelle
+## Anfahrt zur Stempelstelle
 
-Die Zielkoordinaten führen zum Stempelkasten, nicht automatisch zu einem legalen Parkplatz. Über diesen [📍 Google-Maps-Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.87683%2C%2010.29205) lässt sich HWN 106 öffnen.
+[HWN 106 in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.87683%2C%2010.29205). Wähle für die Anfahrt einen ausgewiesenen Parkplatz.
 
-<div class="android-only">
-  Auf einem Smartphone kann auch der
-  <a href="geo:51.87683,10.29205">🗺️ Geo-Link</a>
-  in einer Karten-App geöffnet werden.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.87683,10.29205">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Quellen und weiterführende Informationen
+## Quellen und weiterführende Informationen
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 106](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-106-schoene-aussicht-bielstein/)
 - [Tourist-Information Oberharz: Bergbau in Lautenthals Umgebung](https://www.oberharz.de/kultur-natur/bergbau/bergbau-in-der-umgebung)

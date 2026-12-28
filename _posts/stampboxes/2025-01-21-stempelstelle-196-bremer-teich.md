@@ -15,17 +15,17 @@ Der Bremer Teich liegt südwestlich von Gernrode im Wald zwischen Sternhaus und 
 
 Die Harzer Wandernadel datiert den Auftrag der anhaltischen Landesherren auf 1796. Ingenieur Bremer legte den zunächst „Hirschteich“ genannten Speicher an; später ging sein Name auf Teich und Graben über. Abweichende Jahreszahlen in anderen Darstellungen zeigen, dass historische Kurzfassungen nicht immer einheitlich sind. Für die Tour ist entscheidend, dass Damm und Wasserführung Teil der gestalteten Kulturlandschaft und kein natürlicher Bergsee sind.
 
-#### Historische Bedeutung
+## Historische Bedeutung
 
 Der Teich diente zunächst dem herrschaftlichen Umfeld und entwickelte sich später zum Erholungsort. Seit den 1950er-Jahren wird das Gelände touristisch genutzt. Heute betreibt das Harz-Camp einen Campingplatz, einen saisonalen Badestrand und gastronomische Angebote. Tagesgäste beachten Badeordnung, Eintritts- beziehungsweise Parkregelung und mögliche Änderungen des Wasserbetriebs. Ein offener Grundablass oder eine betriebliche Sperrung ist kein Detail, sondern ein Sicherheitsgrund, nicht ins Wasser zu gehen.
 
-#### Wanderwege zum Bremer Teich
+## Wanderwege zum Bremer Teich
 
 - **Kurzer Waldweg:** Vom früheren Forsthaus Haferfeld führt eine gut planbare Route durch den Wald zum Damm. Vor Ort gilt die aktuelle Beschilderung; Straßenränder und Rettungszufahrten sind keine Parkplätze.
 - **Vom Sternhaus:** Die Strecke ist relativ kurz und lässt sich mit Wegen im Ramberggebiet kombinieren.
 - **Stempelrunde:** Vom Teich führen Waldwege zum [**Bärendenkmal (HWN 184)**](/stempelstelle-184-baerendenkmal/), zur [**Großen Teufelsmühle (HWN 189)**](/stempelstelle-189-grosse-teufelsmuehle/) und zum [**Bergrat-Müller-Teich (HWN 190)**](/stempelstelle-190-bergrat-mueller-teich/). Eine Offlinekarte hilft an den zahlreichen Forstwegkreuzungen.
 
-#### Praktische Hinweise für Teich und Wald
+## Praktische Hinweise für Teich und Wald
 
 Für den einzelnen Stempel genügt eine kurze Runde zum Damm. Wer daraus eine Halbtageswanderung macht, erlebt den Unterschied zwischen dem touristischen Ufer und den stilleren Wegen des Ramberggebiets. Nach Regen sind Abschnitte aufgeweicht; auf dem Damm und an Uferböschungen ist Abstand zur Kante sinnvoll. Bei Sturm oder Forstarbeiten werden Sperrungen respektiert.
 
@@ -36,24 +36,19 @@ Die Runde zu den benachbarten Stempeln enthält mehr Höhenmeter, als die Lage a
 Am Damm lohnt ein Blick auf Zu- und Ablauf statt nur auf den Strand. Der Wasserstand kann sich durch Niederschlag, Trockenheit oder betriebliche Maßnahmen verändern. Ufer, die bei Niedrigwasser frei liegen, werden nicht als Abkürzung genutzt. So bleibt die historische Funktion des künstlich aufgestauten Teichs nachvollziehbar, ohne empfindliche Schlammbereiche zu betreten.
 
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&destination=51.684944%2C11.112306) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&destination=51.684944%2C11.112306).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.684944,11.112306">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.684944,11.112306">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Bärendenkmal“ (HWN 184)**](/stempelstelle-184-baerendenkmal/)
 - [**„Bergrat-Müller-Teich“ (HWN 190)**](/stempelstelle-190-bergrat-mueller-teich/)
 - [**„Große Teufelsmühle“ (HWN 189)**](/stempelstelle-189-grosse-teufelsmuehle/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: offizielle Seite zu HWN 196](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-196-bremer-teich/)
 - [Harz-Camp Bremer Teich: Freizeit, Badestelle und Regeln](https://www.harz-camp-gernrode.de/freizeit-im-harz/)

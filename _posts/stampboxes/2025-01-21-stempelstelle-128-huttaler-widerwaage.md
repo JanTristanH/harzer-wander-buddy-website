@@ -17,7 +17,7 @@ Genau dieses Umkehren der Fließrichtung erklärt den Namen „Widerwaage“. De
 
 _Zuletzt geprüft: 30. Juli 2026. HWN 128 wird auf der aktuell geöffneten Defektseite der Harzer Wandernadel nicht als defekt geführt._
 
-#### HWN 128 kurz und knapp
+## HWN 128 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -28,42 +28,37 @@ _Zuletzt geprüft: 30. Juli 2026. HWN 128 wird auf der aktuell geöffneten Defek
 | Einkehr | als Erweiterung am Polsterberger Hubhaus |
 | Koordinaten | 51.785728, 10.377440 |
 
-#### Kurzer Zustieg ab Entensumpf
+## Kurzer Zustieg ab Entensumpf
 
 Der sinnvollste Start für einen gezielten Stempelbesuch ist der **Parkplatz Entensumpf** an der B 242 östlich von Clausthal-Zellerfeld. Von der Welterbe-Infostele führt der WasserWanderWeg in ungefähr 1,5 Kilometern zum Bauwerk. Folge der Beschilderung und nutze an Abzweigungen eine aktuelle Offlinekarte.
 
 Die Strecke wird als leicht beschrieben, bleibt aber ein Natur- und Denkmalweg. Feuchte Grabenränder, Wurzeln und winterliches Eis können den Untergrund anspruchsvoller machen. Klettere weder auf die Bogenbrücke außerhalb der vorgesehenen Wege noch auf Wehr- und Mauerteile. Die Anlage ist ein funktionierendes Kulturdenkmal.
 
-#### So arbeitete die Widerwaage
+## So arbeitete die Widerwaage
 
 Ein „Fehlschlag“, ein hölzernes Wehr, staut das kleine Becken an. Über den Huttaler Wasserlauf ist es mit dem jenseits des Höhenzuges liegenden Hirschler Teich verbunden. Bei Bedarf konnte Wasser aus Huttaler Graben und Polsterberger Hubkunst auf hohem Niveau zum Hirschler Teich gelangen. Dort diente es der Kraftversorgung der ergiebigen Gruben Caroline und Dorothea.
 
 Bei Hochwasser wurden Schütze beziehungsweise Notbretter angepasst: Das Gefälle kehrte sich um, sodass Wasser vom Hirschler Teich durch den Wasserlauf zur Widerwaage und weiter Richtung Söse abfloss. Damit half das System auch, Clausthal zu entlasten. Die Anlage wurde 2023 denkmalgerecht saniert.
 
-#### Große Welterbe-Runde
+## Große Welterbe-Runde
 
 Wer mehr Zeit hat, kann die Huttaler Widerwaage mit der Hirschler-Pfauenteich-Kaskade, dem Dammgraben, dem Polsterberger Hubhaus und dem Jägersbleeker Teich verbinden. Die offizielle Welterbe-Führung „Wo Wasser rückwärts fließt“ ist mit etwa 3 Stunden 50 Minuten und „leicht“ angegeben; eine individuelle Runde braucht ebenfalls mehrere Stunden.
 
 Am [**Jägersbleeker Teich wartet HWN 127**](/stempelstelle-127-weppner-huette-jaegersbleeker-teich/), die am 30. Juli 2026 jedoch offiziell als defekt gemeldet ist. Für eine Einkehr bietet sich das Polsterberger Hubhaus an; dessen Öffnungszeiten musst du separat prüfen. Wasser und einen Snack solltest du unabhängig davon dabeihaben.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.785728%2C%2010.377440) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.785728%2C%2010.377440).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen 
-  <a href="geo:51.785728,10.377440">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.785728,10.377440">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Weppner Hütte“ (HWN 127)**](/stempelstelle-127-weppner-huette-jaegersbleeker-teich/)
 - [**„Braunseck“ (HWN 138)**](/stempelstelle-138-braunseck/)
 - [**„Bärenbrucher Teich“ (HWN 137)**](/stempelstelle-137-baerenbrucher-teich/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 128 / Huttaler Widerwaage](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-128-huttaler-widerwaage/)
 - [UNESCO-Welterbe im Harz: Tour „Wo Wasser rückwärts fließt“](https://www.welterbeimharz.de/unterwegs-im-welterbe/fuehrungen/oberharzer-wasserwirtschaft-ueber-tage-1)

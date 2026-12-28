@@ -15,7 +15,7 @@ Die **Hanskühnenburg (HWN 144)** steht auf 811 Metern Höhe auf dem langgezogen
 
 _Zuletzt geprüft: 30. Juli 2026. HWN 144 wird auf der aktuell geöffneten Defektseite der Harzer Wandernadel nicht als defekt geführt._
 
-#### HWN 144 kurz und knapp
+## HWN 144 kurz und knapp
 
 | Frage | Antwort |
 |---|---|
@@ -26,13 +26,13 @@ _Zuletzt geprüft: 30. Juli 2026. HWN 144 wird auf der aktuell geöffneten Defek
 | Einkehr | saisonal, mittwochs regulär geschlossen |
 | Koordinaten | 51.728138, 10.403361 |
 
-#### Geschichte auf dem Acker
+## Geschichte auf dem Acker
 
 Der Name „Acker“ geht wahrscheinlich auf das mittelhochdeutsche „agger“ für Wall oder langgestreckten Rücken zurück und nicht auf ein landwirtschaftliches Feld. 1889 entstand an der Hanskühnenburg ein hölzerner Aussichtsturm. 1914 folgte ein steinerner Bau; 1974 und 1975 wurde die Anlage grundlegend erneuert und erweitert.
 
 Bereits 1784 besuchte Johann Wolfgang von Goethe den nahe gelegenen Hanskühnenburgfelsen. Heute ist die Baude der praktische Mittelpunkt, während der Nationalpark ringsum Waldentwicklung und Naturdynamik schützt. Bleibe deshalb konsequent auf den markierten Wegen.
 
-#### Ackerstraße oder Reitstieg
+## Ackerstraße oder Reitstieg
 
 Der häufig gewählte Start ist **Stieglitzeck** an der B 242 bei den Windenergieanlagen. Die breite Ackerstraße ist technisch einfacher und bei unsicherem Wetter meist die vernünftigere Wahl. Der Reitstieg ist schmaler, wurzeliger und anspruchsvoller. Bei Nässe, Schnee oder Eis kann er ungeeignet sein. Prüfe vorab die aktuelle Wegesperrungskarte des Nationalparks.
 
@@ -40,33 +40,28 @@ Von **Riefensbeek-Kamschlacken** beschreibt die Stadt Osterode eine ausgeschilde
 
 Eine dritte, lange Variante beginnt in Osterode an der Bleichestelle und führt über Sösetalsperre beziehungsweise Vorsperre hinauf. Sie gehört in die Kategorie Tagestour, nicht kurzer Stempelspaziergang.
 
-#### Einkehr richtig planen
+## Einkehr richtig planen
 
 Der Betreiber nennt für **April bis September 9 bis 17 Uhr**, für **Oktober bis März 9 bis 16 Uhr**. Regulärer Ruhetag ist Mittwoch; an niedersächsischen Feiertagen kann davon abgewichen werden. Wetter, Urlaub oder betriebliche Gründe können Zeiten ändern. Kontrolliere deshalb am Wandertag die Betreiberseite und nimm unabhängig von einer geplanten Einkehr Wasser sowie Notproviant mit.
 
 Der Kartenpunkt markiert den Stempelkasten bei der Baude. Ob Gaststätte, Toiletten oder Innenräume geöffnet sind, ist davon unabhängig. Im Hochharz kann das Wetter rasch umschlagen; wind- und regendichte Kleidung gehört auch an warmen Tagen in den Rucksack.
 
-#### Stempel kombinieren
+## Stempel kombinieren
 
-Vom **Eleonorenblick (HWN 147)** nennt die Harzer Wandernadel etwa vier Kilometer bis zur Hanskühnenburg. Auch **Köte Schindelkopf (HWN 143)** lässt sich in eine lange Runde einbauen. Rechne dabei nicht nur Hinwegkilometer, sondern Rückweg, Höhenmeter und frühe Dämmerung mit ein.
+Vom **Eleonorenblick (HWN 147)** nennt die Harzer Wandernadel etwa vier Kilometer bis zur Hanskühnenburg. Auch **Köte Schindelkopf (HWN 143)** lässt sich in eine lange Runde einbauen. Plane auch den Rückweg und die Höhenmeter ein. Rechne im Winter mit früher Dämmerung.
 
-#### Anfahrt
+## Anfahrt
 
-Unter diesem [📍 Link](https://www.google.com/maps/dir/?api=1&origin=&destination=51.728138%2C%2010.403361) ist die Stempelstelle der Harzer Wandernadel in Google Maps zu finden.
+[Stempelkasten in Google Maps öffnen](https://www.google.com/maps/dir/?api=1&origin=&destination=51.728138%2C%2010.403361).
 
-<div class="android-only">
-  Auf einem Handy kannst du auch diesen
-  <a href="geo:51.728138,10.403361">🗺️ Link</a>
-  verwenden, um den Ort in einer Kartenapp zu öffnen.
-  <p></p>
-</div>
+<p class="android-only"><a href="geo:51.728138,10.403361">Stempelstelle in einer Android-Karten-App öffnen</a></p>
 
-#### Stempel in der Nähe
+## Stempel in der Nähe
 
 - [**„Köte Schindelkopf“ (HWN 143)**](/stempelstelle-143-koete-schindelkopf/)
 - [**„Eleonorenblick“ (HWN 147)**](/stempelstelle-147-eleonorenblick/)
 
-#### Quellen und aktuelle Planung
+## Quellen und aktuelle Planung
 
 - [Harzer Wandernadel: Stempelstelle 144 / Hanskühnenburg](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-144-hanskuehnenburg/)
 - [Hanskühnenburg: Betreiberseite und Öffnungszeiten](https://www.hanskuehnenburg-im-harz.de/)

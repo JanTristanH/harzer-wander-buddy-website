@@ -3,10 +3,13 @@
   const stateNode = document.querySelector('[data-share-state]');
   const chipNode = document.querySelector('[data-share-chip]');
   const openNode = document.querySelector('[data-share-open]');
+  const webNode = document.querySelector('[data-share-web]');
   const fineprintNode = document.querySelector('[data-share-fineprint]');
 
   const MOBILE_USER_AGENT = /Android|iPhone|iPad|iPod|Mobile/i;
-  const SAFE_FALLBACK = '/app-waitlist';
+  const SAFE_FALLBACK = 'https://app.harzer-wander-buddy.de';
+  const WEB_APP_BASE = SAFE_FALLBACK + '/app/rnweb';
+  const ROUTE_SEGMENTS = { parking: 'parking', stamp: 'stamps', tour: 'tours' };
 
   function readParam(name) {
     const value = new URLSearchParams(window.location.search).get(name);
@@ -14,43 +17,30 @@
   }
 
   function isSafeId(value) {
-    return /^[A-Za-z0-9._:-]+$/.test(value);
+    // "." and ".." would be resolved away by URL normalisation.
+    return /^[A-Za-z0-9._:-]+$/.test(value) && value !== '.' && value !== '..';
   }
 
-  function buildNativeTarget(kind, id, poiKind) {
+  function resolveRoute(kind, id, poiKind) {
     if (!isSafeId(id)) {
       return null;
     }
 
-    if (kind === 'poi') {
-      if (poiKind === 'parking') {
-        return `harzerwanderbuddyapp://parking/${encodeURIComponent(id)}`;
-      }
+    const type = kind === 'poi' ? poiKind : kind;
+    const segment = Object.prototype.hasOwnProperty.call(ROUTE_SEGMENTS, type) ? ROUTE_SEGMENTS[type] : null;
+    return segment ? `${segment}/${encodeURIComponent(id)}` : null;
+  }
 
-      if (poiKind === 'stamp') {
-        return `harzerwanderbuddyapp://stamps/${encodeURIComponent(id)}`;
-      }
+  function buildNativeTarget(kind, id, poiKind) {
+    const route = resolveRoute(kind, id, poiKind);
+    return route ? `harzerwanderbuddyapp://${route}` : null;
+  }
 
-      if (poiKind === 'tour') {
-        return `harzerwanderbuddyapp://tours/${encodeURIComponent(id)}`;
-      }
-
-      return null;
-    }
-
-    if (kind === 'stamp') {
-      return `harzerwanderbuddyapp://stamps/${encodeURIComponent(id)}`;
-    }
-
-    if (kind === 'parking') {
-      return `harzerwanderbuddyapp://parking/${encodeURIComponent(id)}`;
-    }
-
-    if (kind === 'tour') {
-      return `harzerwanderbuddyapp://tours/${encodeURIComponent(id)}`;
-    }
-
-    return null;
+  // The web app serves every detail route directly; opening only its root
+  // would drop the shared item and land on the list or the onboarding.
+  function buildWebTarget(kind, id, poiKind) {
+    const route = resolveRoute(kind, id, poiKind);
+    return route ? `${WEB_APP_BASE}/${route}` : null;
   }
 
   function setState(message) {
@@ -104,13 +94,13 @@
 
   if (share.kind === 'poi') {
     if (share.poiKind === 'parking') {
-      setChip('POI · Parkplatz');
+      setChip('Parkplatz');
     } else if (share.poiKind === 'stamp') {
-      setChip('POI · Stempel');
+      setChip('Stempelstelle');
     } else if (share.poiKind === 'tour') {
-      setChip('POI · Tour');
+      setChip('Tour');
     } else {
-      setChip('POI');
+      setChip('Ort');
     }
   } else if (share.kind === 'stamp') {
     setChip('Stempelstelle');
@@ -123,11 +113,11 @@
   }
 
   if (!target && share.kind !== 'generic') {
-    setState('Ungültiger oder unvollständiger Link. Du wirst zur Warteliste weitergeleitet.');
+    setState('Ungültiger oder unvollständiger Link. Du wirst zur Web-App weitergeleitet.');
   } else if (target) {
-    setState('Link wird in der App geöffnet ...');
+    setState('Link wird in der App geöffnet …');
   } else {
-    setState('Warteliste wird geöffnet ...');
+    setState('Web-App wird geöffnet ...');
   }
 
   if (share.hasPreviewQuery && (share.title || share.description || share.image)) {
@@ -149,8 +139,12 @@
   }
 
   setOpenLink(effectiveTarget);
+  const webTarget = buildWebTarget(share.kind, share.id, share.poiKind);
+  if (webNode && webTarget) {
+    webNode.href = webTarget;
+  }
   if (openNode) {
-    openNode.textContent = target ? 'In der App öffnen' : 'Warteliste öffnen';
+    openNode.textContent = target ? 'In der App öffnen' : 'Web-App öffnen';
   }
 
   if (share.kind !== 'generic' && effectiveTarget && MOBILE_USER_AGENT.test(navigator.userAgent)) {
@@ -166,10 +160,10 @@
     }
 
     if (share.kind !== 'generic' && effectiveTarget) {
-      setState('Tippe auf "In der App öffnen", um den Link direkt zu starten.');
+      setState('Tippe auf "In der App öffnen", um den geteilten Link zu öffnen.');
       return;
     }
 
-    setState('Dieser Link führt zur Warteliste und nicht direkt in die App.');
+    setState('Dieser Link führt zur Web-App und nicht direkt in die App.');
   });
 })();
