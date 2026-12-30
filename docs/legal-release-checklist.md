@@ -17,7 +17,7 @@ Stand: 14. Oktober 2026. Website und App sind getrennte Projekte. Die Website ve
 
 ### Resend: Konto-E-Mails der App
 
-Seit Dezember 2026 versendet Resend statt STRATO die Bestätigungs- und Passwort-E-Mails von Supabase Auth. STRATO bleibt für Domain und Postfach. Änderungen immer zugleich in `_pages/app-privacy-policy.md` und in der App-Datenschutzerklärung (`backend/hwb/srv/legal-content.js` im App-Repository) nachziehen. Quellen: [DPA](https://resend.com/legal/dpa), [DSGVO-Seite](https://resend.com/security/gdpr).
+Seit Dezember 2026 versendet Resend statt STRATO die Bestätigungs- und Passwort-E-Mails von Supabase Auth. STRATO bleibt für Domain und Postfach. App-Datenschutz und Nutzungshinweise werden nur noch in `backend/hwb/srv/legal-content.js` im App-Repository gepflegt; `/policies/privacy-policy` und `/policies/terms-of-service` leiten dorthin weiter. Die Datenschutzhinweise für diese Website bleiben in `_pages/privacy-policy.md`. Quellen: [DPA](https://resend.com/legal/dpa), [DSGVO-Seite](https://resend.com/security/gdpr).
 
 ### STRATO: Domain und E-Mail
 
@@ -65,14 +65,14 @@ Die bereits im App-Repository vorbereiteten Änderungen benötigen ein separates
 2. Die Kontolöschung einschließlich Supabase Auth mit einem Testkonto prüfen. Die dafür benötigten Admin-Zugangsdaten ausschließlich serverseitig bereitstellen.
 3. Den vorbereiteten Einstieg `util/runAccountDeletionJob.js` als Cloud Run Job in europe-west1 deployen und über Cloud Scheduler, zum Beispiel alle fünf Minuten, ausführen lassen. Gleiche migrierte Datenbank und Server-Secrets verwenden. Job-Fehler/überfällige Warteschlangeneinträge überwachen. Die erfolgreiche Einrichtung mit `ACCOUNT_DELETION_SCHEDULER_CONFIRMED=true` bestätigen. Der Timer im Webserver allein ist bei anfragebasierter CPU-Zuteilung/Skalierung auf null kein verlässlicher Scheduler.
 4. `MOBILE_CORS_ORIGINS` auf die produktiven Web-Ursprünge setzen, `npm run check:legal-release --prefix backend/hwb` ausführen und mit einem isolierten produktionsnahen Testkonto Export, Kontolöschung und Provider-Wiederholung testen.
-5. Nach erfolgreichem Deployment die Löschseite ohne Anmeldung prüfen und erst dann `app_account_deletion_url` auf `https://app.harzer-wander-buddy.de/legal/konto-loeschen` setzen. Die App-Texte mit den öffentlichen Website-Fassungen abgleichen.
+5. Nach erfolgreichem Deployment die Löschseite ohne Anmeldung prüfen und erst dann `app_account_deletion_url` auf `https://app.harzer-wander-buddy.de/legal/konto-loeschen` setzen.
 
 6. Native Release-Builds mit den reduzierten Berechtigungen erstellen. Datenschutz-URL, Google-Play-Lösch-URL, Data Safety/Apple Privacy Labels, EU-Händlerstatus und Review-Testzugang in den Store-Konsolen vervollständigen. Falls Sign in with Apple angeboten wird, dessen Tokenwiderruf bei Löschung gesondert implementieren. Eine erfolgreiche Website-Veröffentlichung ersetzt diese Store-Schritte nicht.
 
 
 ## Google-Anmeldung
 
-Nach dem Website-Deployment https://www.harzer-wander-buddy.de/policies/terms-of-service ohne Anmeldung prüfen und im Google-Auth-Branding als Nutzungsbedingungen hinterlegen. Als Startseite https://www.harzer-wander-buddy.de/app und als Datenschutzerklärung https://www.harzer-wander-buddy.de/policies/privacy-policy verwenden. Beide Seiten ohne Anmeldung prüfen.
+Nach dem Website-Deployment https://www.harzer-wander-buddy.de/policies/terms-of-service ohne Anmeldung prüfen und im Google-Auth-Branding als Nutzungsbedingungen hinterlegen. Als Startseite https://www.harzer-wander-buddy.de/app und als Datenschutzerklärung https://www.harzer-wander-buddy.de/policies/privacy-policy verwenden. Beide Seiten ohne Anmeldung prüfen. Die zwei `/policies/`-Adressen leiten auf `https://app.harzer-wander-buddy.de/legal/nutzungshinweise` und `https://app.harzer-wander-buddy.de/legal/datenschutz` weiter; bereits hinterlegte Adressen funktionieren dadurch weiter.
 
 ## Rechtliche Quellen
 
