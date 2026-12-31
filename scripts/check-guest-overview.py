@@ -71,9 +71,20 @@ def check(site):
         assert Document(page.read_text()).find('meta', name='robots')[0]['content'] == 'noindex,follow'
     urls = [n.text for n in ET.parse(site / 'sitemap.xml').findall('.//{*}loc')]
     assert not any('/preview/' in u for u in urls)
+    for url in urls:
+        robots = Document(output_file(site, url).read_text()).find('meta', name='robots')
+        assert not any('noindex' in m.get('content', '') for m in robots), f'noindex page in sitemap: {url}'
     assert any(urlsplit(u).path == '/overview' for u in urls)
     overview = Document(output_file(site, '/overview').read_text())
     assert not any('noindex' in m.get('content', '') for m in overview.find('meta', name='robots'))
+    overview_html = output_file(site, '/overview').read_text()
+    for stamp in catalogue['stamps']:
+        row = re.search(rf"<td>HWN {stamp['number']}</td>.*?</tr>", overview_html, re.S)
+        shown = row and re.search(r'<td>(-?[\d.]+), (-?[\d.]+)</td>', row[0])
+        # Liquid and Python round ties differently, so compare within half a unit of the fifth decimal.
+        assert shown and stamp['articleUrl'] in row[0] and all(
+            abs(float(text) - stamp[key]) < 0.0000051 for text, key in zip(shown.groups(), ('latitude', 'longitude'))
+        ), f"Wrong overview row: HWN {stamp['number']}"
     embed = [a for a in overview.find('a') if a.get('data-map-src')]
     assert [a['data-map-src'] for a in embed] == [frame['src'] + 'map'], 'The overview must offer the map in place'
     assert not overview.find('iframe'), 'The map may contact tile services only after a click'

@@ -3,7 +3,7 @@
 <div class="{% unless page.categories == empty %} related-posts {% endunless %}">  
 
     {% unless page.categories == empty %}
-    <h2 class="text-center mb-4">Weitere Stempelstellen</h2>
+    <h2 class="text-center mb-4">{% if page.categories contains 'Stempelstelle' %}Weitere Stempelstellen{% else %}Weitere Ratgeber{% endif %}</h2>
     {% endunless %}
     
     <div class="d-flex justify-content-center align-items-center">
@@ -22,33 +22,28 @@
 
     </div>
 
-    {% assign maxRelated = 3 %}
-    {% assign minCommonTags =  1 %}
-    {% assign maxRelatedCounter = 0 %}
     <div class="blog-grid-container">
-        {% for post in site.posts %}
-        
-            {% assign sameTagCount = 0 %}
-            {% assign commonTags = '' %}
-        
-            {% for category in post.categories %}
-            {% if post.url != page.url %}
-                {% if page.categories contains category %}
-                {% assign sameTagCount = sameTagCount | plus: 1 %}
-                {% capture tagmarkup %} {{ category }} {% endcapture %}
-                {% assign commonTags = commonTags | append: tagmarkup %}
-                {% endif %}
-            {% endif %}
-            {% endfor %}
-        
-            {% if sameTagCount >= minCommonTags %}
-            {% include postbox.html %}
-            {% assign maxRelatedCounter = maxRelatedCounter | plus: 1 %}
-            {% if maxRelatedCounter >= maxRelated %}
-                {% break %}
-            {% endif %}
-            {% endif %}
-        
+    {% if page.categories contains 'Stempelstelle' %}
+        {% comment %} Neighbouring stamp numbers, so every article gets links instead of the newest three. {% endcomment %}
+        {% assign stamps = site.categories['Stempelstelle'] | sort: 'slug' %}
+        {% assign last = stamps.size | minus: 1 %}
+        {% for stamp in stamps %}
+            {% if stamp.url == page.url %}{% assign position = forloop.index0 %}{% break %}{% endif %}
         {% endfor %}
-        </div>        
+        {% assign start = position | minus: 1 | at_least: 0 %}
+        {% assign latest_start = last | minus: 3 | at_least: 0 %}
+        {% assign start = start | at_most: latest_start %}
+        {% for post in stamps offset: start limit: 4 %}
+            {% if post.url != page.url %}{% include postbox.html %}{% endif %}
+        {% endfor %}
+    {% else %}
+        {% assign shown = 0 %}
+        {% for post in site.categories[page.categories.first] %}
+            {% if post.url == page.url %}{% continue %}{% endif %}
+            {% include postbox.html %}
+            {% assign shown = shown | plus: 1 %}
+            {% if shown == 3 %}{% break %}{% endif %}
+        {% endfor %}
+    {% endif %}
+    </div>
 </div>

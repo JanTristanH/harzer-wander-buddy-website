@@ -1,0 +1,2 @@
+{%- assign stamp = site.data.guest_stamps.stamps | where: "number", include.number | first -%}
+{%- if stamp -%}{{ stamp.latitude | round: 5 }}, {{ stamp.longitude | round: 5 }}{%- else -%}–{%- endif -%}

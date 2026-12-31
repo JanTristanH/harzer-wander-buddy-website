@@ -6,7 +6,7 @@ comments: false
 description: 'Wie viele Stempel brauchst du für Bronze, Silber oder den Wanderkaiser? Hier findest du die Anforderungen und Schutzgebühren der Harzer Wandernadel.'
 ---
 
-Mit acht verschiedenen Stempeln bekommst du die Wandernadel in Bronze. Für den Wanderkaiser brauchst du alle [222 regulären Stempel](/overview).
+Mit acht verschiedenen Stempeln bekommst du die Wandernadel in Bronze. Für den Wanderkaiser brauchst du alle [222 regulären Stempel](/overview). Wie du anfängst, steht im [Ratgeber für Anfänger](/harzer-wandernadel-anfaenger/).
 
 Für die Broschen des Harzer Steigers und des Wanderkaisers wählen Dr. Elke Steiger und Dr. Torsten Steiger Gestein aus dem Harz aus.
 
