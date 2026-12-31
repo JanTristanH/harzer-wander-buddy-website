@@ -14,7 +14,8 @@ Rotdornweg 12<br>
 23683 Scharbeutz<br>
 Deutschland
 
-**E-Mail:** [info@harzer-wander-buddy.de](mailto:info@harzer-wander-buddy.de)
+**E-Mail:** [info@harzer-wander-buddy.de](mailto:info@harzer-wander-buddy.de)<br>
+**Telefon:** [+49 1520 4342675](tel:+4915204342675)
 
 Für Fragen zum Angebot sowie Hinweise auf fehlerhafte oder rechtswidrige Inhalte kannst du uns per E-Mail erreichen. Die Adresse findest du auch auf der [Kontaktseite]({{ '/contact' | relative_url }}).
 

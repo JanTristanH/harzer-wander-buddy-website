@@ -17,22 +17,24 @@ assert.ok(layout.includes("item.url contains '://'"), 'External menu links must 
 assert.ok(layout.includes('href="{{ site.app_url }}">App öffnen'));
 const page = read('_pages/app.html');
 assert.ok(page.includes('class="app-btn" href="{{ site.app_plan_url }}">'), 'The app page must lead to the live app');
-const privacy = read('_pages/app-privacy-policy.md');
-assert.ok(privacy.includes('permalink: /policies/privacy-policy\n'));
-assert.ok(config.includes("app_privacy_url: 'https://www.harzer-wander-buddy.de/policies/privacy-policy'"));
-for (const source of [layout, page, read('_pages/terms-of-service.md'), read('_pages/privacy-policy.md')]) {
+assert.ok(config.includes("app_privacy_url: '" + appUrl + "/legal/datenschutz'"));
+assert.ok(config.includes("app_terms_url: '" + appUrl + "/legal/nutzungshinweise'"));
+for (const source of [layout, page, read('_pages/privacy-policy.md')]) {
   assert.ok(source.includes('{{ site.app_privacy_url }}'), 'Link the public app privacy policy');
 }
-assert.match(privacy, /Supabase Auth/);
-assert.doesNotMatch(privacy, /Auth0/i);
-const terms = read('_pages/terms-of-service.md');
-const termsPath = '/policies/terms-of-service';
-assert.ok(terms.includes('permalink: ' + termsPath + '\n'));
-assert.ok(layout.includes('href="' + termsPath + '"'));
-assert.ok(page.includes('href="' + termsPath + '"'));
-assert.match(terms, /Supabase Auth/);
-assert.match(terms, /Google/);
-assert.doesNotMatch(terms, /Auth0/i);
+for (const source of [layout, page]) {
+  assert.ok(source.includes('href="{{ site.app_terms_url }}"'), 'Link the app usage notes');
+}
+// Store and sign-in consoles may still use the old URLs.
+for (const [file, permalink, key] of [
+  ['app-privacy-policy', '/policies/privacy-policy', 'app_privacy_url'],
+  ['terms-of-service', '/policies/terms-of-service', 'app_terms_url'],
+]) {
+  const forward = read('_pages/redirects/' + file + '.html');
+  assert.ok(forward.includes('permalink: ' + permalink + '\n'));
+  assert.ok(forward.includes('http-equiv="refresh" content="0; url={{ site.' + key + ' }}"'));
+  assert.ok(forward.includes('<a href="{{ site.' + key + ' }}">'), 'Keep a visible link without automatic forwarding');
+}
 const redirect = read('_pages/redirects/app-waitlist.html');
 assert.match(redirect, /permalink: \/app-waitlist/);
 assert.match(redirect, /http-equiv="refresh" content="0; url={{ site.app_url }}"/);

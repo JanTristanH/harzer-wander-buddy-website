@@ -15,7 +15,10 @@ app_url: 'https://app.harzer-wander-buddy.de'
 # Guests plan their first round here without an account. The app root only opens
 # it on the first visit and shows the stamp list afterwards.
 app_plan_url: 'https://app.harzer-wander-buddy.de/app/rnweb/onboarding'
-app_privacy_url: 'https://www.harzer-wander-buddy.de/policies/privacy-policy'
+# The app backend publishes the only maintained version of the app texts.
+# /policies/privacy-policy and /policies/terms-of-service forward there.
+app_privacy_url: 'https://app.harzer-wander-buddy.de/legal/datenschutz'
+app_terms_url: 'https://app.harzer-wander-buddy.de/legal/nutzungshinweise'
 # Enable once the separate account deletion endpoint is live.
 app_account_deletion_url: ''
 # Only publish identifiers actually assigned to the proprietor (never a tax number).

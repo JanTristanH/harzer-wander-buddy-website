@@ -45,7 +45,7 @@ faq:
     - {q: "Muss ich eine App installieren?", a: "Nein. Der Harzer Wanderbuddy läuft aktuell direkt im Browser unter app.harzer-wander-buddy.de. Im App Store und bei Google Play gibt es derzeit keine App."}
     - {q: "Ersetzt die App das offizielle Stempelheft?", a: "Nein. Dein digitaler Stand ist nur deine persönliche Übersicht. Für die [Leistungsabzeichen](/badges) zählt ausschließlich das offizielle Stempelheft aus Papier, und die Abzeichen vergibt allein die Harzer Wandernadel. Der Harzer Wanderbuddy ist ein unabhängiges Hobbyprojekt und nicht mit der Harzer Wandernadel GmbH verbunden."}
     - {q: "Wie verlässlich sind die Tourenvorschläge?", a: "Die angegebene Gehzeit gilt nur fürs Laufen, ohne Anfahrt und Pausen. Nicht an jedem Startpunkt gibt es mehrere Vorschläge. Gemeldete Sperrungen oder Defekte in der App sind keine Garantie dafür, dass Wege frei oder Stempelkästen intakt sind."}
-    - {q: "Was passiert mit meinen Daten und wo kann ich Fragen stellen?", a: "Alle Infos zu Konto, Standort und Datenverarbeitung stehen in der [Datenschutzerklärung der App](/policies/privacy-policy). Bei Fragen oder Fehlern erreichst du uns über die [Kontaktseite](/contact)."}
+    - {q: "Was passiert mit meinen Daten und wo kann ich Fragen stellen?", a: "Alle Infos zu Konto, Standort und Datenverarbeitung stehen in der [Datenschutzerklärung der App](https://app.harzer-wander-buddy.de/legal/datenschutz). Bei Fragen oder Fehlern erreichst du uns über die [Kontaktseite](/contact)."}
 
 closing:
   title: "Bereit für die nächste Runde?"
