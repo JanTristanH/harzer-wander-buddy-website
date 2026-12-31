@@ -79,9 +79,12 @@ def check(site):
     assert not any('noindex' in m.get('content', '') for m in overview.find('meta', name='robots'))
     overview_html = output_file(site, '/overview').read_text()
     for stamp in catalogue['stamps']:
-        position = f"{round(stamp['latitude'], 5)}, {round(stamp['longitude'], 5)}"
         row = re.search(rf"<td>HWN {stamp['number']}</td>.*?</tr>", overview_html, re.S)
-        assert row and position in row[0] and stamp['articleUrl'] in row[0], f"Wrong overview row: HWN {stamp['number']}"
+        shown = row and re.search(r'<td>(-?[\d.]+), (-?[\d.]+)</td>', row[0])
+        # Liquid and Python round ties differently, so compare within half a unit of the fifth decimal.
+        assert shown and stamp['articleUrl'] in row[0] and all(
+            abs(float(text) - stamp[key]) < 0.0000051 for text, key in zip(shown.groups(), ('latitude', 'longitude'))
+        ), f"Wrong overview row: HWN {stamp['number']}"
     embed = [a for a in overview.find('a') if a.get('data-map-src')]
     assert [a['data-map-src'] for a in embed] == [frame['src'] + 'map'], 'The overview must offer the map in place'
     assert not overview.find('iframe'), 'The map may contact tile services only after a click'
