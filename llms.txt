@@ -15,6 +15,6 @@
 
 - [Über das Projekt](https://www.harzer-wander-buddy.de/about)
 - [Kontakt](https://www.harzer-wander-buddy.de/contact)
-- [Datenschutzerklärung der App](https://www.harzer-wander-buddy.de/policies/privacy-policy)
+- [Datenschutzerklärung der App](https://app.harzer-wander-buddy.de/legal/datenschutz)
 - [Bildnachweise für Sonderstempel](https://www.harzer-wander-buddy.de/sonderstempel-bildnachweise/)
 - [Sitemap](https://www.harzer-wander-buddy.de/sitemap.xml)

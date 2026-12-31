@@ -24,8 +24,8 @@ jobs:
         run: bundle exec jekyll build --strict_front_matter
       - name: Verify public app policies
         run: |
-          grep -F 'Supabase Auth' _site/policies/terms-of-service.html
-          grep -F 'info@harzer-wander-buddy.de' _site/policies/terms-of-service.html
-          grep -F 'Supabase Auth' _site/policies/privacy-policy.html
-          grep -F 'href="https://www.harzer-wander-buddy.de/policies/privacy-policy"' _site/app.html
+          grep -F 'content="0; url=https://app.harzer-wander-buddy.de/legal/nutzungshinweise"' _site/policies/terms-of-service.html
+          grep -F 'content="0; url=https://app.harzer-wander-buddy.de/legal/datenschutz"' _site/policies/privacy-policy.html
+          grep -F 'GitHub Pages' _site/privacy-policy.html
+          grep -F 'href="https://app.harzer-wander-buddy.de/legal/datenschutz"' _site/app.html
           grep -F 'Contact: mailto:info@harzer-wander-buddy.de' _site/.well-known/security.txt
