@@ -30,60 +30,50 @@ var idx = lunr(function () {
         this.add(doc)
     }, this)
 });
-function lunr_search(term) {
-    document.getElementById('lunrsearchresults').innerHTML = '<ul></ul>';
-    if(term) {
-        document.getElementById('lunrsearchresults').innerHTML = "<p>Suchergebnisse für '" + term + "'</p>" + document.getElementById('lunrsearchresults').innerHTML;
-        //put results on the screen.
-        var results = idx.search(term);
-        if(results.length>0){
-            //console.log(idx.search(term));
-            //if results
-            for (var i = 0; i < results.length; i++) {
-                // more statements
-                var ref = results[i]['ref'];
-                var url = documents[ref]['url'];
-                var title = documents[ref]['title'];
-                var body = documents[ref]['body'].substring(0,160)+'...';
-                document.querySelectorAll('#lunrsearchresults ul')[0].innerHTML = document.querySelectorAll('#lunrsearchresults ul')[0].innerHTML + "<li class='lunrsearchresult'><a href='" + url + "'><span class='title'>" + title + "</span><span class='body'>"+ body +"</span><span class='url'>"+ url +"</span></a></li>";
-            }
-        } else {
-            document.querySelectorAll('#lunrsearchresults ul')[0].innerHTML = "<li class='lunrsearchresult'>No results found...</li>";
-        }
-    }
-    return false;
-}
 
+/* Results are built as DOM nodes, so neither the search term nor a title is ever read as HTML. */
 function lunr_search(term) {
-    $('#lunrsearchresults').show( 400 );
-    $( "body" ).addClass( "modal-open" );
-    
-    document.getElementById('lunrsearchresults').innerHTML = '<div id="resultsmodal" class="modal fade show d-block"  tabindex="-1" role="dialog" aria-labelledby="resultsmodal"> <div class="modal-dialog shadow" role="document"> <div class="modal-content"> <div class="modal-header" id="modtit"> <button type="button" class="close" id="btnx" data-dismiss="modal" aria-label="Close"> &times; </button> </div> <div class="modal-body"> <ul class="mb-0"> </ul>    </div> <div class="modal-footer"><button id="btnx" type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Schließen</button></div></div> </div></div>';
-    if(term) {
-        document.getElementById('modtit').innerHTML = "<h5 class='modal-title'>Suchergebnisse für '" + term + "'</h5>" + document.getElementById('modtit').innerHTML;
-        //put results on the screen.
-        var results = idx.search(term);
-        if(results.length>0){
-            //console.log(idx.search(term));
-            //if results
-            for (var i = 0; i < results.length; i++) {
-                // more statements
-                var ref = results[i]['ref'];
-                var url = documents[ref]['url'];
-                var title = documents[ref]['title'];
-                var body = documents[ref]['body'].substring(0,160)+'...';
-                document.querySelectorAll('#lunrsearchresults ul')[0].innerHTML = document.querySelectorAll('#lunrsearchresults ul')[0].innerHTML + "<li class='lunrsearchresult'><a href='" + url + "'><span class='title'>" + title + "</span><small><span class='body'>"+ body +"</span><span class='url'>"+ url +"</span></small></a></li>";
-            }
-        } else {
-            document.querySelectorAll('#lunrsearchresults ul')[0].innerHTML = "<li class='lunrsearchresult'>Entschuldigung, keine Ergebnisse gefunden. Schließen Sie diesen Dialog und versuchen eine andere Suche!</li>";
-        }
+    function node(name, className, text) {
+        var element = document.createElement(name);
+        if (className) element.className = className;
+        if (text) element.textContent = text;
+        return element;
     }
+    var results = [];
+    try {
+        if (term.trim()) results = idx.search(term);
+    } catch (error) {
+        // Not valid in lunr's query syntax, e.g. "HWN 46:". Search for the plain words instead.
+        var words = term.replace(/[:~^+*-]/g, ' ').trim();
+        if (words) results = idx.search(words);
+    }
+    var dialog = node('dialog', 'search-results');
+    var heading = node('h2', '', (results.length === 1 ? '1 Ergebnis' : results.length + ' Ergebnisse') + ' für „' + term + '“');
+    heading.id = 'search-results-title';
+    dialog.setAttribute('aria-labelledby', heading.id);
+    var list = node('ul');
+    results.forEach(function (result, index) {
+        var entry = documents[result.ref];
+        var item = node('li', 'lunrsearchresult');
+        item.style.setProperty('--i', Math.min(index, 8));
+        var link = node('a');
+        link.href = entry.url;
+        link.append(node('span', 'title', entry.title), node('span', 'body', entry.body.length > 160 ? entry.body.substring(0, 160) + '…' : entry.body));
+        item.append(link);
+        list.append(item);
+    });
+    if (!results.length) list.append(node('li', 'lunrsearchresult', 'Nichts gefunden. Versuch es mit einer Stempelnummer oder einem Ort.'));
+    var close = node('button', 'btn btn-primary', 'Schließen');
+    close.type = 'button';
+    close.addEventListener('click', function () { dialog.close(); });
+    // A click on the backdrop hits the dialog itself; its content fills the box completely.
+    dialog.addEventListener('click', function (event) { if (event.target === dialog) dialog.close(); });
+    var content = node('div');
+    var head = node('div', 'search-results-head');
+    head.append(heading, close);
+    content.append(head, list);
+    dialog.append(content);
+    document.getElementById('lunrsearchresults').replaceChildren(dialog);
+    dialog.showModal();
     return false;
 }
-    
-$(function() {
-    $("#lunrsearchresults").on('click', '#btnx', function () {
-        $('#lunrsearchresults').hide( 5 );
-        $( "body" ).removeClass( "modal-open" );
-    });
-});

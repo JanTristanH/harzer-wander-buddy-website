@@ -3,19 +3,34 @@
   <img src="{{ '/assets/images/app/stempelkarte.webp' | relative_url }}" width="1400" height="615" alt="{{ copy.alt | escape }}">
   <a class="app-btn" href="{{ '/preview/overview/' | relative_url }}" data-map-src="{{ '/preview/overview/app/map' | relative_url }}" data-map-title="{{ copy.frame_title | escape }}">{{ copy.button }}</a>
 </div>
+<button class="stamp-map-close" type="button" data-map-close hidden>{{ copy.close }}</button>
 <div class="stamp-map-note">{{ copy.note | markdownify }}<a href="{{ '/preview/overview/' | relative_url }}">{{ copy.fullscreen }}</a> · Karte © <a href="https://openfreemap.org">OpenFreeMap</a>, <a href="https://www.openmaptiles.org/">OpenMapTiles</a>, <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a></div>
 <script>
 /* Map services are contacted only after the click. Without JavaScript the link opens the full map page. */
-document.querySelector('[data-map-src]').addEventListener('click', function (event) {
-  if (event.metaKey || event.ctrlKey || event.shiftKey) return;
-  event.preventDefault();
-  var frame = document.createElement('iframe');
-  frame.src = this.dataset.mapSrc;
-  frame.title = this.dataset.mapTitle;
-  frame.allow = "geolocation 'self'";
+(function () {
   var box = document.getElementById('stamp-map');
-  box.classList.add('is-open');
-  box.replaceChildren(frame);
-  frame.focus();
-});
+  var open = box.querySelector('[data-map-src]');
+  var close = document.querySelector('[data-map-close]');
+  var preview = Array.from(box.children);
+  open.addEventListener('click', function (event) {
+    if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+    event.preventDefault();
+    var frame = document.createElement('iframe');
+    frame.src = this.dataset.mapSrc;
+    frame.title = this.dataset.mapTitle;
+    frame.allow = "geolocation 'self'";
+    frame.addEventListener('load', function () { box.classList.remove('is-loading'); });
+    box.classList.add('is-open', 'is-loading');
+    box.replaceChildren(frame);
+    close.hidden = false;
+    frame.focus();
+  });
+  close.addEventListener('click', function () {
+    close.hidden = true;
+    box.classList.remove('is-open', 'is-loading');
+    box.replaceChildren.apply(box, preview);
+    open.focus({ preventScroll: true });
+    box.scrollIntoView({ block: 'nearest' });
+  });
+})();
 </script>

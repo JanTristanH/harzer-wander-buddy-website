@@ -1,0 +1,115 @@
+/* Small transitions that explain a change of state. All of them stop with prefers-reduced-motion. */
+
+/* Form controls do not inherit the page font on their own. */
+.bd-search .form-control, .search-results .btn, .nearby-reset, .stamp-map-close { font-family: inherit; }
+
+/* Buttons give way a little when pressed. */
+.app-btn, .site-header-app { transition: transform 160ms cubic-bezier(.3, 1.6, .5, 1), background-color .2s; }
+.app-btn:active, .site-header-app:active { transform: scale(1.02, .95); }
+
+/* Menu entries follow one after another. */
+#menu.active li { animation: step-in 260ms cubic-bezier(.2, .8, .2, 1) backwards; }
+#menu.active li:nth-child(2) { animation-delay: 30ms; }
+#menu.active li:nth-child(3) { animation-delay: 60ms; }
+#menu.active li:nth-child(4) { animation-delay: 90ms; }
+#menu.active li:nth-child(5) { animation-delay: 120ms; }
+#menu.active li:nth-child(n+6) { animation-delay: 150ms; }
+@keyframes step-in { from { opacity: 0; transform: translateY(8px); } }
+
+/* Magnifier that grows into the search field. */
+.wrap-search { left: 18px; }
+.bd-search { display: flex; align-items: center; width: 44px; height: 44px; overflow: hidden; border: 1px solid transparent; border-radius: 22px; transition: width 260ms cubic-bezier(.2, .8, .2, 1), background-color .2s, border-color .2s; }
+.show-search { flex: none; width: 42px; height: 42px; padding: 11px; border: 0; border-radius: 50%; background: none; color: #292c30; cursor: pointer; }
+.show-search svg { display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.bd-search .form-control { visibility: hidden; flex: 1; min-width: 0; height: 42px; padding: 0 14px 0 0; border: 0; background: none; box-shadow: none; }
+.bd-search.search--show { width: 260px; border-color: #7b857e; background: #fff; }
+.bd-search.search--show .form-control { visibility: visible; }
+.bd-search:focus-within { border-color: #137a1e; box-shadow: 0 0 0 2px #137a1e; }
+.bd-search :focus { outline: none; }
+
+/* Search results and stamp preview. The page behind keeps its place. */
+html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
+.search-results, .stamp-preview { width: min(620px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); margin: auto; padding: 0; overflow: auto; border: 1px solid #d9d3c4; border-radius: 20px; background: #fffdf8; color: #21382b; box-shadow: 0 24px 60px rgba(33, 56, 43, .3); overscroll-behavior: contain; }
+.search-results::backdrop, .stamp-preview::backdrop { background: rgba(8, 11, 16, .5); }
+.search-results[open], .stamp-preview[open] { animation: dialog-in 220ms cubic-bezier(.2, .8, .2, 1); }
+@keyframes dialog-in { from { opacity: 0; transform: translateY(12px) scale(.97); filter: blur(4px); } }
+.search-results > div { padding: 0 24px 24px; }
+.search-results-head { position: sticky; z-index: 1; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0 12px; background: #fffdf8; }
+.search-results .btn { flex: none; min-width: 0; }
+/* A long search term must not push the results out of view. */
+.search-results h2 { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; margin: 0; min-width: 0; font-size: 1.3rem; overflow-wrap: anywhere; }
+.search-results ul { margin: 4px 0 0; padding: 0; list-style: none; }
+.search-results li { animation: step-in 260ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: calc(var(--i, 0) * 30ms); }
+.search-results .lunrsearchresult .body { color: #55645a; font-size: 15px; }
+
+.stamp-preview { padding: 24px; }
+.stamp-preview h2 { margin: 0 48px 16px 0; font-size: 1.35rem; }
+.stamp-preview img { display: block; width: 100%; height: auto; max-height: 46vh; margin: 0; object-fit: cover; border-radius: 12px; }
+.stamp-preview p { margin: 14px 0; font-size: 1rem; }
+.stamp-preview-credit, .stamp-preview .stamp-preview-credit p { margin: 6px 0 0; color: #55645a; font-size: 13px; }
+.stamp-preview-km { font-weight: 700; }
+.stamp-preview-close { position: absolute; top: 14px; right: 14px; width: 44px; height: 44px; padding: 11px; border: 0; border-radius: 50%; background: none; color: inherit; cursor: pointer; }
+.stamp-nearby ~ table td:first-child { padding-right: 8px; white-space: nowrap; }
+.stamp-peek { width: 36px; height: 36px; margin: -6px 0 -6px 2px; padding: 9px; border: 0; border-radius: 50%; background: none; color: #55645a; vertical-align: middle; cursor: pointer; }
+.stamp-peek svg, .stamp-preview-close svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.stamp-peek:hover { background: rgba(43, 105, 71, .12); }
+.stamp-peek:focus-visible, .stamp-preview-close:focus-visible, .stamp-map-close:focus-visible, .nearby-reset:focus-visible, .nearby-radius input:focus-visible { outline: 3px solid #21382b; outline-offset: 2px; }
+
+/* Nearby button: the loading ring closes and becomes the check mark. */
+[data-nearby] { display: inline-flex; align-items: center; justify-content: center; min-width: min(100%, 20rem); }
+[data-nearby-label] { position: relative; }
+[data-nearby-label]:has(.morph) { color: transparent; }
+.morph { position: absolute; inset: 0; color: #fff; }
+.morph > span { position: absolute; white-space: pre; }
+.nearby-ring { width: 0; height: 22px; opacity: 0; transition: width 200ms ease-out, margin 200ms ease-out, opacity 200ms; }
+[data-state="loading"] .nearby-ring, [data-state="done"] .nearby-ring { width: 22px; margin-right: 10px; opacity: 1; }
+.nearby-ring svg { display: block; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.nearby-ring circle { stroke-dasharray: 28 100; transform-origin: center; transition: stroke-dasharray 260ms ease-out; }
+.nearby-ring path { stroke-dasharray: 100; stroke-dashoffset: 100; }
+[data-state="loading"] .nearby-ring circle { animation: ring-turn .8s linear infinite; }
+[data-state="done"] .nearby-ring circle { stroke-dasharray: 100 100; }
+[data-state="done"] .nearby-ring path { stroke-dashoffset: 0; transition: stroke-dashoffset 240ms ease-out 180ms; }
+@keyframes ring-turn { to { transform: rotate(1turn); } }
+
+/* Radius: one slider, the whole table answers at once. */
+.nearby-radius { margin: 0 0 24px; padding: 18px 20px; border: 1px solid #d9d3c4; border-radius: 18px; background: #fffdf8; }
+.nearby-radius[hidden] { display: none; }
+.nearby-radius label { margin: 0; font-weight: 700; }
+.nearby-radius .nearby-count { margin: 2px 0 6px; font-size: 1.25rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.nearby-radius input { display: block; width: 100%; height: 44px; margin: 0; background: none; cursor: pointer; -webkit-appearance: none; appearance: none; }
+.nearby-radius input::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: linear-gradient(90deg, #2b6947 var(--fill, 100%), #8a8778 0); }
+.nearby-radius input::-moz-range-track { height: 8px; border-radius: 4px; background: #8a8778; }
+.nearby-radius input::-moz-range-progress { height: 8px; border-radius: 4px; background: #2b6947; }
+.nearby-radius input::-webkit-slider-thumb { width: 28px; height: 28px; margin-top: -10px; border: 3px solid #fff; border-radius: 14px; background: #2b6947; box-shadow: 0 2px 8px rgba(33, 56, 43, .4); -webkit-appearance: none; transition: transform 180ms cubic-bezier(.3, 1.6, .5, 1); }
+.nearby-radius input::-moz-range-thumb { width: 22px; height: 22px; border: 3px solid #fff; border-radius: 14px; background: #2b6947; box-shadow: 0 2px 8px rgba(33, 56, 43, .4); transition: transform 180ms cubic-bezier(.3, 1.6, .5, 1); }
+/* Squash and stretch while dragging. */
+.nearby-radius input:active::-webkit-slider-thumb { transform: scale(1.25, .88); }
+.nearby-radius input:active::-moz-range-thumb { transform: scale(1.25, .88); }
+.nearby-reset, .stamp-map-close { padding: 8px 0; border: 0; background: none; color: #1f5136; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.nearby-reset[hidden], .stamp-map-close[hidden] { display: none; }
+
+.odometer { display: inline-flex; height: 1.3em; overflow: hidden; line-height: 1.3; }
+.nearby-count { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .3em; line-height: 1.3; }
+.odometer > span > span { display: block; white-space: pre; transition: transform 320ms cubic-bezier(.2, .8, .2, 1); }
+
+/* The map frame glows until the map has loaded. */
+@property --glow { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.stamp-map.is-loading::after { content: ""; z-index: 1; grid-area: 1 / 1; align-self: stretch; justify-self: stretch; padding: 4px; border-radius: 17px; background: conic-gradient(from var(--glow), #2b6947, #e9b949, #7fc796, #2b6947); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); pointer-events: none; animation: edge-glow 1.8s linear infinite; }
+@keyframes edge-glow { to { --glow: 360deg; } }
+
+@media (max-width: 600px) {
+  .wrap-search { right: 0; left: unset; justify-content: flex-end; margin-right: 15px; }
+  .bd-search, .bd-search.search--show { width: 200px; border-color: #7b857e; background: #fff; }
+  .bd-search .form-control { visibility: visible; }
+}
+@media (max-width: 360px) {
+  .stamp-nearby ~ table td:first-child { padding-right: 2px; white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-btn, .site-header-app, .bd-search, .nearby-ring, .nearby-ring *, .odometer > span > span { transition: none !important; }
+  .app-btn:active, .site-header-app:active { transform: none; }
+  /* One rule per engine: an unknown pseudo-element would void a shared one. */
+  .nearby-radius input::-webkit-slider-thumb, .nearby-radius input:active::-webkit-slider-thumb { transform: none; transition: none; }
+  .nearby-radius input::-moz-range-thumb, .nearby-radius input:active::-moz-range-thumb { transform: none; transition: none; }
+  #menu.active li, .search-results, .search-results[open], .search-results li, .stamp-preview[open], .stamp-map.is-loading::after, [data-state="loading"] .nearby-ring circle { animation: none; }
+}

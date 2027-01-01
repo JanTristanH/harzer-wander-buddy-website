@@ -31,10 +31,36 @@ jQuery(document).ready(function($){
     });
 	
 	
-	//toggle search
-	$('.show-search').on('click', function() {  
-		$('.bd-search').toggleClass('search--show');		
-	});
+	// The magnifier grows into the search field; with a term in it, it submits.
+	var searchForm = document.querySelector('.bd-search');
+	if (searchForm) {
+		var searchToggle = searchForm.querySelector('.show-search');
+		var searchInput = searchForm.querySelector('input');
+		// On phones the field is always visible (see motion.css).
+		var phone = window.matchMedia('(max-width: 600px)');
+		var setSearch = function(open) {
+			open = open || phone.matches;
+			searchForm.classList.toggle('search--show', open);
+			searchToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+			searchToggle.setAttribute('aria-label', open ? 'Suchen' : 'Suche öffnen');
+		};
+		searchToggle.addEventListener('click', function() {
+			if (searchForm.classList.contains('search--show') && searchInput.value.trim()) { searchForm.requestSubmit(); return; }
+			setSearch(true);
+			searchInput.focus();
+		});
+		setSearch(false);
+		phone.addEventListener('change', function() { setSearch(false); });
+		searchForm.addEventListener('keydown', function(event) {
+			if (event.key !== 'Escape') return;
+			searchInput.value = '';
+			setSearch(false);
+			searchToggle.focus();
+		});
+		searchForm.addEventListener('focusout', function(event) {
+			if (!searchForm.contains(event.relatedTarget) && !searchInput.value.trim()) setSearch(false);
+		});
+	}
     
     // spoilers
      $(document).on('click', '.spoiler', function() {
@@ -58,6 +84,10 @@ function setNavigation(open, returnFocus) {
 	$('#blackover-nav').toggleClass('active', open);
 	$('body').toggleClass('active-side', open);
 	toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+	// Blur hides the jump between the two icon shapes.
+	if (toggle.animate && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+		toggle.animate([{ filter: 'blur(0)' }, { filter: 'blur(5px)', opacity: .5 }, { filter: 'blur(0)' }], { duration: 260, easing: 'ease-out' });
+	}
 	if (open) {
 		menu.removeAttribute('inert');
 		var firstLink = menu.querySelector('a');

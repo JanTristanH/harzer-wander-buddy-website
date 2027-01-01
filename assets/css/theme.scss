@@ -73,7 +73,6 @@ a,
 a:hover, 
 body.active-side, 
 .site-content, 
-.show-search, .show-search:hover, 
 .title, .title:hover,
 .card, .card:hover,
 img, img:hover {
@@ -583,31 +582,12 @@ img, img:hover {
     }
 }
 
-//search
-.show-search {
-    cursor:pointer;
-    &:hover {
-        color: darken($primary,20%);
-    }
-}
-.bd-search {
-    visibility: hidden;
-    opacity: 0;
-    transition:opacity 0.5s linear;
-    &.search--show {
-        visibility: visible;
-        opacity: 1;
-        transition:opacity 0.5s linear;
-    }
-}
+//search: the form itself is styled in motion.css
 .wrap-search {
     position: fixed;
     left: 30px;
     bottom: 25px;
     z-index: 1026;
-}
-.modal-open .modal {
-    background: rgba(0,0,0,0.3);
 }
 .lunrsearchresult {
     .title {
@@ -631,9 +611,6 @@ img, img:hover {
         &:hover {
             text-decoration:none;
         }
-    }
-    span.url {
-         display:none;
     }
 }
 
@@ -685,13 +662,6 @@ img, img:hover {
     }
 }
 
-body.active-side {
-    .bd-search {
-        visibility: visible;
-        opacity: 1;
-        transition: opacity 0.5s linear;
-    }
-}
 //footer
 .independence-note {
     margin-top: 10px;
@@ -774,11 +744,6 @@ body.active-side {
     .site-content {
         padding-top:0;
     }
-    .bd-search {
-        visibility: visible;
-        opacity: 1;
-        transition: opacity 0.5s linear;
-    }
     .wrap-search {
         right: 25px;
         display: flex;
@@ -826,14 +791,6 @@ body.active-side {
     }
     .article-post {
         font-size:15px;
-    }
-    .wrap-search {
-        .fa-search {
-            display:none;
-        }
-        .form-control {
-            height:35px;
-        }
     }
 }
 
