@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "HWN 166 Sachsensteinhütte: Route ab Neuhof und Tipps"
+title: "HWN 166 Sachsensteinhütte: Weg ab Neuhof und HWN 192"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/166-sachsensteinhuette.jpg

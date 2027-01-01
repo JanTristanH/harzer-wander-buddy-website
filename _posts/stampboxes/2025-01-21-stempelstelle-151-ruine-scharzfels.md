@@ -4,7 +4,7 @@ title: "HWN 151 Ruine Scharzfels: Zustieg und Einhornhöhle"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/151-ruine-scharzfels.jpg
-description: "Stempelstelle 151 liegt an der Ruine Scharzfels. Du startest in Scharzfeld oder am Haus Einhorn, auf dem Weg warten Treppen und ein steiler Abstecher."
+description: "Vom Haus Einhorn führt ein Waldweg mit einem etwa 1 km langen, steilen Abstecher zur Ruine Scharzfels. Treppen führen zur Oberburg."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true

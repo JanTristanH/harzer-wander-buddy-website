@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "HWN 107 Maaßener Gaipel: Anfahrt, Parken und Wanderwege"
+title: "HWN 107 Maaßener Gaipel: Zufahrt und Wanderwege"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/107-maassener-gaipel.jpg

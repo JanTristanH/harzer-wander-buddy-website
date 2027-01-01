@@ -4,7 +4,7 @@ title: "HWN 196 Bremer Teich: Wege zum Damm und Stempelrunde"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/196-bremer-teich.jpg
-description: "Stempelstelle 196 steht am Damm des Bremer Teichs bei Gernrode. Kurze Waldwege führen ab Haferfeld oder Sternhaus hin, ideal auch für eine Stempelrunde."
+description: "Vom früheren Forsthaus Haferfeld führt ein kurzer Waldweg zu HWN 196 am Damm des Bremer Teichs. Auch vom Sternhaus ist der Weg relativ kurz."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true

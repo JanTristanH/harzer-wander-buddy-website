@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "HWN 175 Schaubergwerk Glasebach: Kurzer Weg ab Straßberg"
+title: "HWN 175 Schaubergwerk Glasebach: kurzer Weg ab Straßberg"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/175-schaubergwerk-glasebach.jpg

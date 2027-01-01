@@ -4,7 +4,7 @@ title: "HWN 222 Bergbaulehrpfad Wettelrode: 4-km-Runde und Parken"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/222-bergbaulehrpfad-wettelrode.jpg
-description: "Vom Parkplatz am Röhrigschacht führt die etwa 4 km lange Runde zu Stempelstelle 222. Stand 30.07.2026 war der Kasten defekt gemeldet, prüfe den Status."
+description: "Vom Parkplatz am Röhrigschacht folgst du dem rund 4 km langen Lehrpfad. Am 30.07.2026 war HWN 222 als defekt gemeldet. Prüfe vorab die Defektliste."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true

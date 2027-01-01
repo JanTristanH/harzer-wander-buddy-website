@@ -4,7 +4,7 @@ title: "HWN 61 Harzer Grauwacke Rieder: Parkplatz und Zugang"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/61-harzer-grauwacke-rieder.jpg
-description: "Am Parkplatz nahe Buttlars Grab an der B 185 startet der kürzeste Weg zur Stempelstelle 61. Ein schmaler Pfad führt dich zur Aussicht über den Steinbruch."
+description: "Vom Parkplatz bei Buttlars Grab querst du die B 185. Ein schmaler Pfad führt zum Kleinen Siebersteinteich, dann geht es bergauf zu HWN 61."
 comments: false
 imageshadow: true
 last_modified_at: 2026-07-30

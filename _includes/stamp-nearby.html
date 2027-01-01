@@ -1,9 +1,9 @@
 <div class="stamp-nearby" id="in-der-naehe" hidden>
   <button class="app-btn" type="button" data-nearby>Stempel in meiner Nähe finden</button>
-  <p class="stamp-map-note" role="status" data-nearby-status>Zeigt die nächsten Stempel per Luftlinie ab deinem Standort. Deine Position bleibt im Browser und wird nicht übertragen.</p>
+  <p class="stamp-map-note" role="status" data-nearby-status>Sortiere die Stempelstellen nach Luftlinie von deinem Standort aus. Die Website berechnet die Entfernungen in deinem Browser und sendet deinen Standort nicht an uns.</p>
 </div>
 <script>
-/* Sorts the table below by distance. The position is used in this page only and never sent. */
+/* Sorts the table below by distance. The position is used in this page only; this script never sends it. */
 document.addEventListener('DOMContentLoaded', function () {
   var box = document.getElementById('in-der-naehe');
   var button = box.querySelector('[data-nearby]');
@@ -36,6 +36,7 @@ document.addEventListener('DOMContentLoaded', function () {
       }
       body.append(item.row);
     });
+    table.tHead.rows[0].cells[2].textContent = sorted ? 'Luftlinie und Koordinaten' : 'Koordinaten';
     button.textContent = sorted ? 'Nach Nummer sortieren' : 'Stempel in meiner Nähe finden';
   }
 
