@@ -8,9 +8,7 @@ description: "HWN 208 Burgruine Grillenburg: Waldweg ab Waldbad, mittelalterlich
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true
-imageSource: '📷 [Grillenburg 5](https://commons.wikimedia.org/wiki/File:Grillenburg_5.jpg) von <p><a href="https://en.wikipedia.org/wiki/de:User:Mewes" class="extiw" title="w:de:User:Mewes">Mewes</a> in der <a href="https://en.wikipedia.org/wiki/de:" class="extiw" title="w:de:">Wikipedia auf Deutsch</a><br>
-</p>
-(<span lang="de" dir="ltr">Originaltext: <i><bdi lang=""><a href="https://de.wikipedia.org/wiki/Benutzer:Mewes" class="extiw" title="de:Benutzer:Mewes">de:Benutzer:Mewes</a></bdi></i></span>) unter Lizenz Public domain'
+imageSource: '📷 [Grillenburg 5](https://commons.wikimedia.org/wiki/File:Grillenburg_5.jpg) von <p><a href="https://en.wikipedia.org/wiki/de:User:Mewes" class="extiw" title="w:de:User:Mewes">Mewes</a> in der <a href="https://en.wikipedia.org/wiki/de:" class="extiw" title="w:de:">Wikipedia auf Deutsch</a></p> (<span lang="de" dir="ltr">Originaltext: <i><bdi lang=""><a href="https://de.wikipedia.org/wiki/Benutzer:Mewes" class="extiw" title="de:Benutzer:Mewes">de:Benutzer:Mewes</a></bdi></i></span>) unter Lizenz Public domain'
 ---
 
 Die Burgruine Grillenburg liegt auf einer bewaldeten Anhöhe östlich des Sangerhäuser Ortsteils Grillenberg. Mauerreste und Geländespuren erinnern an eine mittelalterliche Befestigung am Rand der Sangerhäuser Mulde. Der Stempelweg beginnt sinnvoll am Waldbad und führt in die Übergangslandschaft des Biosphärenreservats Karstlandschaft Südharz.

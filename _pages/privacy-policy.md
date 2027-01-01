@@ -54,6 +54,18 @@ Dabei erhält der jeweilige Dienst deine IP-Adresse, technische Browserdaten und
 
 **Standort:** Die Standortanzeige auf der Karte, der Filter „In der Nähe“ und die Sortierung „Stempel in meiner Nähe finden“ auf der [Übersichtsseite](/overview) nutzen die Standortbestimmung deines Browsers erst, nachdem du sie in deinem Browser erlaubt hast. Der Standort wird in deinem Browser verarbeitet, um deine Position auf der Karte zu zeigen und Entfernungen zu berechnen; Website und Vorschau übermitteln ihn nicht an uns. Lädt die Karte dabei den Ausschnitt um deinen Standort, erhält der jeweilige Kartendienst wie oben beschrieben die angeforderten Kartenkacheln. Die Freigabe kannst du in den Browsereinstellungen jederzeit widerrufen.
 
+{% if site.assistant_url != '' %}
+## Wander-Assistent
+
+Auf der Seite [Wander-Assistent](/assistent) kannst du einem KI-System Fragen stellen. Erst wenn du eine Frage abschickst, überträgt dein Browser sie zusammen mit den vorherigen Fragen und Antworten derselben Unterhaltung an unseren Server bei **{{ site.assistant_host }}**. Der Server erhält dabei auch deine IP-Adresse und technische Browserdaten.
+
+Unser Server leitet deine Fragen und die Antworten der Unterhaltung an das **OpenUI Gateway von Thesys** weiter, das die Antwort mit dem Sprachmodell eines weiteren Anbieters erzeugt. Deine IP-Adresse geben wir dabei nicht weiter. Diese Anbieter können Daten außerhalb der EU verarbeiten.
+
+Der Server speichert deine Fragen und die Antworten nicht. Um Missbrauch zu begrenzen, hält er für etwa zehn Minuten eine nicht umkehrbare Prüfsumme deiner IP-Adresse im Arbeitsspeicher. Die Unterhaltung bleibt nur in deinem Browserfenster und verschwindet, wenn du die Seite schließt oder neu lädst.
+
+Wir verarbeiten die Daten, um deine Frage zu beantworten und den Dienst abzusichern. Unser berechtigtes Interesse ist es, Besucherinnen und Besuchern die Suche nach Stempelstellen zu erleichtern (Art. 6 Abs. 1 lit. f DSGVO). Bitte gib keine persönlichen Daten ein, insbesondere keine Angaben zu deiner Gesundheit oder zu anderen Personen. Alle Informationen findest du auch ohne den Assistenten in der [Stempelübersicht](/overview).
+{% endif %}
+
 ## Lokale Inhalte, Cookies und externe Links
 
 Schriften, Styles und die verwendeten Website-Skripte werden lokal mit der Website ausgeliefert. Google Analytics, Google AdSense, Disqus und eine Newsletter-Funktion sind nicht eingebunden. Wir betreiben damit auf dieser Website keine entsprechende Analyse-, Werbe- oder Newsletter-Tracking-Erfassung.
@@ -64,7 +76,7 @@ Links zu sozialen Netzwerken und anderen Angeboten führen zu deren eigenen Webs
 
 ## Empfänger und internationale Übermittlungen
 
-Die oben genannten Anbieter erhalten die für ihre jeweiligen Funktionen erforderlichen Daten. Empfänger sind GitHub (mit Fastly als Auslieferungsdienst), STRATO und beim Öffnen der Karte OpenFreeMap beziehungsweise die OpenStreetMap Foundation. GitHub und Fastly können Daten in den USA verarbeiten; bei anderen Anbietern können je nach Dienst und Unterauftragnehmer weitere Verarbeitungsorte relevant sein. Eine pauschale Zusicherung, dass alle Website-Daten ausschließlich in der EU bleiben, geben wir nicht.
+Die oben genannten Anbieter erhalten die für ihre jeweiligen Funktionen erforderlichen Daten. Empfänger sind GitHub (mit Fastly als Auslieferungsdienst), STRATO und beim Öffnen der Karte OpenFreeMap beziehungsweise die OpenStreetMap Foundation{% if site.assistant_url != '' %} sowie beim Wander-Assistenten {{ site.assistant_host }}, Thesys und der Anbieter des Sprachmodells{% endif %}. GitHub und Fastly können Daten in den USA verarbeiten; bei anderen Anbietern können je nach Dienst und Unterauftragnehmer weitere Verarbeitungsorte relevant sein. Eine pauschale Zusicherung, dass alle Website-Daten ausschließlich in der EU bleiben, geben wir nicht.
 
 GitHub beschreibt in seiner Datenschutzerklärung die Teilnahme am EU-US Data Privacy Framework (Art. 45 DSGVO) und die Verwendung von EU-Standardvertragsklauseln für entsprechende Übermittlungen (Art. 46 Abs. 2 lit. c DSGVO). Informationen und Kopien der für deine Daten relevanten Garantien kannst du unter der angegebenen E-Mail-Adresse anfordern.
 

@@ -3,20 +3,11 @@ title: Schlagwörter
 layout: default
 permalink: "/tags.html"
 ---
-
 <h1>Schlagwörter</h1>
-{% for tag in site.tags %}
-<h2 class="h4 mt-5 mb-neg-30" id="{{ tag[0] | replace: " ","-" }}"><span class="text-capitalize text-small badge badge-primary">{{ tag[0] }}</span></h2>
-<div class="blog-grid-container">
-{% assign pages_list = tag[1] %}
-{% for post in pages_list %}
-{% if post.title != null %}
-{% if group == null or group == post.group %}
-{% include postbox.html %}
-{% endif %}
-{% endif %}
-{% endfor %}
-{% assign pages_list = nil %}
-{% assign group = nil %}
-</div>
+{% if site.tags.size > 1 %}<ul class="chips">{% for entry in site.tags %}<li><a class="chip" href="#{{ entry[0] | replace: " ","-" }}">{{ entry[0] }}</a></li>{% endfor %}</ul>{% endif %}
+{% for entry in site.tags %}
+<section class="section">
+  <h2 id="{{ entry[0] | replace: " ","-" }}">{{ entry[0] }}</h2>
+  <div class="blog-grid-container">{% for post in entry[1] %}{% include postbox.html level=3 %}{% endfor %}</div>
+</section>
 {% endfor %}

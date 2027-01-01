@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
- * Generate and verify 256px-wide WebP preview variants for all stampbox images
+ * Generate and verify WebP (256px wide by default; run once per width) preview variants for all stampbox images
  * in the built static site without modifying originals or checking in binaries.
  *
  * Output layout:
- *   <site>/assets/images/stampboxes/w256/<relative-path-including-extension>.webp
+ *   <site>/assets/images/stampboxes/w<width>/<relative-path-including-extension>.webp
  */
 
 import fs from 'node:fs/promises';
@@ -76,7 +76,7 @@ function loadSharp(sharpFrom) {
   );
 }
 
-async function collectFiles(dir, { skipDirs = new Set(), filterExt = null } = {}) {
+async function collectFiles(dir, { skipDirs = null, filterExt = null } = {}) {
   const results = [];
 
   async function walk(currentDir, relativePrefix) {
@@ -91,7 +91,7 @@ async function collectFiles(dir, { skipDirs = new Set(), filterExt = null } = {}
       const relPosix = relativePrefix ? `${relativePrefix}/${entry.name}` : entry.name;
 
       if (entry.isDirectory()) {
-        if (!relativePrefix && skipDirs.has(entry.name)) {
+        if (!relativePrefix && skipDirs?.test(entry.name)) {
           continue;
         }
         await walk(absPath, relPosix);
@@ -137,7 +137,8 @@ async function main() {
   const variantsRoot = path.join(stampboxesDir, variantDirName);
 
   const originals = await collectFiles(stampboxesDir, {
-    skipDirs: new Set([variantDirName]),
+    // Variants of any width, including those of an earlier run.
+    skipDirs: /^w\d+$/,
     filterExt: IMAGE_EXTENSIONS,
   });
 

@@ -12,3 +12,11 @@ result.json
 result_badLinks.json
 .playwright-cli
 SEO_MANUAL_TODO.md
+
+# Secrets of the hiking assistant service
+.env
+.env.*
+!.env.example
+
+# Built from assistant/ (npm run build)
+assets/assistant/

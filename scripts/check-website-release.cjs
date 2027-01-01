@@ -44,6 +44,13 @@ for (const file of ['_pages/tally-form.md', 'assets/js/external-form.js', 'scrip
 for (const file of ['_config.yml', '_data/navigation.yml', '_data/app_landing.yml', '_layouts/default.html', '_layouts/share.html', '_pages/app.html', '_pages/privacy-policy.md', 'assets/js/share-page.js', 'llms.txt']) {
   assert.ok(!/tally\.so|Warteliste|app-waitlist/.test(read(file)), file + ' must not advertise the former waitlist');
 }
+const setting = key => config.match(new RegExp('^' + key + ": '(.*)'", 'm'))?.[1];
+if (setting('assistant_url')) {
+  assert.match(setting('assistant_url'), /^https:\/\/[^/]+$/, 'assistant_url must be an https origin without a trailing slash');
+  assert.ok(setting('assistant_host'), 'The privacy policy must name the company that hosts the assistant');
+}
+assert.ok(read('_pages/privacy-policy.md').includes('## Wander-Assistent'), 'Describe the assistant in the privacy policy');
+assert.ok(read('_pages/assistent.html').includes('Ich bin ein KI-Assistent.'), 'Tell visitors about the AI before the first message');
 const contact = read('_pages/contact.md');
 assert.ok(contact.includes('href="mailto:{{ site.email }}"'), 'Contact must provide the email alternative');
 assert.ok(!/<(form|input|textarea)( |>)/i.test(contact), 'Contact must not submit to a form service');

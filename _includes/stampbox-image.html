@@ -1,0 +1,8 @@
+{%- comment -%}
+Photo with the WebP variants that scripts/generate-stampbox-variants.mjs adds to production builds.
+Parameters: image, alt, sizes, eager (optional), class (optional).
+{%- endcomment -%}
+{%- assign src = include.image -%}
+{%- unless src contains '://' -%}{%- assign src = src | prepend: '/' | relative_url -%}{%- endunless -%}
+{%- assign variant = src | split: '/assets/images/stampboxes/' -%}
+<img{% if include.class %} class="{{ include.class }}"{% endif %} src="{{ src }}"{% if site.image_variants and variant.size == 2 %} srcset="{{ variant[0] }}/assets/images/stampboxes/w256/{{ variant[1] }}.webp 256w, {{ variant[0] }}/assets/images/stampboxes/w640/{{ variant[1] }}.webp 640w, {{ src }} 1024w" sizes="{{ include.sizes }}"{% endif %} alt="{{ include.alt | escape }}"{% if include.eager %} fetchpriority="high"{% else %} loading="lazy"{% endif %}>
