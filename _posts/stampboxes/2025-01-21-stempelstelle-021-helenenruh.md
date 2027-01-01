@@ -1,10 +1,10 @@
 ---
 layout: post
-title:  "HWN 21 Helenenruh: Zustieg und Elendstalblick"
+title: "HWN 21 Helenenruh: Kurzer Zugang ab Schierke"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/21-helenenruh.jpg
-description: "HWN 21 Helenenruh bei Schierke: Zustieg vom Campingplatz, Blick ins Elendstal, Gruson-Geschichte und Kombination mit Barenberg."
+description: "Vom Campingplatz in Schierke führt ein kurzer Pfad zur Stempelstelle 21. Auf rund 600 m blickst du ins Elendstal und bei freier Sicht bis zum Brocken."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true

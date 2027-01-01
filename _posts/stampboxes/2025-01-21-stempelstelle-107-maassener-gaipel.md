@@ -1,10 +1,10 @@
 ---
 layout: post
-title:  "HWN 107 Maaßener Gaipel: Bergbauweg und Aussicht"
+title: "HWN 107 Maaßener Gaipel: Anfahrt, Parken und Wanderwege"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/107-maassener-gaipel.jpg
-description: "HWN 107 über Lautenthal: Geschichte von Gaipel und Grube Maaßen, Aufstiege, Bergbauerlebnispfad, Aussicht und aktuelle Einkehrplanung."
+description: "Stempelstelle 107 steht am Kranichberg über Lautenthal. Die Zufahrt liegt an der Straße nach Bockswiese, Wanderwege starten in Lautenthal und Wildemann."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true

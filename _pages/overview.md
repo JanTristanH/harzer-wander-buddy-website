@@ -6,7 +6,10 @@ comments: false
 description: 'Übersichtstabelle aller 222 HWN-Stempelstellen mit Nummer, Name und Koordinaten, dazu eine interaktive Karte. Jede Station mit Anfahrt und Wegbeschreibung.'
 ---
 
-Hier findest du alle 222 regulären Stempelstellen der Harzer Wandernadel – oben als interaktive Karte zum Laden, darunter als Übersichtstabelle mit Nummer, Name und Koordinaten. Ein Klick auf den Namen führt zu Anfahrt und Wegbeschreibung. Zusätzliche Themen- und Aktionsstempel stehen bei den [Sonderstempeln](/sonderstempel).
+Auf dieser Seite findest du alle 222 regulären Stempelstellen der Harzer Wandernadel auf einer interaktiven Karte und in der Übersichtstabelle mit Koordinaten. Über die Standortsuche sortierst du die Liste direkt nach Stempelstellen in deiner Nähe. Ein Klick auf einen Namen bringt dich zu Anfahrt und Wegbeschreibung. Zusätzliche Themen- und Aktionsstempel stehen bei den [Sonderstempeln](/sonderstempel).
+
+## HWN-Karte: Übersicht aller 222 Stempelstellen
+{: #hwn-karte }
 
 {% include stamp-map.html %}
 
@@ -34,7 +37,9 @@ Hier findest du alle 222 regulären Stempelstellen der Harzer Wandernadel – ob
 ## Übersichtstabelle: alle 222 HWN-Stempelstellen nach Nummer
 {: #alle-222-hwn-stempelstellen-als-ubersichtstabelle }
 
-Die Koordinaten sind Breiten- und Längengrad in Dezimalgrad (WGS 84). Du kannst sie in eine Karten- oder Navigations-App kopieren. Sie zeigen den Standort der Stempelstelle, nicht den Parkplatz.
+Die Koordinaten stehen in Dezimalgrad (WGS 84) und lassen sich direkt in deine Karten-App kopieren. Sie markieren den Standort des Stempels, nicht den Parkplatz.
+
+{% include stamp-nearby.html %}
 
 | Nummer | Stempelstelle | Koordinaten |
 |--------|---------------|-------------|
@@ -267,6 +272,10 @@ Die Koordinaten sind Breiten- und Längengrad in Dezimalgrad (WGS 84). Du kannst
 ### Gibt es eine Karte aller Stempelstellen der Harzer Wandernadel?
 
 Ja. Direkt oben auf dieser Seite kannst du die interaktive Karte mit allen 222 regulären Stempelstellen laden. Auch in der [App](/app) findest du die Karte samt Parkplätzen und Tourenvorschlägen. Eine Karte zum Ausdrucken als PDF bieten wir nicht an.
+
+### Wie finde ich HWN-Stempelstellen in meiner Nähe?
+
+Klicke über der [Übersichtstabelle](#alle-222-hwn-stempelstellen-als-ubersichtstabelle) auf den Knopf für Stempel in deiner Nähe und gib deinen Standort frei. Die Liste sortiert dann alle 222 Stationen nach Luftlinie ab deiner aktuellen Position. Dein Standort wird dabei nur im Browser verarbeitet und nicht übertragen.
 
 ### Wie finde ich eine Stempelnummer?
 

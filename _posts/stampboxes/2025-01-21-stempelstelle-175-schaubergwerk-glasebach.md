@@ -1,10 +1,10 @@
 ---
 layout: post
-title:  "HWN 175 Schaubergwerk Glasebach: Tour ab Straßberg"
+title: "HWN 175 Schaubergwerk Glasebach: Kurzer Weg ab Straßberg"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/175-schaubergwerk-glasebach.jpg
-description: "HWN 175 Schaubergwerk Glasebach: kurzer Zugang ab Straßberg, Bergbaugeschichte, Besuchsplanung, Wegcharakter und Rundtour über Neudorf."
+description: "Etwa 800 m hinter Straßberg steht Stempelstelle 175 am Alten Glasebacher Stollen. Für den Stempel brauchst du keine Führung durch das Schaubergwerk."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true

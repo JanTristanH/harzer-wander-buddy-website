@@ -1,10 +1,10 @@
 ---
 layout: post
-title:  "HWN 129 WeltWald Harz: Wandern zwischen Kontinenten"
+title: "HWN 129 WeltWald Harz: Parkplatz und Weg zur Hütte"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/129-huette-im-weltwald-harz.jpg
-description: "HWN 129 im WeltWald Harz: Standort der Stempelhütte, Parkplatz Hübichenstein, Themenwege, Jahreszeiten und Familienplanung in Bad Grund."
+description: "Im WeltWald Harz bei Bad Grund steht Stempelstelle 129 an Bergweg und Mammutbaumweg. Du parkst am Hübichenstein, der Eintritt ins Gelände ist frei."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true

@@ -4,7 +4,7 @@ title: "HWN 73 Glockenstein: Steiler Weg ab Stecklenberg"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/73-glockenstein.jpg
-description: "HWN 73 Glockenstein über dem Wurmbachtal: steiler Zugang ab Stecklenberg, sagenhafter Granitblock, Wegprofil und Kombitouren."
+description: "Ab Stecklenberg steigst du durch das Wurmbachtal steil zur Stempelstelle 73 auf 506 m auf. Hier erfährst du, was beim Parken und Abstieg wichtig ist."
 comments: false
 imageshadow: true
 last_modified_at: 2026-07-30

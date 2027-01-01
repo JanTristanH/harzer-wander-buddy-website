@@ -1,10 +1,10 @@
 ---
 layout: post
-title:  "HWN 25 Oberförster-Koch-Denkmal: Wege ab Hasserode"
+title: "HWN 25 Oberförster-Koch-Denkmal: Routen und Startpunkte"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/25-oberfoerster-koch-denkmal.jpg
-description: "HWN 25 Oberförster-Koch-Denkmal: Geschichte des Granitsteins, Zustiege über Mönchsbuche und Darlingerode sowie Stempel-Kombinationen."
+description: "Stempelstelle 25 steht auf etwa 585 m am Oberförster-Koch-Weg. Wandere ab Hasserode über die Mönchsbuche oder starte zur längeren Runde ab Darlingerode."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true

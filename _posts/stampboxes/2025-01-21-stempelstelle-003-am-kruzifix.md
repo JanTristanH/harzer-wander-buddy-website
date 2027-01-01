@@ -1,10 +1,10 @@
 ---
 layout: post
-title:  "HWN 3 Am Kruzifix: Wandern ab Ilsenburg"
+title: "HWN 3 Am Kruzifix: Weg ab Ilsenburg und Parkplätze"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/3-am-kruzifix.jpg
-description: "HWN 3 Am Kruzifix: Route ab Ilsenburg durch Ilse- und Großes Sandtal, Rundtour über Scharfenstein, Geschichte und praktische Nationalpark-Tipps."
+description: "Stempelstelle 3 liegt auf rund 595 m zwischen Ilsenburg und Scharfenstein. Starte am Parkplatz Ilsetal oder an der Harzlandhalle für deine Runde."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true

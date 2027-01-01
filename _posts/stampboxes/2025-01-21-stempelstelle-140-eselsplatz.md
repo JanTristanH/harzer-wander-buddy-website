@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "HWN 140 Eselsplatz: Hexenstieg zur Sösetalsperre"
+title: "HWN 140 Eselsplatz: Zustieg ab Osterode und Sösetalsperre"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/140-eselsplatz.jpg
-description: "HWN 140 am Eselsplatz: historische Korntransporte, Zustiege ab Osterode und Sösetalsperre sowie Planung für den steilen Waldweg."
+description: "Stempelstelle 140 liegt am Harzer-Hexen-Stieg. Ab der Bleichestelle in Osterode sind es rund 3,5 km bergauf, ab der Sösetalsperre kürzer, aber steiler."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true
