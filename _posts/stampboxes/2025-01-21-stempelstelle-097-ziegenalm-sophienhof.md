@@ -5,7 +5,7 @@ author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/97-ziegenalm-sophienhof.webp
 description: "HWN 97 an der Ziegenalm Sophienhof: Tiere und Hofprodukte, Zufahrt, Öffnungszeiten-Check, familiengerechte Planung und Stempeltouren."
-last_modified_at: 2026-07-30
+last_modified_at: 2027-01-01
 comments: false
 imageshadow: true
 imageSource: 'Bild: Erstellt mit KI in DALL·E durch Harzer Wanderbuddy'
@@ -27,7 +27,7 @@ Für Allergikerinnen und Allergiker ist wichtig, dass auf einem aktiven Hof Heu,
 
 ## Anfahrt und Zugang
 
-Sophienhof wird über eine schmale, ausgeschilderte Straße erreicht, die von der B81 zwischen Ilfeld und Netzkater abzweigt. Gegenverkehr, landwirtschaftliche Fahrzeuge und winterliche Bedingungen verlangen langsames Fahren. Geparkt wird nur auf ausgewiesenen Flächen; Hofzufahrten und Weiden bleiben frei.
+Sophienhof erreichst du über die ausgeschilderte Zufahrt von der B 81 zwischen Netzkater und Hasselfelde oder über die B 4 und Rothesütte. Auf den schmalen Zufahrtsstraßen solltest du mit Gegenverkehr rechnen. Landwirtschaftliche Fahrzeuge und winterliche Bedingungen verlangen langsames Fahren. Geparkt wird nur auf ausgewiesenen Flächen; Hofzufahrten und Weiden bleiben frei.
 
 Mit öffentlichen Verkehrsmitteln ist der Ort je nach Saison und Wochentag erreichbar. Die Gemeinde verweist auf ÖPNV-Verbindungen, doch der aktuelle Fahrplan wird vorab geprüft. Wer zu Fuß ankommt, nutzt markierte Wege und nicht die Fahrbahn als vermeintlich kürzeste Wanderlinie.
 
@@ -56,4 +56,5 @@ Wer Hof und Wanderung kombiniert, besucht die Tiere am besten vor dem langen Wal
 - [Harzer Wandernadel: offizielle Seite zu HWN 97](https://www.harzer-wandernadel.de/stempelstellen/uebersichtskarte/stempelstelle-97-ziegenalm-sophienhof/)
 - [Ziegenalm Sophienhof: offizielle Betreiberseite](https://ziegenalm.de/)
 - [Gemeinde Harztor: Geschichte, Wege und Angebote in Sophienhof](https://www.harztor.de/2025/01/18/sophienhof-vom-forstamt-zum-beliebten-urlaubsort/)
+- [Gemeinde Harztor: Zufahrten nach Sophienhof über B 81 und B 4](https://www.harztor.de/2026/11/10/b-81-gesperrt-sophienhof-bleibt-ueber-die-b-4-erreichbar/)
 - [Gemeinde Harztor: Ilfeld und Ortsteil Sophienhof](https://www.harztor.de/ortschaften/ilfeld/)

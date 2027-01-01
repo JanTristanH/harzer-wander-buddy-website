@@ -12,6 +12,20 @@ Für die Broschen des Harzer Steigers und des Wanderkaisers wählen Dr. Elke Ste
 
 *Stand: Dezember 2026, Quelle: [Leistungsabzeichen auf harzer-wandernadel.de](https://www.harzer-wandernadel.de/die-wandernadel/leistungsabzeichen/). Schutzgebühren legt die Harzer Wandernadel GmbH fest; maßgeblich sind die aktuellen Angaben dort.*
 
+## Alle Stufen im Vergleich
+
+| Abzeichen | Unterschiedliche nummerierte Stempel (mindestens) |
+|---|---|
+| Bronze | 8 |
+| Harzer Wanderprinzessin / Wanderprinz | 11 |
+| Silber | 16 |
+| Gold | 24 |
+| Der Harzer Wanderkönig | 50 |
+| Der Harzer Kaiserrucksack | 100 |
+| Der Harzer Steiger | 111, davon 23 Pflichtstellen mit Bergbaubezug im Begleitheft „Harzer Steiger“ |
+| Der Harzer Kaiserschuh | 150 |
+| Der Harzer Wanderkaiser | alle 222 |
+
 ## Bronze, Silber und Gold
 
 ### Bronze
@@ -37,7 +51,7 @@ Für die Broschen des Harzer Steigers und des Wanderkaisers wählen Dr. Elke Ste
 - **Besonderheit:** Mit Halbedelstein als Unikat
 
 ## Der Harzer Steiger
-- **Mindestens 111 Stempel (davon 23 mit Bergbau-Bezug)**
+- **Mindestens 111 unterschiedliche nummerierte Stempel.** Davon musst du die 23 vorgeschriebenen Stempelstellen mit Bergbaubezug im Begleitheft „Harzer Steiger“ nachweisen.
 - **Handgefertigte Brosche aus Harzer Gestein mit Silberplakette**
 - **Schutzgebühr:** 20,00 €
 
@@ -55,6 +69,16 @@ Für die Broschen des Harzer Steigers und des Wanderkaisers wählen Dr. Elke Ste
 - **Alle 222 Stempel erforderlich**
 - **Handgefertigte Brosche aus Harzer Gestein mit Goldplakette**
 - **Schutzgebühr:** 39,00 €
+
+### Wie melde ich mich zur Krönung als Wanderkaiser oder Wanderkaiserin an?
+
+Um Wartezeiten zu vermeiden, melde dich mindestens einen Tag vor deiner Krönung telefonisch oder per E-Mail beim Servicebüro der Harzer Wandernadel an.
+
+- **Telefon:** 03944 / 954 71 48
+- **E-Mail:** info@harzer-wandernadel.de
+- **Adresse:** Servicebüro der Harzer Wandernadel, Schnappelberg 6, 38889 Blankenburg (Harz)
+
+*Quelle: [Fragen und Antworten auf harzer-wandernadel.de](https://www.harzer-wandernadel.de/die-wandernadel/fragen-und-antworten/), abgerufen am 01.01.2027.*
 
 ---
 
