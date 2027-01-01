@@ -15,7 +15,7 @@ comments: false
 
 Du hast einen freien Nachmittag und möchtest noch einen Stempel sammeln? Dann plane zuerst deine verfügbare Zeit und suche anschließend ein passendes Ziel. So vermeidest du eine Runde, deren Rückweg länger dauert als erwartet.
 
-#### Was gehört zu deinen zwei Stunden?
+## Was gehört zu deinen zwei Stunden?
 
 Lege fest, ob dein Zeitfenster bereits Anfahrt und Parkplatzsuche umfasst. Zwei Stunden ab der Unterkunft ergeben ein anderes Wanderbudget als zwei Stunden ab dem Wanderparkplatz.
 
@@ -31,13 +31,13 @@ Als **unverbindliches Planungsbeispiel** kannst du zwei Stunden ab Startpunkt so
 
 Ob diese Aufteilung passt, hängt von Strecke, Höhenmetern, Wetter und deinem Tempo ab. Sie ist keine Zeitangabe für eine bestimmte Route. Bei Schnee, schwierigen Wegen oder mit Kindern kann deutlich mehr Reserve nötig sein.
 
-#### Wähle zuerst den Startpunkt
+## Wähle zuerst den Startpunkt
 
 Suche in der [HWN-Stempelübersicht]({{ '/overview' | relative_url }}) ein Ziel in deiner Umgebung. Prüfe im einzelnen Stempelartikel, welcher Ausgangspunkt empfohlen wird. Nutze ausgeschilderte Parkflächen und halte Forst- und Rettungswege frei.
 
 Kontrolliere anschließend die vollständige Strecke auf einer aktuellen Wanderkarte. Die Luftlinie vom Parkplatz zum Stempel sagt wenig über die tatsächliche Gehzeit aus. Ein Tal, ein gesperrter Weg oder ein steiler Anstieg können die Planung deutlich verändern.
 
-#### Ein Stempel oder mehrere?
+## Ein Stempel oder mehrere?
 
 Plane zunächst eine vollständige Tour zu einem Hauptziel. Ergänze weitere Stationen nur, wenn die Verbindung und der Rückweg in dein Zeitbudget passen. Berechne den gesamten Weg neu, statt nur die Entfernung zwischen den Stempelkästen zu betrachten.
 
@@ -45,19 +45,19 @@ Hilfreich ist ein fester Umkehrzeitpunkt. Bei einer Tour auf demselben Hin- und 
 
 Bei einer Rundwanderung ist das Umdrehen nicht immer die kürzeste Rückkehr. Prüfe deshalb schon vor dem Start, wo sich die Tour auf freigegebenen Wegen verkürzen lässt.
 
-#### Prüfe kurz vor dem Start
+## Prüfe kurz vor dem Start
 
 Kontrolliere Wetter, Tageslicht und [aktuelle Defekt- und Sperrmeldungen](https://www.harzer-wandernadel.de/defektmeldungen/). Speichere deine Route so, dass du sie unterwegs auch bei schwachem Empfang aufrufen kannst.
 
 Passt die Tour knapp in dein Zeitfenster, wähle ein näher gelegenes Ziel. Eine kurze Stempeltour darf Zeit für die Landschaft lassen.
 
-#### Wie hilft dir Harzer Wanderbuddy?
+## Wie hilft dir Harzer Wanderbuddy?
 
 In der kostenlosen Web-App gibst du Startpunkt und Wandertyp an und bekommst Vorschläge für Rundwege. Ein Konto brauchst du dafür nicht. Was die App kann, steht auf der [App-Seite]({{ '/app' | relative_url }}). Prüfe den Vorschlag vor dem Start trotzdem auf Sperrungen und rechne deine Pausen dazu.
 
 Möchtest du lieber selbst planen, findest du mögliche Ziele und Startpunkte in der [Stempelübersicht]({{ '/overview' | relative_url }}) und den verlinkten Ortsbeiträgen.
 
-#### Weiterführende Informationen
+## Weiterführende Informationen
 
 - [Harzer Wandernadel: GPS-Daten und Genauigkeitshinweise](https://www.harzer-wandernadel.de/stempelstellen/gps-download/)
 - [Harzer Wandernadel: Defektmeldungen und Wegesperrungen](https://www.harzer-wandernadel.de/defektmeldungen/)

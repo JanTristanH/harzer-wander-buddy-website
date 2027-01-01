@@ -17,7 +17,7 @@ Ein Stempel ist ein schöner Anlass zum Losgehen. Für einen gelungenen Familien
 
 Diese beiden Ziele lassen sich unterschiedlich gestalten. Wähle eines passend zu eurem Standort und zur Kondition deiner Kinder. Es sind zwei separate Ausflugsideen; eine gemeinsame Wanderung zwischen ihnen ist hier nicht beschrieben.
 
-#### Tiere beobachten am Bisongehege: HWN 86
+## Tiere beobachten am Bisongehege: HWN 86
 
 Bei Stangerode verbindet das Bisongehege die Stempelsuche mit einem Wildparkbesuch. Der ausgeschilderte Rundweg ist etwa drei Kilometer lang und weist leichte Steigungen auf. Als Ausgangspunkt wird der Hotelparkplatz an der Deistraße genannt.
 
@@ -29,7 +29,7 @@ Die Strecke ist nicht ausdrücklich als vollständig kinderwagentauglich ausgewi
 
 Mehr Informationen findest du im [Beitrag zum Bisongehege, HWN 86]({{ '/stempelstelle-086-bisongehege/' | relative_url }}).
 
-#### Einhornhöhle entdecken: HWN 101
+## Einhornhöhle entdecken: HWN 101
 
 Bei Scharzfeld lässt sich eine Stempeltour mit einem Besuch der Einhornhöhle verbinden. Schon ihr Name macht neugierig: Die vermeintlichen Einhornknochen waren unter anderem fossile Überreste von Höhlenbären.
 
@@ -41,7 +41,7 @@ Mit älteren, ausdauernden Kindern kommt eine Erweiterung Richtung Ruine Scharzf
 
 Details stehen im [Beitrag zur Einhornhöhle, HWN 101]({{ '/stempelstelle-101-einhornhoehle/' | relative_url }}).
 
-#### Welches Ziel passt zu euch?
+## Welches Ziel passt zu euch?
 
 | Wenn ihr … | Dann prüft … |
 |---|---|
@@ -50,7 +50,7 @@ Details stehen im [Beitrag zur Einhornhöhle, HWN 101]({{ '/stempelstelle-101-ei
 | mit Hund unterwegs seid | ein anderes Ziel als den Wildpark-Rundweg |
 | einen Kinderwagen benötigt | die konkrete Wegvariante direkt beim Betreiber |
 
-#### So bleibt die Stempeljagd entspannt
+## So bleibt die Stempeljagd entspannt
 
 Wähle die Strecke nach dem jüngsten oder wenigsten ausdauernden Kind. Plane Pausen bereits vor dem Start ein und betrachte zusätzliche Stempel als Möglichkeit.
 
@@ -58,7 +58,7 @@ Wähle die Strecke nach dem jüngsten oder wenigsten ausdauernden Kind. Plane Pa
 
 Weitere Ziele findest du in unserer [Stempelstellenübersicht]({{ '/overview' | relative_url }}).
 
-#### Quellen und aktuelle Ausflugsplanung
+## Quellen und aktuelle Ausflugsplanung
 
 Die Ortsangaben knüpfen an die verlinkten Stempelporträts an. Für aktuelle Öffnung, Zugang und Buchung sind die Betreiberinformationen maßgeblich.
 

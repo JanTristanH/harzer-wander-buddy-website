@@ -5,13 +5,13 @@ author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/7-gasthaus-plessenburg.jpg
 description: "HWN 7 Plessenburg: offizielle 13-km-Runde ab Ilsetal, Schwierigkeit, Buslinie 274, Einkehr und aktuelle Öffnungszeiten richtig planen."
-last_modified_at: 2026-07-30
+last_modified_at: 2027-01-01
 comments: false
 imageshadow: true
 imageSource: '📷 [Plessenburg](https://commons.wikimedia.org/wiki/File:Plessenburg.jpg) von <a href="https://en.wikipedia.org/wiki/de:User:Hejkal" class="extiw" title="w:de:User:Hejkal">Hejkal</a> in der <a href="https://en.wikipedia.org/wiki/de:" class="extiw" title="w:de:">Wikipedia auf Deutsch</a> unter Lizenz [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/)'
 ---
 
-Die **Plessenburg (HWN 7)** ist ein familiengeführtes Waldgasthaus mitten im Nationalpark Harz. Der Stempelkasten steht direkt am Gasthaus. Dennoch ist die Station kein Auto-Ausflugsziel: Die Plessenburg ist für den öffentlichen Kraftverkehr nicht erreichbar und besitzt keine Besucherparkplätze. Du kommst zu Fuß, mit dem Rad auf freigegebenen Wegen oder saisonal mit dem Ilsetaler-Bus.
+Die **Plessenburg (HWN 7)** ist ein familiengeführtes Waldgasthaus mitten im Nationalpark Harz. Der Stempelkasten steht direkt am Gasthaus. Mit dem eigenen Auto kannst du nicht bis zur Plessenburg fahren. Am Gasthaus gibt es keine Besucherparkplätze. Du kommst zu Fuß, mit dem Rad auf freigegebenen Wegen oder saisonal mit dem Ilsetaler-Bus.
 
 ## Vom Jagdhaus zur Waldgaststätte
 
