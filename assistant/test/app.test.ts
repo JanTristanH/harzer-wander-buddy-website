@@ -32,6 +32,9 @@ test('streams events to an allowed website only', async (t) => {
   assert.equal((await fetch(`${url}/chat`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' })).status, 403);
   assert.equal((await fetch(`${url}/chat`, { method: 'OPTIONS', headers: { Origin: ORIGIN } })).status, 204);
   assert.equal(await (await fetch(`${url}/healthz`)).text(), 'ok');
+  const apps = await start(t, { allowApps: true });
+  assert.equal((await fetch(`${apps.url}/chat`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(hello) })).status, 200);
+  assert.equal((await apps.post(hello, { Origin: 'https://evil.test' })).status, 403);
 });
 
 test('rejects malformed, forged and oversized conversations', async (t) => {
@@ -57,11 +60,11 @@ test('limits questions per visitor and per day, and ignores forged addresses', a
 });
 
 test('hides upstream errors from visitors and never logs the question', async (t) => {
-  const { post, logs } = await start(t, { async *answer() { throw Object.assign(new Error('quota reached'), { status: 429 }); } });
+  const { post, logs } = await start(t, { async *answer() { throw Object.assign(new Error('quota reached for: geheime Frage'), { status: 429 }); } });
   const text = await (await post({ messages: [{ role: 'user', content: 'geheime Frage' }] })).text();
   assert.match(text, /"type":"error"/);
   assert.doesNotMatch(text, /quota/);
-  assert.match(JSON.stringify(logs), /quota reached/);
+  assert.deepEqual([logs[0]!.code, logs[0]!.status], ['gateway', 429]);
   assert.doesNotMatch(JSON.stringify(logs), /geheime/);
 });
 
@@ -76,10 +79,14 @@ test('stops the model when the visitor leaves', async (t) => {
   await aborted;
 });
 
-const stream = (...chunks: unknown[]) => (async function* () { for (const delta of chunks) yield { choices: [{ delta }] }; })();
+const stream = (chunks: unknown[], finish: string | null) => (async function* () {
+  for (const delta of chunks) yield { choices: [{ delta }] };
+  if (finish) yield { choices: [{ delta: {}, finish_reason: finish }] };
+})();
+let finish: string | null = 'stop';
 function fakeClient(...rounds: unknown[][]) {
   const seen: { messages: { role: string; content: unknown }[]; tool_choice: string }[] = [];
-  const client = { chat: { completions: { create: async (body: never) => { seen.push(structuredClone(body)); return stream(...rounds[Math.min(seen.length, rounds.length) - 1]!); } } } };
+  const client = { chat: { completions: { create: async (body: never) => { seen.push(structuredClone(body)); return stream(rounds[Math.min(seen.length, rounds.length) - 1]!, finish); } } } };
   return { client: client as never, seen };
 }
 const collect = async (events: AsyncIterable<ChatEvent>) => { const all: ChatEvent[] = []; for await (const event of events) all.push(event); return all; };
@@ -99,6 +106,32 @@ test('stops asking for tools in the last round', async () => {
   const { client, seen } = fakeClient(call.slice(1));
   await assert.rejects(collect(chat(client, 'model', history, new AbortController().signal)));
   assert.deepEqual(seen.map((body) => body.tool_choice), [...Array(6).fill('auto'), 'none']);
+});
+
+test('treats cut-off answers as failures', async (t) => {
+  t.after(() => { finish = 'stop'; });
+  for (const reason of ['length', 'content_filter', null]) {
+    finish = reason;
+    const { client } = fakeClient([{ content: 'root = Answer([])' }]);
+    await assert.rejects(collect(chat(client, 'model', history, new AbortController().signal)), { code: 'incomplete' });
+  }
+});
+
+test('passes the station the visitor came from to the model', async (t) => {
+  const { client, seen } = fakeClient([{ content: 'root = Answer([])' }]);
+  const { post } = await start(t, { answer: (messages, signal, stamp) => chat(client, 'model', messages, signal, stamp) });
+  await (await post({ ...hello, stamp: 46 })).text();
+  assert.match(String(seen[0]!.messages[0]!.content), /article about station 46\b/);
+  assert.equal((await post({ ...hello, stamp: 'x' })).status, 400);
+});
+
+test('forgets visitors after the window even without new traffic', async (t) => {
+  t.mock.timers.enable({ apis: ['setInterval', 'Date'], now: Date.now() });
+  const { post } = await start(t, { perClient: 1 });
+  assert.equal((await post(hello)).status, 200);
+  assert.equal((await post(hello)).status, 429);
+  t.mock.timers.tick(11 * 60_000);
+  assert.equal((await post(hello)).status, 200);
 });
 
 test('the browser client reads split lines and reports a broken stream', async (t) => {

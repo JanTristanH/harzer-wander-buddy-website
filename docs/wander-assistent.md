@@ -54,5 +54,6 @@ Das kostenlose Modell hat ein kleines Kontingent und eignet sich zum Ausprobiere
 
 - Nur Websites aus `ALLOWED_ORIGINS` erhalten Antworten. Das hält fremde Websites ab, aber keine Skripte; dafür gibt es die Limits.
 - Je Besucher gelten 15 Fragen in zehn Minuten, insgesamt 500 Fragen am Tag. Beides steht nur im Arbeitsspeicher einer Instanz. Starte deshalb nur eine.
-- Der Dienst protokolliert Dauer und Fehler, aber keine Fragen und Antworten.
+- Für die App: `https://app.harzer-wander-buddy.de` in `ALLOWED_ORIGINS` ergänzen und `ALLOW_APPS=true` setzen. iOS und Android senden keine Herkunft mit.
+- Der Dienst protokolliert nur Dauer, Fehlerart, Status und Anfragenummer. Fehlertexte von OpenUI stehen dort absichtlich nicht, weil sie Fragen enthalten können. Die Ursache findest du über die Anfragenummer in der OpenUI-Konsole.
 - Die KI kennt weder Wetter noch aktuelle Sperrungen und plant keine Routen. Für Rundwege verweist sie auf die Web-App.

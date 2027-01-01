@@ -8,7 +8,7 @@ image: assets/images/app/social.png
   <div>
     <h1 id="home-title">Stempelstellen der Harzer Wandernadel</h1>
     <p class="lead">{{ site.description }}</p>
-    <form action="{{ '/overview' | relative_url }}" role="search" data-search-page>
+    <form action="{{ '/overview' | relative_url }}" role="search" class="js-only" data-search-page>
       <div class="search-field">
         {% include icon.html name='search' %}
         <label class="sr-only" for="home-search-input">Stempelstelle suchen</label>
@@ -16,7 +16,8 @@ image: assets/images/app/social.png
         <button class="app-btn" type="submit">Suchen</button>
       </div>
     </form>
-    <ul class="chips" aria-label="Beliebte Suchen">
+    <p class="no-js-only"><a class="app-btn" href="{{ '/overview' | relative_url }}">Alle 222 Stempelstellen ansehen</a></p>
+    <ul class="chips js-only" aria-label="Beliebte Suchen">
       {% for query in copy.searches %}<li><a class="chip" href="{{ '/overview' | relative_url }}" data-search-query="{{ query | escape }}">{{ query }}</a></li>{% endfor %}
     </ul>
   </div>

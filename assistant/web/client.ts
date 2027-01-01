@@ -17,10 +17,10 @@ export function buildMessages(turns: Turn[], question: string): ChatMessage[] {
 }
 
 /** Reads the service's NDJSON reply. Always ends with `done` or `error`, or throws when aborted. */
-export async function* ask(url: string, messages: ChatMessage[], signal: AbortSignal): AsyncGenerator<ChatEvent> {
+export async function* ask(url: string, messages: ChatMessage[], signal: AbortSignal, stamp?: number): AsyncGenerator<ChatEvent> {
   let response: Response;
   try {
-    response = await fetch(`${url}/chat`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages }), signal, credentials: 'omit', referrerPolicy: 'no-referrer' });
+    response = await fetch(`${url}/chat`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages, stamp }), signal, credentials: 'omit', referrerPolicy: 'no-referrer' });
   } catch (error) {
     if (signal.aborted) throw error;
     yield { type: 'error', text: OFFLINE };

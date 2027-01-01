@@ -66,7 +66,7 @@ function Assistant({ url }: { url: string }) {
     setAnnouncement('Der Assistent antwortet.');
     setTurns((all) => [...all.filter((turn) => turn.state !== 'failed'), { id, question: text, answer: '', status: 'Ich denke nach …', state: 'busy' }]);
     try {
-      for await (const event of ask(url, messages, controller.signal)) {
+      for await (const event of ask(url, messages, controller.signal, stamp?.number)) {
         if (event.type === 'text') change((turn) => ({ answer: turn.answer + event.text }));
         else if (event.type === 'reset') change(() => ({ answer: '' }));
         else if (event.type === 'status') change(() => ({ status: event.text }));

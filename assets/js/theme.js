@@ -7,13 +7,15 @@
       menu.classList.toggle('is-open', open);
       toggle.setAttribute('aria-expanded', String(open));
       toggle.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
-      if (!open && returnFocus) toggle.focus();
+      // The menu comes before its button in the page, so Tab would skip it.
+      if (open) menu.querySelector('a').focus();
+      else if (returnFocus) toggle.focus();
     };
     const isOpen = () => toggle.getAttribute('aria-expanded') === 'true';
     toggle.addEventListener('click', () => set(!isOpen()));
     document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && isOpen()) set(false, true); });
     document.addEventListener('click', (event) => { if (isOpen() && !event.target.closest('.site-header')) set(false); });
-    menu.addEventListener('focusout', (event) => {
+    menu.closest('.site-header').addEventListener('focusout', (event) => {
       if (isOpen() && event.relatedTarget && !event.relatedTarget.closest('.site-header')) set(false);
     });
   }

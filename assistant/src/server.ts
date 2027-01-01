@@ -16,9 +16,10 @@ const client = new OpenAI({ apiKey: THESYS_API_KEY, baseURL: 'https://api.thesys
 const port = count('PORT', 8787);
 const server = createApp({
   origins: (process.env.ALLOWED_ORIGINS ?? 'https://www.harzer-wander-buddy.de').split(',').map((origin) => origin.trim()),
+  allowApps: process.env.ALLOW_APPS === 'true',
   proxies: count('TRUSTED_PROXIES', 0),
   perClient: count('QUESTIONS_PER_10_MINUTES', 15),
   perDay: count('QUESTIONS_PER_DAY', 500),
-  answer: (messages, signal) => chat(client, OPENUI_MODEL, messages, signal),
+  answer: (messages, signal, stamp) => chat(client, OPENUI_MODEL, messages, signal, stamp),
 }).listen(port, () => console.log(JSON.stringify({ event: 'listening', port, model: OPENUI_MODEL })));
 for (const signal of ['SIGINT', 'SIGTERM'] as const) process.on(signal, () => server.close(() => process.exit(0)));

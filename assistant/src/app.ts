@@ -1,15 +1,17 @@
 import { createHash, randomBytes } from 'node:crypto';
 import { createServer, type IncomingMessage, type ServerResponse } from 'node:http';
 import { z } from 'zod';
-import type { ChatEvent, ChatMessage } from './chat';
+import { AnswerError, type ChatEvent, type ChatMessage } from './chat';
 
 export interface Options {
   origins: string[];
+  /** Native apps send no Origin header. */
+  allowApps?: boolean;
   /** Number of reverse proxies in front of the service; 0 ignores X-Forwarded-For. */
   proxies: number;
   perClient: number;
   perDay: number;
-  answer: (messages: ChatMessage[], signal: AbortSignal) => AsyncIterable<ChatEvent>;
+  answer: (messages: ChatMessage[], signal: AbortSignal, stamp?: number) => AsyncIterable<ChatEvent>;
   log?: (entry: Record<string, unknown>) => void;
 }
 
@@ -17,6 +19,8 @@ const MAX_BYTES = 64 * 1024;
 const WINDOW_MS = 10 * 60 * 1000;
 const body = z.object({
   messages: z.array(z.object({ role: z.enum(['user', 'assistant']), content: z.string().min(1).max(12000) })).min(1).max(20),
+  /** Station whose article the visitor came from. */
+  stamp: z.number().int().min(1).max(222).optional(),
 }).refine(({ messages }) => messages.every((message, index) => message.role === (index % 2 ? 'assistant' : 'user')) && messages.length % 2 === 1, 'Messages must alternate and end with the visitor')
   .refine(({ messages }) => messages.every((message) => message.role === 'assistant' || message.content.length <= 1000), 'Questions may have up to 1000 characters');
 
@@ -42,6 +46,10 @@ export function createApp(options: Options) {
   let day = '';
   let today = 0;
 
+  const forget = () => {
+    for (const [key, times] of clients) if (times.at(-1)! < Date.now() - WINDOW_MS) clients.delete(key);
+  };
+
   function clientKey(request: IncomingMessage) {
     const forwarded = String(request.headers['x-forwarded-for'] ?? '').split(',').map((part) => part.trim()).filter(Boolean);
     const address = (options.proxies && forwarded.at(-options.proxies)) || request.socket.remoteAddress || '';
@@ -50,7 +58,6 @@ export function createApp(options: Options) {
 
   function admit(request: IncomingMessage) {
     const now = Date.now();
-    for (const [key, times] of clients) if (times.at(-1)! < now - WINDOW_MS) clients.delete(key);
     const key = clientKey(request);
     const recent = (clients.get(key) ?? []).filter((time) => time > now - WINDOW_MS);
     if (recent.length >= options.perClient) throw new Refusal(429, 'Das waren viele Fragen auf einmal. Mach kurz Pause und versuch es in ein paar Minuten wieder.');
@@ -69,8 +76,8 @@ export function createApp(options: Options) {
     if (path !== '/chat') throw new Refusal(404, 'Nicht gefunden');
     const origin = request.headers.origin;
     response.setHeader('Vary', 'Origin');
-    if (!origin || !options.origins.includes(origin)) throw new Refusal(403, 'Diese Website darf den Assistenten nicht verwenden');
-    response.setHeader('Access-Control-Allow-Origin', origin);
+    if (origin ? !options.origins.includes(origin) : !options.allowApps) throw new Refusal(403, 'Diese Website darf den Assistenten nicht verwenden');
+    if (origin) response.setHeader('Access-Control-Allow-Origin', origin);
     if (request.method === 'OPTIONS') {
       response.writeHead(204, { 'Access-Control-Allow-Methods': 'POST', 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Max-Age': '86400' }).end();
       return;
@@ -87,13 +94,14 @@ export function createApp(options: Options) {
     response.writeHead(200, { 'Content-Type': 'application/x-ndjson; charset=utf-8', 'X-Accel-Buffering': 'no' });
     const send = (event: ChatEvent) => { if (!response.writableEnded) response.write(`${JSON.stringify(event)}\n`); };
     try {
-      for await (const event of options.answer(parsed.data.messages, abort.signal)) send(event);
+      for await (const event of options.answer(parsed.data.messages, abort.signal, parsed.data.stamp)) send(event);
       log({ event: 'answer', ms: Date.now() - started });
     } catch (error) {
       if (response.destroyed) { log({ event: 'cancelled', ms: Date.now() - started }); return; }
-      const { type, status, message } = error as { type?: string; status?: number; message?: string };
-      // Gateway's message names the limit and where to fix it. Never log what visitors wrote.
-      log({ event: 'failed', type, status, message: String(message).slice(0, 500), ms: Date.now() - started });
+      const { status, requestID } = error as { status?: number; requestID?: string };
+      // No upstream message here: it can quote what visitors wrote.
+      const code = error instanceof AnswerError ? error.code : abort.signal.aborted ? 'timeout' : status ? 'gateway' : 'internal';
+      log({ event: 'failed', code, status, requestId: requestID, ms: Date.now() - started });
       send({ type: 'error', text: 'Der Assistent antwortet gerade nicht. Versuch es später noch einmal oder nutze die Suche.' });
     } finally {
       clearTimeout(timeout);
@@ -101,12 +109,15 @@ export function createApp(options: Options) {
     }
   }
 
-  return createServer((request, response) => {
+  const server = createServer((request, response) => {
     handle(request, response).catch((error: unknown) => {
       const refusal = error instanceof Refusal ? error : new Refusal(500, 'Interner Fehler');
-      if (!(error instanceof Refusal)) log({ event: 'crash', message: String(error).slice(0, 300) });
+      if (!(error instanceof Refusal)) log({ event: 'crash', name: error instanceof Error ? error.name : 'unknown' });
       if (response.headersSent) { response.end(); return; }
       response.writeHead(refusal.status, { 'Content-Type': 'application/json; charset=utf-8', Connection: 'close' }).end(JSON.stringify({ error: refusal.message }));
     });
   });
+  const cleanup = setInterval(forget, 60_000).unref();
+  server.on('close', () => clearInterval(cleanup));
+  return server;
 }
