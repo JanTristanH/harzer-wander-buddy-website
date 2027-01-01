@@ -4,7 +4,7 @@ title: "HWN 149 Altenauer Herzweg: neuer Standort am Mühlenberg"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/149-altenauer-herzweg.jpg
-description: "HWN 149 am Altenauer Herzweg: seit 2025 dauerhaft am Mühlenberg, Aussicht und ALTENAU-Schriftzug sowie Route der 12,4-Kilometer-Herzrunde."
+description: "Seit 2025 steht HWN 149 beim ALTENAU-Schriftzug auf dem Mühlenberg. Du kannst einen Teil des Herzwegs gehen oder die ganze Runde von 12,4 km."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true

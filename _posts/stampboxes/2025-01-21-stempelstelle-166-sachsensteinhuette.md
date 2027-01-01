@@ -1,10 +1,10 @@
 ---
 layout: post
-title:  "HWN 166 Sachsensteinhütte: Wandern ab Neuhof"
+title: "HWN 166 Sachsensteinhütte: Weg ab Neuhof und HWN 192"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/166-sachsensteinhuette.jpg
-description: "HWN 166 Sachsensteinhütte: Wanderwege ab Neuhof, Karstlandschaft, Burggeschichte, Wegcharakter und Kombination mit dem Gipsbrennofen."
+description: "Ab Neuhof erreichst du Stempelstelle 166 auf dem Sachsenstein über markierte Wege. Dich erwarten der Blick auf Bad Sachsa und der Weiterweg zu HWN 192."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true

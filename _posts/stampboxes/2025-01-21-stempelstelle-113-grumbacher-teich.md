@@ -1,10 +1,10 @@
 ---
 layout: post
-title:  "HWN 113 Grumbacher Teich: Wandern im Wasserwelterbe"
+title: "HWN 113 Grumbacher Teich: Parkplatz und Zustieg"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/113-grumbacher-teich.jpg
-description: "HWN 113 am Unteren Grumbacher Teich: Zustieg ab Kuttelbacher Teich, Teichkaskade, Wegcharakter und Kombinationen rund um Hahnenklee."
+description: "Stempelstelle 113 findest du in der Schutzhütte am Unteren Grumbacher Teich. Der leichte bis mittlere Zustieg startet am Parkplatz Kuttelbacher Teich."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true
@@ -13,7 +13,7 @@ imageSource: '📷 [Unterer Grumbacher Teich](https://commons.wikimedia.org/wiki
 
 HWN 113 steht in einer Harzklub-Schutzhütte am **Unteren Grumbacher Teich** im Großen Dreckstal zwischen Hahnenklee-Bockswiese und Wildemann. Das Gewässer ist nicht natürlich entstanden, sondern Teil der Oberharzer Wasserwirtschaft. Bergleute speicherten hier Wasser, um auch in trockenen Zeiten die Wasserräder der Erzgruben anzutreiben.
 
-Zwischen den alten Bergstädten liegen vier Grumbacher Teiche. Der Untere und der Obere Grumbacher Teich bestanden bereits vor 1680, der Mittlere folgte später und der Neue Grumbacher Teich nach 1714. Gemeinsam mit Auerhahn- und Flößteichen bilden sie eine besonders anschauliche Kaskade des UNESCO-Welbes.
+Zwischen den alten Bergstädten liegen vier Grumbacher Teiche. Der Untere und der Obere Grumbacher Teich bestanden bereits vor 1680, der Mittlere folgte später und der Neue Grumbacher Teich nach 1714. Gemeinsam mit Auerhahn- und Flößteichen bilden sie eine besonders anschauliche Kaskade des UNESCO-Welterbes.
 
 _Zuletzt geprüft: 30. Juli 2026. Der Stempel liegt am Unteren Grumbacher Teich; Badestellen und Gastronomie am Oberen Grumbacher oder Kuttelbacher Teich sind andere Orte._
 

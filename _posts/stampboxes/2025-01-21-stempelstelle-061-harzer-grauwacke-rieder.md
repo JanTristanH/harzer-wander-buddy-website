@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "HWN 61 Harzer Grauwacke: Aussicht bei Rieder"
+title: "HWN 61 Harzer Grauwacke Rieder: Parkplatz und Zugang"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/61-harzer-grauwacke-rieder.jpg
-description: "HWN 61 am Grauwacke-Steinbruch Rieder: kürzester Zugang, Geologie, Aussicht, Straßenquerung, Wegprofil und verlässliche Quellen."
+description: "Vom Parkplatz bei Buttlars Grab querst du die B 185. Ein schmaler Pfad führt zum Kleinen Siebersteinteich, dann geht es bergauf zu HWN 61."
 comments: false
 imageshadow: true
 last_modified_at: 2026-07-30

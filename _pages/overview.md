@@ -6,7 +6,10 @@ comments: false
 description: 'Übersichtstabelle aller 222 HWN-Stempelstellen mit Nummer, Name und Koordinaten, dazu eine interaktive Karte. Jede Station mit Anfahrt und Wegbeschreibung.'
 ---
 
-Hier findest du alle 222 regulären Stempelstellen der Harzer Wandernadel – oben als interaktive Karte zum Laden, darunter als Übersichtstabelle mit Nummer, Name und Koordinaten. Ein Klick auf den Namen führt zu Anfahrt und Wegbeschreibung. Zusätzliche Themen- und Aktionsstempel stehen bei den [Sonderstempeln](/sonderstempel).
+Auf dieser Seite findest du alle 222 regulären Stempelstellen der Harzer Wandernadel auf einer interaktiven Karte und in der Übersichtstabelle mit Koordinaten. Wenn dein Browser die Standortsuche unterstützt, kannst du die Tabelle nach Entfernung sortieren. Ein Klick auf einen Namen bringt dich zu Anfahrt und Wegbeschreibung. Zusätzliche Themen- und Aktionsstempel stehen bei den [Sonderstempeln](/sonderstempel).
+
+## HWN-Karte: Übersicht aller 222 Stempelstellen
+{: #hwn-karte }
 
 {% include stamp-map.html %}
 
@@ -31,10 +34,12 @@ Hier findest du alle 222 regulären Stempelstellen der Harzer Wandernadel – ob
 - [Harzer Wandernadel in zwei Stunden](/harzer-wandernadel-zwei-stunden/): eine kurze Stempeltour planen
 - [Harzer Wandernadel mit Kindern](/harzer-wandernadel-mit-kindern/): Bisongehege und Einhornhöhle
 
-## Übersichtstabelle: alle 222 HWN-Stempelstellen nach Nummer
+## Übersichtstabelle: alle 222 HWN-Stempelstellen
 {: #alle-222-hwn-stempelstellen-als-ubersichtstabelle }
 
-Die Koordinaten sind Breiten- und Längengrad in Dezimalgrad (WGS 84). Du kannst sie in eine Karten- oder Navigations-App kopieren. Sie zeigen den Standort der Stempelstelle, nicht den Parkplatz.
+Die Koordinaten stehen in Dezimalgrad (WGS 84) und lassen sich direkt in deine Karten-App kopieren. Sie markieren den Standort des Stempels, nicht den Parkplatz.
+
+{% include stamp-nearby.html %}
 
 | Nummer | Stempelstelle | Koordinaten |
 |--------|---------------|-------------|
@@ -267,6 +272,10 @@ Die Koordinaten sind Breiten- und Längengrad in Dezimalgrad (WGS 84). Du kannst
 ### Gibt es eine Karte aller Stempelstellen der Harzer Wandernadel?
 
 Ja. Direkt oben auf dieser Seite kannst du die interaktive Karte mit allen 222 regulären Stempelstellen laden. Auch in der [App](/app) findest du die Karte samt Parkplätzen und Tourenvorschlägen. Eine Karte zum Ausdrucken als PDF bieten wir nicht an.
+
+### Wie finde ich HWN-Stempelstellen in meiner Nähe?
+
+Wähle über der [Übersichtstabelle](#alle-222-hwn-stempelstellen-als-ubersichtstabelle) „Stempel in meiner Nähe finden“ und erlaube den Standortzugriff. Die Tabelle zeigt dann die 222 Stempelstellen nach Luftlinie sortiert. Die Website sendet deinen Standort nicht an uns. Fehlt der Knopf, unterstützt dein Browser die Standortsuche nicht.
 
 ### Wie finde ich eine Stempelnummer?
 

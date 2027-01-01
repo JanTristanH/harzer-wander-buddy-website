@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "HWN 142 Mandolinenhütte: Blick zur Innerstetalsperre"
+title: "HWN 142 Mandolinenhütte: kurzer Weg ab Lautenthal"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/142-mandolinenhuette.jpg
-description: "HWN 142 an der Mandolinenhütte: kurzer Zustieg ab Lautenthal, Aussicht zur Innerstetalsperre, Steinway Trail und sichere Wegvarianten."
+description: "Ab der Sparrenbergsiedlung in Lautenthal führt der Ochsentalweg rund 1,5 km zu HWN 142. Bei klarer Sicht siehst du die Innerstetalsperre."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true

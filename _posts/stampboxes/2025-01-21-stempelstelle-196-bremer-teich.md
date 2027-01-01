@@ -1,10 +1,10 @@
 ---
 layout: post
-title:  "HWN 196 Bremer Teich: Wandern und Baden"
+title: "HWN 196 Bremer Teich: Wege zum Damm und Stempelrunde"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/196-bremer-teich.jpg
-description: "HWN 196 Bremer Teich bei Gernrode: Zugang zum Damm, Geschichte des Hirschteichs, Baden und Camping sowie Touren zu Teufelsmühle und Bärendenkmal."
+description: "Vom früheren Forsthaus Haferfeld führt ein kurzer Waldweg zu HWN 196 am Damm des Bremer Teichs. Auch vom Sternhaus ist der Weg relativ kurz."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true

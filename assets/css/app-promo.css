@@ -72,6 +72,8 @@
 .stamp-map iframe { display: block; width: 100%; height: min(680px, 78vh); border: 0; }
 .stamp-map-note { margin-bottom: 28px; color: var(--app-muted); font-size: 14px; line-height: 1.5; }
 .stamp-map-note p { margin: 0; }
+.stamp-nearby .app-btn { font-family: inherit; }
+.stamp-nearby .stamp-map-note { margin: 10px 0 24px; }
 .stamp-map-note a { text-decoration: underline; }
 
 /* /sonderstempel */

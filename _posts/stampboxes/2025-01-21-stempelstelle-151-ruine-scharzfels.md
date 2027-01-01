@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "HWN 151 Ruine Scharzfels: Burgweg und Einhornhöhle"
+title: "HWN 151 Ruine Scharzfels: Zustieg und Einhornhöhle"
 author: buddy
 categories: [ Stempelstelle ]
 image: assets/images/stampboxes/151-ruine-scharzfels.jpg
-description: "HWN 151 an der Ruine Scharzfels: Geschichte der Felsenburg, Zustiege aus Scharzfeld und von der Einhornhöhle sowie sichere Besichtigung."
+description: "Vom Haus Einhorn führt ein Waldweg mit einem etwa 1 km langen, steilen Abstecher zur Ruine Scharzfels. Treppen führen zur Oberburg."
 last_modified_at: 2026-07-30
 comments: false
 imageshadow: true
