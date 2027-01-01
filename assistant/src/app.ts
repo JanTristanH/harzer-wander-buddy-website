@@ -38,34 +38,43 @@ async function readJson(request: IncomingMessage): Promise<unknown> {
   try { return JSON.parse(Buffer.concat(chunks).toString('utf8')); } catch { throw new Refusal(400, 'Ungültige Anfrage'); }
 }
 
+/** Keeps addresses only as salted hashes, in memory, for the length of the window. */
+export function createVisitorLimit(perClient: number) {
+  const salt = randomBytes(16);
+  const visits = new Map<string, number[]>();
+  return {
+    size: () => visits.size,
+    forget() {
+      for (const [key, times] of visits) if (times.at(-1)! <= Date.now() - WINDOW_MS) visits.delete(key);
+    },
+    admit(address: string): boolean {
+      const now = Date.now();
+      const key = createHash('sha256').update(salt).update(address).digest('base64url');
+      const recent = (visits.get(key) ?? []).filter((time) => time > now - WINDOW_MS);
+      if (recent.length >= perClient) return false;
+      visits.set(key, [...recent, now]);
+      return true;
+    },
+  };
+}
+
 export function createApp(options: Options) {
   const log = options.log ?? ((entry) => console.log(JSON.stringify(entry)));
-  // Addresses are only kept as salted hashes, in memory, for the length of the window.
-  const salt = randomBytes(16);
-  const clients = new Map<string, number[]>();
+  const visitors = createVisitorLimit(options.perClient);
   let day = '';
   let today = 0;
 
-  const forget = () => {
-    for (const [key, times] of clients) if (times.at(-1)! < Date.now() - WINDOW_MS) clients.delete(key);
-  };
-
-  function clientKey(request: IncomingMessage) {
+  function address(request: IncomingMessage) {
     const forwarded = String(request.headers['x-forwarded-for'] ?? '').split(',').map((part) => part.trim()).filter(Boolean);
-    const address = (options.proxies && forwarded.at(-options.proxies)) || request.socket.remoteAddress || '';
-    return createHash('sha256').update(salt).update(address).digest('base64url');
+    return (options.proxies && forwarded.at(-options.proxies)) || request.socket.remoteAddress || '';
   }
 
   function admit(request: IncomingMessage) {
-    const now = Date.now();
-    const key = clientKey(request);
-    const recent = (clients.get(key) ?? []).filter((time) => time > now - WINDOW_MS);
-    if (recent.length >= options.perClient) throw new Refusal(429, 'Das waren viele Fragen auf einmal. Mach kurz Pause und versuch es in ein paar Minuten wieder.');
-    const date = new Date(now).toISOString().slice(0, 10);
+    const date = new Date().toISOString().slice(0, 10);
     if (date !== day) { day = date; today = 0; }
     if (today >= options.perDay) throw new Refusal(503, 'Der Assistent hat sein Tageslimit erreicht. Morgen ist er wieder da.');
+    if (!visitors.admit(address(request))) throw new Refusal(429, 'Das waren viele Fragen auf einmal. Mach kurz Pause und versuch es in ein paar Minuten wieder.');
     today += 1;
-    clients.set(key, [...recent, now]);
   }
 
   async function handle(request: IncomingMessage, response: ServerResponse) {
@@ -117,7 +126,7 @@ export function createApp(options: Options) {
       response.writeHead(refusal.status, { 'Content-Type': 'application/json; charset=utf-8', Connection: 'close' }).end(JSON.stringify({ error: refusal.message }));
     });
   });
-  const cleanup = setInterval(forget, 60_000).unref();
+  const cleanup = setInterval(visitors.forget, 60_000).unref();
   server.on('close', () => clearInterval(cleanup));
   return server;
 }

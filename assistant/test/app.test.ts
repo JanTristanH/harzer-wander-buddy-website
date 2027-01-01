@@ -3,7 +3,7 @@ import { once } from 'node:events';
 import { request as httpRequest } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import test from 'node:test';
-import { createApp, type Options } from '../src/app';
+import { createApp, createVisitorLimit, type Options } from '../src/app';
 import { chat, type ChatEvent, type ChatMessage } from '../src/chat';
 import { ask, buildMessages, type Turn } from '../web/client';
 
@@ -125,13 +125,22 @@ test('passes the station the visitor came from to the model', async (t) => {
   assert.equal((await post({ ...hello, stamp: 'x' })).status, 400);
 });
 
-test('forgets visitors after the window even without new traffic', async (t) => {
-  t.mock.timers.enable({ apis: ['setInterval', 'Date'], now: Date.now() });
-  const { post } = await start(t, { perClient: 1 });
-  assert.equal((await post(hello)).status, 200);
-  assert.equal((await post(hello)).status, 429);
-  t.mock.timers.tick(11 * 60_000);
-  assert.equal((await post(hello)).status, 200);
+test('removes visitors from memory after the window', (t) => {
+  t.mock.timers.enable({ apis: ['Date'], now: 1_000_000 });
+  const limit = createVisitorLimit(1);
+  assert.ok(limit.admit('1.1.1.1') && !limit.admit('1.1.1.1'));
+  t.mock.timers.tick(9 * 60_000);
+  limit.forget();
+  assert.equal(limit.size(), 1);
+  t.mock.timers.tick(60_000);
+  limit.forget();
+  assert.equal(limit.size(), 0);
+});
+
+test('runs the clean-up every minute until the service stops', async (t) => {
+  const timer = t.mock.method(globalThis, 'setInterval');
+  await start(t);
+  assert.ok(timer.mock.calls.some((entry) => entry.arguments[1] === 60_000));
 });
 
 test('the browser client reads split lines and reports a broken stream', async (t) => {

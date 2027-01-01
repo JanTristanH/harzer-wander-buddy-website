@@ -29,7 +29,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ site.logo | prepend: '/' | relative_url }}" width="46" height="46" alt=""><span>{{ site.title }}</span></a>
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} – Startseite"><img src="{{ site.logo | prepend: '/' | relative_url }}" width="46" height="46" alt=""><span>{{ site.title }}</span></a>
     <nav class="site-nav" id="menu" aria-label="Hauptnavigation">
       <ul>
         {% for item in site.data.navigation %}{% if item.assistant and site.assistant_url == '' %}{% continue %}{% endif %}
@@ -52,7 +52,7 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ site.logo | prepend: '/' | relative_url }}" width="46" height="46" loading="lazy" alt=""><span>{{ site.title }}</span></a>
+        <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} – Startseite"><img src="{{ site.logo | prepend: '/' | relative_url }}" width="46" height="46" loading="lazy" alt=""><span>{{ site.title }}</span></a>
         <p class="independence-note">{% include independence-note.html %}</p>
       </div>
       <nav aria-labelledby="footer-stamps"><h2 id="footer-stamps">Stempelstellen</h2><ul>
