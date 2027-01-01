@@ -35,3 +35,5 @@ muss die Pages-Quelle einmalig auf **GitHub Actions** eingestellt werden.
 |||
 
 Sonderstempelbilder und ihre öffentlichen App-Links sind in [docs/special-stamp-images.md](docs/special-stamp-images.md) beschrieben.
+
+Wie wir öffentliche Fragen nach Harz-Empfehlungen finden und beantworten, steht in [docs/empfehlungsfragen-finden.md](docs/empfehlungsfragen-finden.md).

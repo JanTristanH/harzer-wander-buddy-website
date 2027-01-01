@@ -86,6 +86,8 @@ jobs:
           python3 -m playwright install --with-deps chromium
       - name: Test special stamp images and credits in the browser
         run: python3 scripts/test-special-stamp-images-browser.py --site _site
+      - name: Test search, radius, preview and menu in the browser
+        run: python3 scripts/test-site-interactions-browser.py --site _site
       - name: Test the real app without a backend
         run: python3 scripts/test-guest-overview-browser.py --site _site --screenshots /tmp/overview-screenshots
       - uses: actions/upload-pages-artifact@v5
