@@ -1,0 +1,16 @@
+# Public copy for the homepage. The app block lives in app_landing.yml.
+search_placeholder: "Name, Nummer, Ort"
+searches: ["HWN 46", "Brocken", "Schierke", "Bodetal"]     # open the site search
+photos:                # link to the article, which carries the photo credit
+  - {number: 74, name: "Hamburger Wappen"}
+  - {number: 1, name: "Eckertalsperre"}
+  - {number: 80, name: "Burgruine Regenstein"}
+tiles:
+  - {icon: map, url: /overview, title: "Karte und Tabelle", text: "Alle 222 Stempelstellen mit Koordinaten, auch nach Entfernung sortiert."}
+  - {icon: star, url: /sonderstempel, title: "Sonderstempel", text: "Themenhefte, Jubiläumsheft und weitere Stempel außerhalb der 222."}
+  - {icon: award, url: /badges, title: "Abzeichen", text: "Von Bronze mit acht Stempeln bis zum Wanderkaiser."}
+  - {icon: compass, url: /harzer-wandernadel-anfaenger/, title: "Erste Tour", text: "Was du für den Anfang brauchst und wie du deine erste Tour planst."}
+# Shown once assistant_url is set in _config.yml.
+assistant:
+  title: "Noch kein Ziel? Frag den Wander-Assistenten"
+  text: "Sag ihm, mit wem du unterwegs bist und was du sehen willst. Die KI sucht passende Stempelstellen aus unseren Wegbeschreibungen heraus."

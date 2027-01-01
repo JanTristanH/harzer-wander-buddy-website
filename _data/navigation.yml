@@ -1,16 +1,25 @@
+# "more: true" entries appear in the mobile menu only; the footer links them on every size.
+# "assistant: true" entries appear once assistant_url is set in _config.yml.
 - label: Start
   url: /
+  more: true
 - label: Karte & Stempelstellen
   url: /overview
+- label: Assistent
+  url: /assistent
+  assistant: true
 - label: Sonderstempel
   url: /sonderstempel
+- label: Abzeichen
+  url: /badges
 - label: Web-App
   url: /app
 - label: App öffnen
   url: https://app.harzer-wander-buddy.de
-- label: Leistungsabzeichen
-  url: /badges
+  more: true
 - label: Über uns
   url: /about
+  more: true
 - label: Kontakt
   url: /contact
+  more: true

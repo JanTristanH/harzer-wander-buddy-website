@@ -21,6 +21,13 @@ app_privacy_url: 'https://app.harzer-wander-buddy.de/legal/datenschutz'
 app_terms_url: 'https://app.harzer-wander-buddy.de/legal/nutzungshinweise'
 # Enable once the separate account deletion endpoint is live.
 app_account_deletion_url: ''
+# Address of the hiking assistant service (assistant/), without a trailing slash.
+# Empty hides the assistant everywhere. Set assistant_host at the same time: the
+# privacy policy names it. See docs/wander-assistent.md.
+assistant_url: ''
+assistant_host: ''
+# CI adds WebP variants of the stampbox photos after the Jekyll build.
+image_variants: false
 # Only publish identifiers actually assigned to the proprietor (never a tax number).
 legal_vat_id: 'DE462683424'
 legal_business_id: ''
@@ -81,9 +88,6 @@ kramdown:
 
 
 
-# Lazy Images ("enabled" or "disabled")
-lazyimages: "enabled"
-
 # Post Author Box ("enabled" or "disabled")
 authorbox: "enabled"
 
@@ -93,4 +97,4 @@ sass:
   style: compressed
 
 # Jekyll matches entries by prefix: "site" without the slash also drops sitemap.xml.
-exclude: [changelog.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock, verifyLinkIntegrity, docs, scripts, site/, static-app-source.json]
+exclude: [changelog.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock, verifyLinkIntegrity, docker-compose.yml, docs, scripts, assistant/, skills-lock.json, site/, static-app-source.json]

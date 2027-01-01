@@ -13,6 +13,10 @@ muss die Pages-Quelle einmalig auf **GitHub Actions** eingestellt werden.
 · [Review und nächste Verbesserungen](docs/static-guest-overview-review.md)
 
 
+## Wander-Assistent
+
+Der KI-Assistent unter `/assistent` ist ausgeschaltet, bis `assistant_url` gesetzt ist. Aufbau, lokaler Start und Veröffentlichung stehen in [docs/wander-assistent.md](docs/wander-assistent.md).
+
 ## Used jeykell theme
 [Memoirs](https://bootstrapstarter.com/jekyll-theme-memoirs/)
 

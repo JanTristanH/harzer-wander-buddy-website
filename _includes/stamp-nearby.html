@@ -1,5 +1,8 @@
 <div class="stamp-nearby" id="in-der-naehe" hidden>
-  <button class="app-btn" type="button" data-nearby>Stempel in meiner Nähe finden</button>
+  <div class="table-tools">
+    <div class="search-field">{% include icon.html name='search' %}<label class="sr-only" for="table-filter">Tabelle filtern</label><input id="table-filter" type="search" maxlength="100" autocomplete="off" placeholder="Tabelle nach Name oder Nummer filtern"></div>
+    <button class="app-btn" type="button" data-nearby>Stempel in meiner Nähe finden</button>
+  </div>
   <p class="stamp-map-note" role="status" data-nearby-status>Sortiere die Stempelstellen nach Luftlinie von deinem Standort aus. Die Website berechnet die Entfernungen in deinem Browser und sendet deinen Standort nicht an uns.</p>
 </div>
 <script>
@@ -39,6 +42,24 @@ document.addEventListener('DOMContentLoaded', function () {
     table.tHead.rows[0].cells[2].textContent = sorted ? 'Luftlinie und Koordinaten' : 'Koordinaten';
     button.textContent = sorted ? 'Nach Nummer sortieren' : 'Stempel in meiner Nähe finden';
   }
+
+  var plain = function (text) {
+    return text.toLowerCase().replace(/ß/g, 'ss').replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u')
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+  };
+  box.querySelector('input').addEventListener('input', function () {
+    var words = plain(this.value).replace(/^hwn\s*/, '').split(/\s+/).filter(Boolean);
+    var number = words.length === 1 && /^\d+$/.test(words[0]);
+    var found = 0;
+    rows.forEach(function (item) {
+      var no = item.row.cells[0].textContent.replace(/\D/g, '');
+      var name = plain(item.row.cells[1].textContent);
+      var match = number ? no.indexOf(words[0]) === 0 : words.every(function (word) { return name.indexOf(word) !== -1; });
+      item.row.hidden = !match;
+      if (match) found += 1;
+    });
+    status.textContent = found ? found + ' von ' + rows.length + ' Stempelstellen' : 'Keine Stempelstelle passt zu dieser Eingabe.';
+  });
 
   button.addEventListener('click', function () {
     if (sorted) {

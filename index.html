@@ -3,32 +3,48 @@ layout: default
 title: Harzer Wandernadel – Stempelstellen und Wandertipps
 image: assets/images/app/social.png
 ---
-
-<!-- Posts Index
-================================================== -->
-<section class="home-search" aria-labelledby="home-search-title">
-    <h1 id="home-search-title">Stempelstellen der Harzer Wandernadel</h1>
-    <p>{{ site.description }}</p>
-    <p>Such nach Name, Stempelnummer oder Ort. Über <a href="{{ '/overview' | relative_url }}">Karte und Liste aller 222 Stempelstellen</a> kannst du nach Nummer stöbern; außerdem findest du hier die <a href="{{ '/sonderstempel' | relative_url }}">Sonderstempel</a>.</p>
-    <form class="home-search-form" onsubmit="return lunr_search(this.elements.q.value);" role="search">
+{% if paginator.page == 1 %}{% assign copy = site.data.home %}
+<section class="home-hero" aria-labelledby="home-title">
+  <div>
+    <h1 id="home-title">Stempelstellen der Harzer Wandernadel</h1>
+    <p class="lead">{{ site.description }}</p>
+    <form action="{{ '/overview' | relative_url }}" role="search" class="js-only" data-search-page>
+      <div class="search-field">
+        {% include icon.html name='search' %}
         <label class="sr-only" for="home-search-input">Stempelstelle suchen</label>
-        <input id="home-search-input" name="q" type="search" class="form-control" maxlength="255" placeholder="z. B. HWN 46 oder Brocken" required>
-        <button class="btn btn-primary" type="submit">Suchen</button>
+        <input id="home-search-input" name="q" type="search" maxlength="100" autocomplete="off" placeholder="{{ copy.search_placeholder }}" required>
+        <button class="app-btn" type="submit">Suchen</button>
+      </div>
     </form>
+    <p class="no-js-only"><a class="app-btn" href="{{ '/overview' | relative_url }}">Alle 222 Stempelstellen ansehen</a></p>
+    <ul class="chips js-only" aria-label="Beliebte Suchen">
+      {% for query in copy.searches %}<li><a class="chip" href="{{ '/overview' | relative_url }}" data-search-query="{{ query | escape }}">{{ query }}</a></li>{% endfor %}
+    </ul>
+  </div>
+  <div class="hero-photos">
+    {% for item in copy.photos %}{% assign prefix = item.number | prepend: '000' | slice: -3, 3 | prepend: 'stempelstelle-' | append: '-' %}
+    {% assign matches = site.categories['Stempelstelle'] | where_exp: 'post', 'post.slug contains prefix' %}{% assign post = matches.first %}
+    {% if forloop.first %}{% assign eager = true %}{% assign sizes = '(max-width: 900px) 92vw, 540px' %}{% else %}{% assign eager = false %}{% assign sizes = '(max-width: 900px) 46vw, 260px' %}{% endif %}
+    <a class="photo-card" href="{{ post.url | relative_url }}">{% include stampbox-image.html image=post.image alt='' sizes=sizes eager=eager %}<span>HWN {{ item.number }} · {{ item.name }}</span></a>
+    {% endfor %}
+  </div>
 </section>
 
-{% if paginator.page == 1 %}{% include app-home.html %}{% endif %}
+<ul class="entry-tiles">
+  {% for tile in copy.tiles %}<li><a href="{{ tile.url | relative_url }}">{% include icon.html name=tile.icon %}<span><strong>{{ tile.title }}</strong>{{ tile.text }}</span></a></li>{% endfor %}
+</ul>
 
-<div class="blog-grid-container">
-    {% for post in paginator.posts %}
-        {% include postbox.html %}
-    {% endfor %}
-</div>
+{% if site.assistant_url != '' %}{% include assistant-teaser.html %}{% endif %}
+{% include app-home.html %}
+{% endif %}
 
-<!-- Pagination
-================================================== -->
-<div class="bottompagination">
-<span class="navigation" role="navigation">
-    {% include pagination.html %}
-</span>
-</div>
+<section class="section" aria-labelledby="posts-title">
+  <div class="section-head">
+    {% if paginator.page == 1 %}<h2 id="posts-title">Ratgeber und Wegbeschreibungen</h2>{% else %}<h1 id="posts-title">Ratgeber und Wegbeschreibungen, Seite {{ paginator.page }}</h1>{% endif %}
+    <a href="{{ '/overview' | relative_url }}">Alle 222 Stempelstellen</a>
+  </div>
+  <div class="blog-grid-container">
+    {% for post in paginator.posts %}{% include postbox.html level=3 %}{% endfor %}
+  </div>
+  {% include pagination.html %}
+</section>

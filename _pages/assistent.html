@@ -1,0 +1,27 @@
+---
+layout: default
+title: Wander-Assistent
+permalink: /assistent
+description: "Frag den KI-Assistenten nach Stempelstellen, Anfahrt, Abzeichen und Ausrüstung im Harz."
+robots: noindex,follow
+sitemap: false
+---
+{% if site.assistant_url != '' %}
+<link rel="stylesheet" href="{{ '/assets/assistant/assistant.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<div class="assistant-page">
+  <header>
+    <h1>Wander-Assistent</h1>
+    <p class="lead">Ich bin ein KI-Assistent. Ich suche in den Wegbeschreibungen dieser Website und stelle dir passende Stempelstellen zusammen.</p>
+    <p class="assistant-note">Deine Fragen und die letzten Antworten gehen an unseren Server und von dort an einen KI-Dienst. Schreib keine persönlichen Daten hinein. <a href="{{ '/privacy-policy#wander-assistent' | relative_url }}">Mehr zum Datenschutz</a></p>
+  </header>
+  <div id="wander-assistent" data-url="{{ site.assistant_url }}">
+    <noscript><p>Der Assistent braucht JavaScript. Ohne JavaScript hilft dir die <a href="{{ '/overview' | relative_url }}">Liste aller 222 Stempelstellen</a>.</p></noscript>
+  </div>
+</div>
+<script type="module" src="{{ '/assets/assistant/assistant.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+{% else %}
+<header class="entry-header"><h1 class="posttitle">Wander-Assistent</h1></header>
+<div class="article-post">
+  <p>Der Assistent ist zurzeit nicht verfügbar. Suche stattdessen in der <a href="{{ '/overview' | relative_url }}">Karte und Liste aller 222 Stempelstellen</a>.</p>
+</div>
+{% endif %}

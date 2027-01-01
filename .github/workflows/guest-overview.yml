@@ -65,14 +65,23 @@ jobs:
         with:
           ruby-version: '3.3'
           bundler-cache: true
+      - name: Check and build the hiking assistant
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+          npm run typecheck
+          npm test
+        working-directory: assistant
       - name: Build Jekyll articles and SEO index
         env:
           JEKYLL_ENV: production
-        run: bundle exec jekyll build --destination _site
+        run: bundle exec jekyll build --config _config.yml,_config.ci.yml --destination _site
       - name: Validate published special stamp image manifest
         run: python3 scripts/check-special-stamp-images.py --site _site
-      - name: Generate and verify 256px WebP stampbox variants
-        run: node scripts/generate-stampbox-variants.mjs --site _site
+      - name: Generate and verify 256px and 640px WebP stampbox variants
+        run: |
+          node scripts/generate-stampbox-variants.mjs --site _site
+          node scripts/generate-stampbox-variants.mjs --site _site --width 640
       - name: Build the actual Expo app with static data
         run: node scripts/build-static-website.mjs "$RUNNER_TEMP/expo-website"
         working-directory: .app-source

@@ -1,27 +1,8 @@
-<!-- Related Posts
-================================================== -->
-<div class="{% unless page.categories == empty %} related-posts {% endunless %}">  
-
-    {% unless page.categories == empty %}
-    <h2 class="text-center mb-4">{% if page.categories contains 'Stempelstelle' %}Weitere Stempelstellen{% else %}Weitere Ratgeber{% endif %}</h2>
-    {% endunless %}
-    
-    <div class="d-flex justify-content-center align-items-center">
-    
-    <!-- Categories -->
-    {% assign sortedCategories = page.categories | sort %}
-    {% for category in sortedCategories %}
-    <a class="smoothscroll badge badge-primary text-capitalize" href="{{site.baseurl}}/categories#{{ category | replace: " ","-" }}">{{ category }}</a>                
-    {% endfor %}
-
-    <!-- Tags -->  
-    {% assign sortedTags = page.tags | sort %}
-    {% for tag in sortedTags %}                
-    <a class="smoothscroll badge badge-primary text-capitalize" href="{{site.baseurl}}/tags#{{ tag | replace: " ","-" }}">{{ tag }}</a>               
-    {% endfor %}
-
+<section class="section related-posts" aria-labelledby="related-title">
+    <div class="section-head">
+        <h2 id="related-title">{% if page.categories contains 'Stempelstelle' %}Weitere Stempelstellen{% else %}Weitere Ratgeber{% endif %}</h2>
+        {% for category in page.categories limit: 1 %}<a href="{{ '/categories' | relative_url }}#{{ category | replace: " ","-" }}">Alle in „{{ category }}“</a>{% endfor %}
     </div>
-
     <div class="blog-grid-container">
     {% if page.categories contains 'Stempelstelle' %}
         {% comment %} Neighbouring stamp numbers, so every article gets links instead of the newest three. {% endcomment %}
@@ -34,16 +15,16 @@
         {% assign latest_start = last | minus: 3 | at_least: 0 %}
         {% assign start = start | at_most: latest_start %}
         {% for post in stamps offset: start limit: 4 %}
-            {% if post.url != page.url %}{% include postbox.html %}{% endif %}
+            {% if post.url != page.url %}{% include postbox.html level=3 %}{% endif %}
         {% endfor %}
     {% else %}
         {% assign shown = 0 %}
         {% for post in site.categories[page.categories.first] %}
             {% if post.url == page.url %}{% continue %}{% endif %}
-            {% include postbox.html %}
+            {% include postbox.html level=3 %}
             {% assign shown = shown | plus: 1 %}
             {% if shown == 3 %}{% break %}{% endif %}
         {% endfor %}
     {% endif %}
     </div>
-</div>
+</section>

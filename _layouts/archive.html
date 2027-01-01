@@ -2,18 +2,7 @@
 layout: default
 title: Archive
 ---
-
-<!-- Begin List Posts
-================================================== -->
-
 <h1>Beiträge zu {{ page.title | escape }}</h1>
-
 <div class="blog-grid-container">
-
-{% for post in page.posts %}
-
-{% include postbox.html %}
-
-{% endfor %}
-
+{% for post in page.posts %}{% include postbox.html %}{% endfor %}
 </div>

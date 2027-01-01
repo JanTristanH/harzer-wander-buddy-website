@@ -1,0 +1,2 @@
+# CI generates the variants after the Jekyll build (generate-stampbox-variants.mjs).
+image_variants: true

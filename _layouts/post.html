@@ -1,76 +1,48 @@
 ---
 layout: default
 archive: false
-post_class: post-template
 ---
+{% if page.categories contains 'Stempelstelle' %}{% assign is_stamp = true %}{% include stamp-app-link.html %}{% else %}{% assign is_stamp = false %}{% endif %}
+<article>
+<header class="entry-header{% if is_stamp %} is-stamp{% endif %}">
+  {% if is_stamp %}{% include stamp-mark.html number=stamp_number hidden=true %}{% endif %}
+  <h1 class="posttitle">{{ page.title }}</h1>
+  {% if is_stamp == false and page.last_modified_at %}<p class="entry-meta">Aktualisiert am {{ page.last_modified_at | date: "%d.%m.%Y" }}</p>{% endif %}
+</header>
 
-<div class="entry-header">
-    <!-- Post Title -->
-    <h1 class="posttitle">{{ page.title }}</h1>
-    {% if page.categories contains 'Stempelstelle' %}
-    {% include stamp-app-link.html %}
-    <p class="app-stamp-top"><a class="app-textlink" href="{{ stamp_app_url }}">{{ stamp_app_label }}</a></p>
-    {% endif %}
-</div>
-
-<!-- Featured Image -->
 {% include featured-image.html %}
 
-<!-- Content -->
-{% include article.html %}
-
-<!-- Rating -->
-{% if page.rating %}
-<div class="rating mt-4 mb-4 d-flex align-items-center">
-    <strong class="mr-1">Rating:</strong> {% include star_rating.html %}
+{% assign toc_max = 2 %}{% unless content contains '<h2' %}{% assign toc_max = 4 %}{% endunless %}
+<div class="post-columns">
+  <aside class="post-aside" aria-label="{% if is_stamp %}Stempelstelle auf einen Blick{% else %}Inhalt{% endif %}">
+    <div class="post-aside-inner">
+      {% if is_stamp %}
+      <h2>Auf einen Blick</h2>
+      <dl>
+        <dt>Stempelnummer</dt><dd>HWN {{ stamp_number }}</dd>
+        {% if stamp_record %}<dt>Koordinaten des Stempels</dt><dd>{% include stamp-coordinates.html number=stamp_number %}</dd>{% endif %}
+        {% if page.last_modified_at %}<dt>Text aktualisiert</dt><dd>{{ page.last_modified_at | date: "%d.%m.%Y" }}</dd>{% endif %}
+      </dl>
+      <a class="app-btn" href="{{ stamp_app_url }}">{{ stamp_app_label }}</a>
+      {% if site.assistant_url != '' %}<a class="app-btn app-btn-quiet" href="{{ '/assistent' | relative_url }}?stempel={{ stamp_number }}">Den Assistenten fragen</a>{% endif %}
+      {% endif %}
+      <nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">Inhalt</h2>{% include toc.html html=content sanitize=true h_min=2 h_max=toc_max %}</nav>
+    </div>
+  </aside>
+  <div>
+    {% include article.html %}
+    {% if is_stamp %}
+    {% include stamp-app-cta.html %}
+    <p class="post-more"><a href="{{ '/overview' | relative_url }}">Alle 222 Stempelstellen der Harzer Wandernadel</a> · <a href="{{ '/harzer-wandernadel-anfaenger/' | relative_url }}">Harzer Wandernadel für Anfänger</a></p>
+    {% endif %}
+    {% include author-box.html %}
+  </div>
 </div>
-{% endif %}
+</article>
 
-{% if page.categories contains 'Stempelstelle' %}
-{% include stamp-app-cta.html %}
-<p><a href="{{ '/overview' | relative_url }}">Alle 222 Stempelstellen der Harzer Wandernadel</a> · <a href="{{ '/harzer-wandernadel-anfaenger/' | relative_url }}">Harzer Wandernadel für Anfänger</a></p>
-{% endif %}
-
-<!-- Author Box if enabled from _config.yml -->
-{% include author-box.html %}
-
-<!-- Share -->
-{% include share.html %}
-
-<!-- Related Post -->
 {% include related-posts.html %}
 
-<!-- Review with LD-JSON, adapt it for your needs if you like, but make sure you test the generated HTML source code first: 
-https://search.google.com/structured-data/testing-tool/u/0/
-================================================== -->
-{% if page.rating %}
-    <script type="application/ld+json">
-    {
-    "@context": "http://schema.org/",
-    "@type": "Review",
-    "itemReviewed": {
-    "@type": "Thing",
-    "name": "{{ page.title }}"
-    },
-    "author": {
-    "@type": "Person",
-    "name": "{{ author.display_name }}"
-    },
-    "datePublished": "{{ page.date | date:"%Y-%m-%d" }}",
-    "reviewRating": {
-    "@type": "Rating",
-    "ratingValue": "{{ page.rating }}",
-    "bestRating": "5"
-    }
-    }
-    </script>
-{% endif %}
-
-<script>
-// Detect Android device
-if (!/Android/i.test(navigator.userAgent)) {
-  document.querySelectorAll('.android-only').forEach((link) => {
-    link.hidden = true;
-  });
-}
-</script>
+{% if is_stamp %}<script>
+/* geo: links only work on Android. */
+if (!/Android/i.test(navigator.userAgent)) document.querySelectorAll('.android-only').forEach((link) => { link.hidden = true; });
+</script>{% endif %}

@@ -1,0 +1,13 @@
+<dialog class="search-dialog" id="search-dialog" aria-label="Stempelstellen und Seiten durchsuchen" data-index="{{ '/assets/js/search-index.json' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <form class="search-head" role="search" data-search-form>
+    <div class="search-field">
+      {% include icon.html name='search' %}
+      <label class="sr-only" for="search-input">Suchbegriff</label>
+      <input id="search-input" type="search" name="q" maxlength="100" autocomplete="off" placeholder="Name, Nummer oder Ort">
+    </div>
+    <button class="icon-btn" type="button" data-search-close aria-label="Suche schließen">{% include icon.html name='close' %}</button>
+  </form>
+  <p class="search-status" role="status" data-search-status></p>
+  <ul class="search-results" data-search-results></ul>
+  <template data-page-icon>{% include icon.html name='page' %}</template>
+</dialog>
