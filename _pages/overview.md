@@ -28,6 +28,20 @@ Auf dieser Seite findest du alle 222 regulären Stempelstellen der Harzer Wander
 - [Mandolinenhütte (HWN 142)](/stempelstelle-142-mandolinenhuette/) oberhalb der Innerstetalsperre
 - [Altenauer Herzweg Mühlenberg (HWN 149)](/stempelstelle-149-altenauer-herzweg-muehlenberg/) mit ALTENAU-Schriftzug und Herzweg-Station
 
+## Stempelstellen bei Wernigerode
+{: #stempelstellen-bei-wernigerode }
+
+Direkt von Wernigerode sowie den Stadt- und Ortsteilen Hasserode und Nöschenrode erreichst du unter anderem diese acht Stempelstellen zu Fuß, per Stadtbus oder mit der Harzer Schmalspurbahn. Hier findest du die passenden Startpunkte und wichtigsten Hinweise für deine Planung.
+
+- **[Mönchsbuche (HWN 26)](/stempelstelle-026-moenchsbuche/):** Ab Parkplatz am Bahnhof Steinerne Renne in Hasserode rund 2,6 km bergauf über Bielsteinchaussee und Bürgerbrunnen.
+- **[Gasthaus Steinerne Renne (HWN 28)](/stempelstelle-028-gasthaus-steinerne-renne/):** Ab Floßplatz oder Bahnhof Steinerne Renne bei Hasserode rund 2,8 bis 3,7 km je nach Weg; der Schluchtweg erfordert Trittsicherheit.
+- **[Elversstein (HWN 29)](/stempelstelle-029-elversstein/):** Kürzester Aufstieg ab der Straße Trift in Hasserode über den Elverssteinpfad; in der Wohnstraße gibt es keine garantierten Wanderparkplätze.
+- **[Agnesberg (HWN 31)](/stempelstelle-031-agnesberg/):** Ab Schloss Wernigerode über den Amalienweg; am Schloss fehlen Besucherparkplätze (ca. 25 Minuten Fußweg vom Großparkplatz Altstadt bis zum Schloss).
+- **[Gasthaus Christianental (HWN 32)](/stempelstelle-032-gasthaus-christianental/):** Ab Bushaltestelle „Christianentalweg“ oder Parkplätzen am Ortsrand in Nöschenrode durch das Tal; Waldwege sind keine Autozufahrt.
+- **[Scharfenstein (HWN 34)](/stempelstelle-034-scharfenstein/):** Ab Sporthotel Wernigerode oberhalb von Nöschenrode über den Senfmühlenweg; der Hotelparkplatz ist privat (Nutzung vorab klären).
+- **[Gasthaus Armeleuteberg (HWN 35)](/stempelstelle-035-gasthaus-armeleuteberg/):** Ab Hasseröder Ferienpark rund 2,5 km pro Strecke über den Märchenweg oder kürzer ab Wanderparkplatz Försterplatz.
+- **[Wasserkunst Thumkuhlental (HWN 85)](/stempelstelle-085-wasserkunst-thumkuhlental/):** Ab Waldparkplatz oberhalb des Lossen-Denkmals bei Hasserode auf dem Lehrpfad am „Braunen Wasser“; die Stollen dürfen nicht betreten werden.
+
 ## Ratgeber für deine Stempeltour
 
 - [Harzer Wandernadel für Anfänger](/harzer-wandernadel-anfaenger/): Wanderpass, erste Tour und der Weg zur Bronze-Nadel
@@ -276,6 +290,10 @@ Ja. Direkt oben auf dieser Seite kannst du die interaktive Karte mit allen 222 r
 ### Wie finde ich HWN-Stempelstellen in meiner Nähe?
 
 Wähle über der [Übersichtstabelle](#alle-222-hwn-stempelstellen-als-ubersichtstabelle) „Stempel in meiner Nähe finden“ und erlaube den Standortzugriff. Die Tabelle zeigt dann die 222 Stempelstellen nach Luftlinie sortiert. Die Website sendet deinen Standort nicht an uns. Fehlt der Knopf, unterstützt dein Browser die Standortsuche nicht.
+
+### Welche HWN-Stempelstellen liegen bei Wernigerode?
+
+Direkt ab Wernigerode, Hasserode und Nöschenrode erreichst du unter anderem Mönchsbuche (HWN 26), Gasthaus Steinerne Renne (HWN 28), Elversstein (HWN 29), Agnesberg (HWN 31), Gasthaus Christianental (HWN 32), Scharfenstein (HWN 34), Gasthaus Armeleuteberg (HWN 35) und Wasserkunst Thumkuhlental (HWN 85). Startpunkte und Wegangaben findest du oben unter [Stempelstellen bei Wernigerode](#stempelstellen-bei-wernigerode).
 
 ### Wie finde ich eine Stempelnummer?
 

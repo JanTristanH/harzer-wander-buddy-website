@@ -12,6 +12,20 @@ Für die Broschen des Harzer Steigers und des Wanderkaisers wählen Dr. Elke Ste
 
 *Stand: Dezember 2026, Quelle: [Leistungsabzeichen auf harzer-wandernadel.de](https://www.harzer-wandernadel.de/die-wandernadel/leistungsabzeichen/). Schutzgebühren legt die Harzer Wandernadel GmbH fest; maßgeblich sind die aktuellen Angaben dort.*
 
+## Alle Stufen im Vergleich
+
+| Abzeichen | Unterschiedliche Stempel (mindestens) |
+|---|---|
+| Bronze | 8 |
+| Harzer Wanderprinzessin / Wanderprinz | 11 |
+| Silber | 16 |
+| Gold | 24 |
+| Der Harzer Wanderkönig | 50 |
+| Der Harzer Kaiserrucksack | 100 |
+| Der Harzer Steiger | 111, davon 23 mit Bergbau-Bezug |
+| Der Harzer Kaiserschuh | 150 |
+| Der Harzer Wanderkaiser | alle 222 |
+
 ## Bronze, Silber und Gold
 
 ### Bronze
@@ -55,6 +69,16 @@ Für die Broschen des Harzer Steigers und des Wanderkaisers wählen Dr. Elke Ste
 - **Alle 222 Stempel erforderlich**
 - **Handgefertigte Brosche aus Harzer Gestein mit Goldplakette**
 - **Schutzgebühr:** 39,00 €
+
+### Wie melde ich mich zur Krönung als Wanderkaiser oder Wanderkaiserin an?
+
+Melde dich für die Krönung mindestens einen Tag vorher kurz telefonisch oder per E-Mail beim Servicebüro der Harzer Wandernadel an, damit vor Ort keine Wartezeit entsteht.
+
+- **Telefon:** 03944 / 954 71 48
+- **E-Mail:** info@harzer-wandernadel.de
+- **Adresse:** Servicebüro der Harzer Wandernadel, Schnappelberg 6, 38889 Blankenburg (Harz)
+
+*Quelle: [Fragen und Antworten auf harzer-wandernadel.de](https://www.harzer-wandernadel.de/die-wandernadel/fragen-und-antworten/), abgerufen am 01.01.2027.*
 
 ---
 

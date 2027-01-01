@@ -5,7 +5,7 @@ author: buddy
 categories: [ Ratgeber ]
 permalink: /harzer-wandernadel-anfaenger/
 description: "So startest du mit der Harzer Wandernadel: Wanderpass besorgen, erste Stempeltour planen und acht unterschiedliche Stempel für Bronze sammeln."
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 image: assets/images/stampboxes/142-mandolinenhuette.jpg
 image_alt: "Holzbank und Tisch zwischen zwei Birken an der Mandolinenhütte mit Blick auf bewaldete Berge"
 imageshadow: true
@@ -22,6 +22,10 @@ Besorge dir vor deiner ersten Tour einen persönlichen Wanderpass. Du bekommst i
 An den Stempelstellen trägst du den jeweiligen Abdruck in deinen Pass ein. Eine digitale Übersicht kann dir zusätzlich beim Planen helfen; für die offiziellen Abzeichen sammelst du die Nachweise im Wanderpass.
 
 Packe außerdem feste Schuhe, passende Kleidung, Wasser und etwas Proviant ein. Speichere eine aktuelle Wanderkarte für die Nutzung ohne Empfang.
+
+#### Wo kannst du den Wanderpass online kaufen?
+
+Den Wanderpass bestellst du direkt im [offiziellen Shop der Harzer Wandernadel](https://www.harzer-wandernadel-shop.de/Wanderpass-DIN-A6).
 
 #### Wie viele Stempel brauchst du für Bronze?
 
@@ -42,6 +46,14 @@ Beginne mit einem Ziel in der Nähe deiner Unterkunft. Suche es in unserer [Stem
 Plane zunächst eine überschaubare Wanderung mit einem Stempelziel. Eine zweite Station passt dazu, wenn sie ohne großen Umweg auf deiner Strecke liegt. Zwei benachbarte Symbole auf der Karte bedeuten noch keinen kurzen Wanderweg.
 
 Kontrolliere vor dem Start Wetter und aktuelle Wegesperrungen. Bleibe auf freigegebenen Wegen und plane so, dass du vor Einbruch der Dunkelheit zurück bist.
+
+#### Was tun, wenn ein Stempel fehlt oder defekt ist?
+
+Notiere dir vor Ort die Identnummer als Nachweis, melde den Schaden über die [Defektmeldungen der Harzer Wandernadel](https://www.harzer-wandernadel.de/defektmeldungen/) und lass den Stempel später im Servicebüro Blankenburg nachtragen.
+
+Im Servicebüro der Harzer Wandernadel (Schnappelberg 6, 38889 Blankenburg (Harz)) werden nur Stempel nachgetragen, die du mit der Identnummer oder dem Originalstempel nachweist. Die Harzer Wandernadel bittet darum, keine Handyfotos als Nachweis vorzuzeigen. Markiere die betroffenen Seiten in deinem Wanderpass und in Begleitheften schon zu Hause und halte den Nachweis bereit. An Wochenenden und Feiertagen bittet die Harzer Wandernadel darum, höchstens 5 Stempel zum Nachtragen mitzubringen.
+
+*Quelle: [Fragen und Antworten auf harzer-wandernadel.de](https://www.harzer-wandernadel.de/die-wandernadel/fragen-und-antworten/), abgerufen am 01.01.2027.*
 
 #### Was passiert nach dem achten Stempel?
 
